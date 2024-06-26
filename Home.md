@@ -2271,125 +2271,175 @@
 
 Note that these functions will do nothing in release console builds
 
+([TOC](#table-of-contents))
+
 ### Function: AutomatedTestLogDebug (Global)
 `Function AutomatedTestLogDebug(string asMessage) native global`
 
 Logs a debug message to the automated testing logger
+
+([TOC](#table-of-contents))
 
 ### Function: AutomatedTestLogError (Global)
 `Function AutomatedTestLogError(string asMessage) native global`
 
 Logs an error message to the automated testing logger
 
+([TOC](#table-of-contents))
+
 ### Function: AutomatedTestLogProgress (Global)
 `Function AutomatedTestLogProgress(string asMessage) native global`
 
 Logs a test progress message to the automated testing logger
+
+([TOC](#table-of-contents))
 
 ### Function: CenterOnCell (Global)
 `Function CenterOnCell(string asCellname) native global`
 
 COC functionality
 
+([TOC](#table-of-contents))
+
 ### Function: CenterOnCellAndWait (Global)
 `float Function CenterOnCellAndWait(string asCellname) native global`
 
 COC functionality
+
+([TOC](#table-of-contents))
 
 ### Function: PlayerMoveToAndWait (Global)
 `float Function PlayerMoveToAndWait(string asDestRef) native global`
 
 player.moveto functionality
 
+([TOC](#table-of-contents))
+
 ### Function: CloseUserLog (Global)
 `Function CloseUserLog(string asLogName) native global`
 
 Closes the specified user log
+
+([TOC](#table-of-contents))
 
 ### Function: DBSendPlayerPosition (Global)
 `Function DBSendPlayerPosition() native global`
 
 Prints out the players position to the database (non-release PC and Xenon builds only)
 
+([TOC](#table-of-contents))
+
 ### Function: DumpAliasData (Global)
 `Function DumpAliasData(Quest akQuest) native global`
 
 Dumps all alias fill information for the quest to the AliasDump log in Logs/Script/
+
+([TOC](#table-of-contents))
 
 ### Function: DumpEventRegistrations (Global)
 `Function DumpEventRegistrations(ScriptObject akScript) native global`
 
 Dumps all event registrations for the specified script to the Papyrus log
 
+([TOC](#table-of-contents))
+
 ### Function: EnableAI (Global)
 `Function EnableAI(bool abEnable = true) native global`
 
 Enable/disable AI processing
+
+([TOC](#table-of-contents))
 
 ### Function: EnableCollisions (Global)
 `Function EnableCollisions(bool abEnable = true) native global`
 
 Enable/disable collision detection
 
+([TOC](#table-of-contents))
+
 ### Function: EnableDetection (Global)
 `Function EnableDetection(bool abEnable = true) native global`
 
 Enable/disable AI detection
+
+([TOC](#table-of-contents))
 
 ### Function: EnableMenus (Global)
 `Function EnableMenus(bool abEnable = true) native global`
 
 Enable/disable menu rendering
 
+([TOC](#table-of-contents))
+
 ### Function: ExecuteConsole (Global)
 `Function ExecuteConsole(string aCommand) native global`
 
 Execute the specified console command
+
+([TOC](#table-of-contents))
 
 ### Function: GetConfigName (Global)
 `string Function GetConfigName() native global`
 
 Returns the config name
 
+([TOC](#table-of-contents))
+
 ### Function: GetPlatformName (Global)
 `string Function GetPlatformName() native global`
 
 Returns the platform name
+
+([TOC](#table-of-contents))
 
 ### Function: GetVersionNumber (Global)
 `string Function GetVersionNumber() native global`
 
 Returns the version number string
 
+([TOC](#table-of-contents))
+
 ### Function: MessageBox (Global)
 `Function MessageBox(string asMessageBoxText) native global`
 
 Displays an in-game message box
+
+([TOC](#table-of-contents))
 
 ### Function: Notification (Global)
 `Function Notification(string asNotificationText) native global`
 
 Displays an in-game notification
 
+([TOC](#table-of-contents))
+
 ### Function: OpenUserLog (Global)
 `bool Function OpenUserLog(string asLogName) native global`
 
 Opens a user log - fails if the log is already open
+
+([TOC](#table-of-contents))
 
 ### Function: QuitGame (Global)
 `Function QuitGame() native global`
 
 Quits the game
 
+([TOC](#table-of-contents))
+
 ### Function: SetGodMode (Global)
 `Function SetGodMode(bool abGodMode) native global`
 
 TGM functionality
 
+([TOC](#table-of-contents))
+
 ### Function: ShowRefPosition (Global)
 `Function ShowRefPosition(ObjectReference arRef) native global`
 
 Used to add a tripod to a reference (non-release builds only)
+
+([TOC](#table-of-contents))
 
 ### Function: StartScriptProfiling (Global)
 `Function StartScriptProfiling(string asScriptName) native global`
@@ -2398,12 +2448,16 @@ Start profiling a specific script - setting doesn't persist across saves
 
 Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling` ini setting is off
 
+([TOC](#table-of-contents))
+
 ### Function: StartStackProfiling (Global)
 `Function StartStackProfiling() native global`
 
 Start profiling the calling stack - setting doesn't persist across saves
 
 Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling` ini setting is off
+
+([TOC](#table-of-contents))
 
 ### Function: StartStackRootProfiling (Global)
 `Function StartStackRootProfiling(string asScriptName, ScriptObject akObj = None) native global`
@@ -2412,12 +2466,16 @@ Starts profiling all stacks that start in the specified script (and object, if a
 
 Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling` ini setting is off
 
+([TOC](#table-of-contents))
+
 ### Function: StopScriptProfiling (Global)
 `Function StopScriptProfiling(string asScriptName) native global`
 
 Stop profiling a specific script - setting doesn't persist across saves
 
 Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling` ini setting is off
+
+([TOC](#table-of-contents))
 
 ### Function: StopStackProfiling (Global)
 `Function StopStackProfiling() native global`
@@ -2426,12 +2484,16 @@ Stop profiling the calling stack - setting doesn't persist across saves
 
 Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling` ini setting is off
 
+([TOC](#table-of-contents))
+
 ### Function: StopStackRootProfiling (Global)
 `Function StopStackRootProfiling(string asScriptName, ScriptObject akObj = None) native global`
 
 Stop profiling all stacks that start in the specified script (and object, if any) - setting doesn't persist across saves
 
 Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling` ini setting is off
+
+([TOC](#table-of-contents))
 
 ### Function: Trace (Global)
 `Function Trace(string asTextToPrint, int aiSeverity = 0) native global`
@@ -2446,25 +2508,35 @@ Severity is one of the following:
 
 2 - Error
 
+([TOC](#table-of-contents))
+
 ### Function: TraceFunction (Global)
 `Function TraceFunction(string asTextToPrint = "Tracing function on request", int aiSeverity = 0) native global`
 
 Outputs the current function to the log, including all variable values
+
+([TOC](#table-of-contents))
 
 ### Function: TraceStack (Global)
 `Function TraceStack(string asTextToPrint = "Tracing stack on request", int aiSeverity = 0) native global`
 
 Outputs the current stack to the log
 
+([TOC](#table-of-contents))
+
 ### Function: TraceUser (Global)
 `bool Function TraceUser(string asUserLog, string asTextToPrint, int aiSeverity = 0) native global`
 
 Outputs the string to a user log - fails if the log hasn't been opened
 
+([TOC](#table-of-contents))
+
 ### Function: TraceConditionalGlobal (Global)
 `Function TraceConditionalGlobal(string TextToPrint, GlobalVariable ShowTrace) Global`
 
 As `TraceConditional()` but checks to make sure the global exists to avoid error messages in the log
+
+([TOC](#table-of-contents))
 
 ### Function: TraceConditional (Global)
 `Function TraceConditional(string TextToPrint, bool ShowTrace, int Severity = 0) Global`
@@ -2473,10 +2545,14 @@ Suppressible Trace
 
 As `Trace()` but takes a second parameter `bool ShowTrace` (which if false suppresses the message). Used to turn off and on traces that might be otherwise annoying.
 
+([TOC](#table-of-contents))
+
 ### Function: TraceAndBox (Global)
 `Function TraceAndBox(string asTextToPrint, int aiSeverity = 0) global`
 
 A convenience function to both throw a message box AND write to the trace log, since message boxes sometimes stack in weird ways and won't show up reliably.
+
+([TOC](#table-of-contents))
 
 ### Function: TraceSelf (Global)
 `Function TraceSelf(ScriptObject CallingScript, string FunctionName, string StringToTrace) global`
@@ -2485,196 +2561,274 @@ Convenient way to trace the script name and optional function name as a prefix t
 
 Note: always pass in `SELF` as the `CallingScript`
 
+([TOC](#table-of-contents))
+
 ### Function: TraceLog (Global)
 `bool Function TraceLog(ScriptObject CallingObject, string asTextToPrint, string logName, string SubLogName = "", int aiSeverity = 0, bool bShowNormalTrace = false, bool bShowWarning = false, bool bPrefixTraceWithLogNames = false, bool bPrefixTracesWithCallingObject = true) global`
 
 ## Script: Game
 `Scriptname Game Native Hidden`
 
+([TOC](#table-of-contents))
+
 ### Function: Function: AddAchievement
 `Function AddAchievement(int aiAchievementID) native global`
 
 Adds the specified achievement to the player's profile
+
+([TOC](#table-of-contents))
 
 ### Function: AddToAvailableCrew (Global)
 `bool Function AddToAvailableCrew(Actor akActor) native global`
 
 Adds the specified actor to the player's unassigned crew list
 
+([TOC](#table-of-contents))
+
 ### Function: AddPerkPoints (Global)
 `Function AddPerkPoints(int aiPerkPoints) native global`
 
 Add the specified number of perk points to the player
+
+([TOC](#table-of-contents))
 
 ### Function: AddPlayerOwnedShip (Global)
 `Function AddPlayerOwnedShip(SpaceshipReference arRef) native global`
 
 Add the specified spaceship to the player's owned ships
 
+([TOC](#table-of-contents))
+
 ### Function: AdvanceSkill (Global)
 `Function AdvanceSkill(string asSkillName, float afMagnitude) native global`
 
 Advance the given skill on the player by the provided amount of skill usage
+
+([TOC](#table-of-contents))
 
 ### Function: AreHostileActorsNear (Global)
 `bool Function AreHostileActorsNear() native global`
 
 Check if hostile actors are near
 
+([TOC](#table-of-contents))
+
 ### Function: ClearPrison (Global)
 `Function ClearPrison() native global`
 
 Clears the prison variables on the player
+
+([TOC](#table-of-contents))
 
 ### Function: ClearTempEffects (Global)
 `Function ClearTempEffects() native global`
 
 Clears temp effects from game
 
+([TOC](#table-of-contents))
+
 ### Function: Error
 `Function Error(string asMessage) native global betaOnly`
 
 Issue an error with stack trace to the script log and warning system
+
+([TOC](#table-of-contents))
 
 ### Function: FadeOutGame (Global)
 `Function FadeOutGame(bool abFadingOut, bool abBlackFade, float afSecsBeforeFade, float afFadeDuration, bool abStayFaded = false) native global`
 
 Fades out the game to black, or vice versa
 
+([TOC](#table-of-contents))
+
 ### Function: FastTravel (Global)
 `Function FastTravel(ObjectReference akDestination) native global`
 
 Fast-travels the player to the specified object's location
+
+([TOC](#table-of-contents))
 
 ### Function: FindClosestReferenceOfType (Global)
 `ObjectReference Function FindClosestReferenceOfType(Form arBaseObject, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest reference of a given base object within a given radius of a location
 
+([TOC](#table-of-contents))
+
 ### Function: FindRandomReferenceOfType (Global)
 `ObjectReference Function FindRandomReferenceOfType(Form arBaseObject, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random reference of a given base object within a given radius of a location
+
+([TOC](#table-of-contents))
 
 ### Function: FindClosestReferenceOfAnyTypeInList (Global)
 `ObjectReference Function FindClosestReferenceOfAnyTypeInList(FormList arBaseObjects, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest reference of any base object in the list within a given radius of a location
 
+([TOC](#table-of-contents))
+
 ### Function: FindRandomReferenceOfAnyTypeInList (Global)
 `ObjectReference Function FindRandomReferenceOfAnyTypeInList(FormList arBaseObjects, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random reference of a any base object in the list within a given radius of a location
+
+([TOC](#table-of-contents))
 
 ### Function: FindClosestReferenceOfTypeFromRef (Global)
 `ObjectReference Function FindClosestReferenceOfTypeFromRef(Form arBaseObject, ObjectReference arCenter, float afRadius) global`
 
 Finds the closest reference of a given base object within a given radius of a reference
 
+([TOC](#table-of-contents))
+
 ### Function: FindRandomReferenceOfTypeFromRef (Global)
 `ObjectReference Function FindRandomReferenceOfTypeFromRef(Form arBaseObject, ObjectReference arCenter, float afRadius) global`
 
 Finds a random reference of a given base object within a given radius of a reference
+
+([TOC](#table-of-contents))
 
 ### Function: FindClosestReferenceOfAnyTypeInListFromRef (Global)
 `ObjectReference Function FindClosestReferenceOfAnyTypeInListFromRef(FormList arBaseObjects, ObjectReference arCenter, float afRadius) global`
 
 Finds the closest reference of a given base object within a given radius of a reference
 
+([TOC](#table-of-contents))
+
 ### Function: FindRandomReferenceOfAnyTypeInListFromRef (Global)
 `ObjectReference Function FindRandomReferenceOfAnyTypeInListFromRef(FormList arBaseObjects, ObjectReference arCenter, float afRadius) global`
 
 Finds a random reference of a given base object within a given radius of a reference
+
+([TOC](#table-of-contents))
 
 ### Function: FindClosestActor (Global)
 `Actor Function FindClosestActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest actor within a given radius of a location (may return dead actors)
 
+([TOC](#table-of-contents))
+
 ### Function: FindClosestLivingActor (Global)
 `Actor Function FindClosestLivingActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest living actor within a given radius of a location
+
+([TOC](#table-of-contents))
 
 ### Function: FindRandomActor (Global)
 `Actor Function FindRandomActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random actor within a given radius of a location (may return dead actors)
 
+([TOC](#table-of-contents))
+
 ### Function: FindRandomLivingActor (Global)
 `Actor Function FindRandomLivingActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random living actor within a given radius of a location
+
+([TOC](#table-of-contents))
 
 ### Function: FindClosestActorFromRef (Global)
 `Actor Function FindClosestActorFromRef(ObjectReference arCenter, float afRadius) global`
 
 Finds the closest actor within a given radius of a reference (may return dead actors)
 
+([TOC](#table-of-contents))
+
 ### Function: FindClosestLivingActorFromRef (Global)
 `Actor Function FindClosestLivingActorFromRef(ObjectReference arCenter, float afRadius) global`
 
 Finds the closest living actor within a given radius of a reference
+
+([TOC](#table-of-contents))
 
 ### Function: FindRandomActorFromRef (Global)
 `Actor Function FindRandomActorFromRef(ObjectReference arCenter, float afRadius) global`
 
 Finds a random actor within a given radius of a reference (may return dead actors)
 
+([TOC](#table-of-contents))
+
 ### Function: FindRandomLivingActorFromRef (Global)
 `Actor Function FindRandomLivingActorFromRef(ObjectReference arCenter, float afRadius) global`
 
 Finds a random living actor within a given radius of a reference
+
+([TOC](#table-of-contents))
 
 ### Function: ForceDisableSSRDirLight (Global)
 `Function ForceDisableSSRDirLight( bool abDisableSSR, bool abDisableDirLight ) native global`
 
 Disable SSR, and/or directional lighting. Note: disable state reset after 240 frames if this function is not continually called.
 
+([TOC](#table-of-contents))
+
 ### Function: ForceThirdPerson (Global)
 `Function ForceThirdPerson() native global`
 
 Make the player got to 3rd person camera mode
+
+([TOC](#table-of-contents))
 
 ### Function: ForceFirstPerson (Global)
 `Function ForceFirstPerson() native global`
 
 Make the player got to 1st person camera mode
 
+([TOC](#table-of-contents))
+
 ### Function: GetXPForLevel (Global)
 `int Function GetXPForLevel(int auiLevel) native global`
 
 Return the total amount of XP required to get to the particular level (not the gap between two levels)
+
+([TOC](#table-of-contents))
 
 ### Function: ShowFirstPersonGeometry (Global)
 `Function ShowFirstPersonGeometry( bool abShow = true ) native global`
 
 Show the players first person geometry.
 
+([TOC](#table-of-contents))
+
 ### Function: ShowAllMapMarkers (Global)
 `Function ShowAllMapMarkers( ) native global`
 
 Show all the map markers on the world map.
+
+([TOC](#table-of-contents))
 
 ### Function: GameplayAutomatedTestComplete
 `Function GameplayAutomatedTestComplete( bool abSuccessful ) native global DebugOnly`
 
 Tell the code that the gameplay automated test has been completed.
 
+([TOC](#table-of-contents))
+
 ### Function: GetAggressionAV (Global)
 `ActorValue Function GetAggressionAV() native global`
 
 Get the Aggression Actor Value
+
+([TOC](#table-of-contents))
 
 ### Function: GetAgilityAV (Global)
 `ActorValue Function GetAgilityAV() native global`
 
 Get the Agility Actor Value
 
+([TOC](#table-of-contents))
+
 ### Function: GetAllLocations (Global)
 `Location[] Function GetAllLocations() native global`
 
 Returns a list of all Locations
+
+([TOC](#table-of-contents))
 
 ### Function: GetMatchingLocations (Native)
 `Location[] function GetMatchingLocations(Location ParentLocation = none, keyword[] WantedKeywords = none, keyword[] UnwantedKeywords = none, LocationRefType[] WantedRefTypes = none, LocationRefType[] UnwantedRefTypes = none,  bool MustFindAllWantedKeywords = true, bool MustNotFindAnyUnwantedKeywords = true, bool MustFindAllWantedRefTypes = true, bool MustNotFindAnyUnwantedRefTypes = true, int LimitOfLocationsToReturn = 0) Global native`
@@ -2701,6 +2855,8 @@ Returns a list of all Locations
 
 `LimitOfLocationsToReturn` - if > 0, randomly select this many locations to return. If <= 0, return all matching locations
 
+([TOC](#table-of-contents))
+
 ### Function: GetMatchingLocation (Global)
 `Location function GetMatchingLocation(Location ParentLocation = none, keyword[] WantedKeywords = none, keyword[] UnwantedKeywords = none, LocationRefType[] WantedRefTypes = none, LocationRefType[] UnwantedRefTypes = none,  bool MustFindAllWantedKeywords = true, bool MustNotFindAnyUnwantedKeywords = true, bool MustFindAllWantedRefTypes = true, bool MustNotFindAnyUnwantedRefTypes = true) Global`
 
@@ -2724,38 +2880,54 @@ Returns a list of all Locations
 
 `MustNotFindAnyUnwantedRefTypes` - if true, locations must not have ANY of the RefTypes. If false, location must not have ALL of the RefTypes present at the same time
 
+([TOC](#table-of-contents))
+
 ### Function: GetCameraHeadingAngle (Global)
 `float Function GetCameraHeadingAngle(ObjectReference akTarget) native global`
 
 Gets the angle between the camera's heading and the target object in degrees - in the range from `-180` to `180`
+
+([TOC](#table-of-contents))
 
 ### Function: GetCaps (Global)
 `MiscObject Function GetCaps() global`
 
 Returns the caps misc item
 
+([TOC](#table-of-contents))
+
 ### Function: GetCredits (Global)
 `MiscObject Function GetCredits() global`
+
+([TOC](#table-of-contents))
 
 ### Function: GetCharismaAV (Global)
 `ActorValue Function GetCharismaAV() native global`
 
 Get the Charisma Actor Value
 
+([TOC](#table-of-contents))
+
 ### Function: GetConfidenceAV (Global)
 `ActorValue Function GetConfidenceAV() native global`
 
 Get the Confidence Actor Value
+
+([TOC](#table-of-contents))
 
 ### Function: GetDieRoll (Global)
 `int Function GetDieRoll(int MinResult = 1, int NumberOfSides = 100, int DebugDieRoll = -1) global`
 
 Get a die roll result
 
+([TOC](#table-of-contents))
+
 ### Function: GetDieRollSuccess (Global)
 `bool Function GetDieRollSuccess(int Chance, int MinResult = 1, int NumberOfSides = 100, int DebugDieRoll = -1, int ForcedDieRoll = -1) global`
 
 Get if a die roll result was a success
+
+([TOC](#table-of-contents))
 
 ### Function: GetDifficulty (Global)
 `int Function GetDifficulty() native global`
@@ -2770,85 +2942,119 @@ Type is as follows:
 - 4 - Very Hard
 - 5 - Survival w/ Hardcore
 
+([TOC](#table-of-contents))
+
 ### Function: GetEnduranceAV (Global)
 `ActorValue Function GetEnduranceAV() native global`
 
 Get the Endurance Actor Value
+
+([TOC](#table-of-contents))
 
 ### Function: GetForm (Global)
 `Form Function GetForm(int aiFormID) native global`
 
 Returns the form specified by the ID
 
+([TOC](#table-of-contents))
+
 ### Function: GetFormFromFile (Global)
 `Form Function GetFormFromFile(int aiFormID, string asFilename) native global`
 
 Returns the form specified by the ID originating in the given file
+
+([TOC](#table-of-contents))
 
 ### Function: GetGameSettingFloat (Global)
 `float Function GetGameSettingFloat(string asGameSetting) native global`
 
 Obtains the value of a float game setting
 
+([TOC](#table-of-contents))
+
 ### Function: GetGameSettingInt (Global)
 `int Function GetGameSettingInt(string asGameSetting) native global`
 
 Obtains the value of an int game setting
+
+([TOC](#table-of-contents))
 
 ### Function: GetGameSettingString (Global)
 `string Function GetGameSettingString(string asGameSetting) native global`
 
 Obtains the value of a string game setting
 
+([TOC](#table-of-contents))
+
 ### Function: GetGameSettingUInt (Global)
 `int Function GetGameSettingUInt(string asGameSetting) native global`
 
 Obtains the value of an unsigned int game setting
+
+([TOC](#table-of-contents))
 
 ### Function: GetGameSettingBool (Global)
 `bool Function GetGameSettingBool(string asGameSetting) native global`
 
 Obtains the value of a bool game setting
 
+([TOC](#table-of-contents))
+
 ### Function: GetHealthAV (Global)
 `ActorValue Function GetHealthAV() native global`
 
 Get the Health Actor Value
+
+([TOC](#table-of-contents))
 
 ### Function: GetIntelligenceAV (Global)
 `ActorValue Function GetIntelligenceAV() native global`
 
 Get the Intelligence Actor Value
 
+([TOC](#table-of-contents))
+
 ### Function: GetLuckAV (Global)
 `ActorValue Function GetLuckAV() native global`
 
 Get the Luck Actor Value
+
+([TOC](#table-of-contents))
 
 ### Function: GetInvulnerableAV (Global)
 `ActorValue Function GetInvulnerableAV() native global`
 
 Get the Invulnerable Actor Value
 
+([TOC](#table-of-contents))
+
 ### Function: GetPerceptionAV (Global)
 `ActorValue Function GetPerceptionAV() native global`
 
 Get the Perception Actor Value
+
+([TOC](#table-of-contents))
 
 ### Function: GetPlayer (Global)
 `Actor Function GetPlayer() native global`
 
 Returns the player actor
 
+([TOC](#table-of-contents))
+
 ### Function: GetPlayerActiveQuests (Global)
 `Quest[] Function GetPlayerActiveQuests() native global`
 
 Returns a list of quests that are active on the player
 
+([TOC](#table-of-contents))
+
 ### Function: GetPlayerActiveDialogueUnsaidInfo (Global)
 `int[] Function GetPlayerActiveDialogueUnsaidInfo() native global`
 
 Returns an array of how many unsaid topics are tied to each dialogue option in the active conversation
+
+([TOC](#table-of-contents))
 
 ### Function: GetPlayerFollowers (Global)
 `Actor[] Function GetPlayerFollowers( ) native global`
@@ -2857,45 +3063,63 @@ Returns a list of actors that are following the player (including both those run
 
 a Follow procedure and those flagged by their package to be treated as followers).
 
+([TOC](#table-of-contents))
+
 ### Function: GetPlayerLevel (Global)
 `int Function GetPlayerLevel() global`
 
 Returns the player's level
+
+([TOC](#table-of-contents))
 
 ### Function: GetPlayerGrabbedRef (Global)
 `ObjectReference Function GetPlayerGrabbedRef() native global`
 
 Returns the reference the player is currently grabbing
 
+([TOC](#table-of-contents))
+
 ### Function: GetPlayerRadioFrequency (Global)
 `float Function GetPlayerRadioFrequency() native global`
 
 Returns the current frequency setting of the player's radio
+
+([TOC](#table-of-contents))
 
 ### Function: GetPlayersLastRiddenHorse (Global)
 `Actor Function GetPlayersLastRiddenHorse() native global`
 
 Returns the horse last ridden by the player
 
+([TOC](#table-of-contents))
+
 ### Function: GetRealHoursPassed (Global)
 `float Function GetRealHoursPassed() native global`
 
 Returns the number of days spent in play
+
+([TOC](#table-of-contents))
 
 ### Function: GetSuspiciousAV (Global)
 `ActorValue Function GetSuspiciousAV() native global`
 
 Get the Suspicious Actor Value
 
+([TOC](#table-of-contents))
+
 ### Function: GetStrengthAV (Global)
 `ActorValue Function GetStrengthAV() native global`
 
 Get the Strength Actor Value
 
+([TOC](#table-of-contents))
+
 ### Function: GivePlayerCaps (Global)
 `Function GivePlayerCaps(int nCaps) global`
 
 Adds a specified amount of caps to the player
+
+([TOC](#table-of-contents))
 
 ### Function: HideContrabandScanWarning (Global)
 `Function HideContrabandScanWarning(bool abSkipCompletionAnim = false, bool abWasDetectionEvaded = false) native global`
@@ -2904,135 +3128,189 @@ Hides the Contraband Scan Warning, skipping or completing the scan as a success 
 
 If `abSkipCompletionAnim` is `true`, `abWasDetectionEvaded` will be ignored.
 
+([TOC](#table-of-contents))
+
 ### Function: HideHudMenus (Global)
 `Function HideHudMenus() native global`
 
 Hides the hud and spaceship hud menus.
+
+([TOC](#table-of-contents))
 
 ### Function: RemovePlayerCaps (Global)
 `Function RemovePlayerCaps(int nCaps) global`
 
 Removes a specified amount of caps from the player
 
+([TOC](#table-of-contents))
+
 ### Function: IncrementSkill (Global)
 `Function IncrementSkill(ActorValue akActorValue, int aiCount = 1) native global`
 
 Increment the given skill on the player by the given number of points
+
+([TOC](#table-of-contents))
 
 ### Function: IncrementStat (Global)
 `Function IncrementStat(string asStatName, int aiModAmount = 1) native global`
 
 Modifies the specified MiscStat by the given amount.
 
+([TOC](#table-of-contents))
+
 ### Function: IsActivateControlsEnabled (Global)
 `bool Function IsActivateControlsEnabled() native global`
 
 Are the activation controls enabled?
+
+([TOC](#table-of-contents))
 
 ### Function: IsAutomatedTestControllingPlayerInProgress
 `bool Function IsAutomatedTestControllingPlayerInProgress() native global DebugOnly`
 
 Is there an automated test controlling the player (bot) running currently?
 
+([TOC](#table-of-contents))
+
 ### Function: IsVATSControlsEnabled (Global)
 `bool Function IsVATSControlsEnabled() native global`
 
 Are the VATS controls enabled?
+
+([TOC](#table-of-contents))
 
 ### Function: IsVATSPlaybackActive (Global)
 `bool Function IsVATSPlaybackActive() native global`
 
 Is VATS playback active?
 
+([TOC](#table-of-contents))
+
 ### Function: IsCamSwitchControlsEnabled (Global)
 `bool Function IsCamSwitchControlsEnabled() native global`
 
 Are the camera switch controls enabled?
+
+([TOC](#table-of-contents))
 
 ### Function: IsFarTravelControlsEnabled (Global)
 `bool Function IsFarTravelControlsEnabled() native global`
 
 Is ship far travel enabled?
 
+([TOC](#table-of-contents))
+
 ### Function: IsFastTravelControlsEnabled (Global)
 `bool Function IsFastTravelControlsEnabled() native global`
 
 Is fast travel controls enabled? Returns `false` if `EnableFastTravel(false)` has been called
+
+([TOC](#table-of-contents))
 
 ### Function: IsFastTravelEnabled (Global)
 `bool Function IsFastTravelEnabled() native global`
 
 Is fast travel enabled?
 
+([TOC](#table-of-contents))
+
 ### Function: IsFavoritesControlsEnabled (Global)
 `bool Function IsFavoritesControlsEnabled() native global`
 
 Is favorites menu enabled?
+
+([TOC](#table-of-contents))
 
 ### Function: IsGravJumpControlsEnabled (Global)
 `bool Function IsGravJumpControlsEnabled() native global`
 
 Is ship grav jump enabled?
 
+([TOC](#table-of-contents))
+
 ### Function: IsGuardPursuingPlayer (Global)
 `bool Function IsGuardPursuingPlayer() native global`
 
 are any guards pursuing the player for crime?
+
+([TOC](#table-of-contents))
 
 ### Function: IsTakeoffControlsEnabled (Global)
 `bool Function IsTakeoffControlsEnabled() native global`
 
 Is ship takeoff enabled?
 
+([TOC](#table-of-contents))
+
 ### Function: IsFightingControlsEnabled (Global)
 `bool Function IsFightingControlsEnabled() native global`
 
 Are the fighting controls enabled?
+
+([TOC](#table-of-contents))
 
 ### Function: IsJournalControlsEnabled (Global)
 `bool Function IsJournalControlsEnabled() native global`
 
 Are the journal menu controls enabled?
 
+([TOC](#table-of-contents))
+
 ### Function: IsJumpingControlsEnabled (Global)
 `bool Function IsJumpingControlsEnabled() native global`
 
 Are the jumping controls enabled? (Note: Movement also enables/disables jumping)
+
+([TOC](#table-of-contents))
 
 ### Function: IsLookingControlsEnabled (Global)
 `bool Function IsLookingControlsEnabled() native global`
 
 Are the looking controls enabled?
 
+([TOC](#table-of-contents))
+
 ### Function: IsMenuControlsEnabled (Global)
 `bool Function IsMenuControlsEnabled() native global`
 
 Are the menu controls enabled?
+
+([TOC](#table-of-contents))
 
 ### Function: IsMovementControlsEnabled (Global)
 `bool Function IsMovementControlsEnabled() native global`
 
 Are the movement controls enabled?
 
+([TOC](#table-of-contents))
+
 ### Function: IsPluginInstalled (Global)
 `bool Function IsPluginInstalled(string asName) native global`
 
 Is the specified plugin (esm or esp) installed?
+
+([TOC](#table-of-contents))
 
 ### Function: IsPlayerInDialogue (Global)
 `bool Function IsPlayerInDialogue() native global`
 
 Is the player currently considered in dialogue?
 
+([TOC](#table-of-contents))
+
 ### Function: IsPlayerInMessageBox (Global)
 `bool Function IsPlayerInMessageBox() native global`
 
 Is the player currently being displayed a message box?
 
+([TOC](#table-of-contents))
+
 ### Function: IsPlayerInRadioRange (Global)
 `bool Function IsPlayerInRadioRange(float afFrequency) native global`
 
 Is the player within the outer radius of a transmitter using the given frequency?
+
+([TOC](#table-of-contents))
 
 ### Function: IsPlayerListening (Global)
 `bool Function IsPlayerListening(float afFrequency) native global`
@@ -3041,55 +3319,77 @@ Is the player actively listening to a transmitter using the given frequency.
 
 (Pipboy is on, set to a frequency that would receive the transmission, and within the transmitter's outer radius.)
 
+([TOC](#table-of-contents))
+
 ### Function: IsPlayerLoitering (Global)
 `bool Function IsPlayerLoitering() native global`
 
 Is the player loitering
+
+([TOC](#table-of-contents))
 
 ### Function: IsPlayerSpaceshipOwner (Global)
 `bool Function IsPlayerSpaceshipOwner(SpaceshipReference arRef) native global`
 
 Is the player an owner of this spaceship reference
 
+([TOC](#table-of-contents))
+
 ### Function: IsPlayerRadioOn (Global)
 `bool Function IsPlayerRadioOn() native global`
 
 Is the player's radio currently on?
+
+([TOC](#table-of-contents))
 
 ### Function: IsResearchComplete (Global)
 `bool Function IsResearchComplete( ResearchProject akResearchProject ) native global`
 
 has the player completed this research project
 
+([TOC](#table-of-contents))
+
 ### Function: IsSneakingControlsEnabled (Global)
 `bool Function IsSneakingControlsEnabled() native global`
 
 Are the sneaking controls enabled?
+
+([TOC](#table-of-contents))
 
 ### Function: PassTime (Global)
 `Function PassTime(int aiHours) native global`
 
 Pass time as if the player has waited the given number of hours.
 
+([TOC](#table-of-contents))
+
 ### Function: PlayBink (Global)
 `Function PlayBink(string asFileName, bool abInterruptible = false, bool abMuteAudio = true, bool abMuteMusic = true, bool abLetterbox = true, bool abIsNewGameBink = false ) native global`
 
 Plays a bink video - does not return until bink has finished, use with care!
+
+([TOC](#table-of-contents))
 
 ### Function: PlayBinkNoWait (Global)
 `Function PlayBinkNoWait(string asFileName, bool abInterruptible = false, bool abMuteAudio = true, bool abMuteMusic = true, bool abLetterbox = true, bool abIsNewGameBink = false, bool aPlayDuringLoadingScreen = false) native global`
 
 Plays a bink video, use with care!
 
+([TOC](#table-of-contents))
+
 ### Function: PrecacheCharGen (Global)
 `Function PrecacheCharGen() native global`
 
 Precaches character gen data.
 
+([TOC](#table-of-contents))
+
 ### Function: PrecacheCharGenClear (Global)
 `Function PrecacheCharGenClear() native global`
 
 Clears Precached character gen data.
+
+([TOC](#table-of-contents))
 
 ### Function: PopPlayerTo (Global)
 `bool Function PopPlayerTo(ObjectReference akTarget, float afXOffset = 0.0, float afYOffset = 0.0, float afZOffset = 0.0, bool abMatchRotation = true, bool abCheckForCollision = false) native global`
@@ -3098,150 +3398,210 @@ Pops the player to the location of the target without any load or screen fade. N
 
 If you have to move the player to a reference in another cell, use `MoveTo` instead.
 
+([TOC](#table-of-contents))
+
 ### Function: QueryStat (Global)
 `int Function QueryStat(string asStat) native global`
 
 Queries the given stat and returns its value
+
+([TOC](#table-of-contents))
 
 ### Function: QuitToMainMenu (Global)
 `Function QuitToMainMenu() native global`
 
 Forces the game back to the main menu
 
+([TOC](#table-of-contents))
+
 ### Function: RemoveFromAvailableCrew (Global)
 `Function RemoveFromAvailableCrew(Actor akActor) native global`
 
 Removes the specified actor from the player's list of available crew members.
+
+([TOC](#table-of-contents))
 
 ### Function: RemovePlayerOwnedShip (Global)
 `bool Function RemovePlayerOwnedShip(SpaceshipReference arRef) native global`
 
 Remove the specified spaceship from the player's owned ships
 
+([TOC](#table-of-contents))
+
 ### Function: RequestAutoSave (Global)
 `Function RequestAutoSave() native global`
 
 Request that an auto-save be made
+
+([TOC](#table-of-contents))
 
 ### Function: RequestDialogueSkip (Global)
 `Function RequestDialogueSkip() native global`
 
 Request that the dialogue menu skips the current line of dialogue
 
+([TOC](#table-of-contents))
+
 ### Function: RequestDialogueExit (Global)
 `Function RequestDialogueExit() native global`
 
 Request that the dialogue menu exits if possible
+
+([TOC](#table-of-contents))
 
 ### Function: RequestDialogueSelect (Global)
 `Function RequestDialogueSelect(int aiIndex) native global`
 
 Request to select a dialogue option
 
+([TOC](#table-of-contents))
+
 ### Function: RequestGameplayBotState (Global)
 `Function RequestGameplayBotState(ObjectReference arRef, int aiState) native global`
 
 Request to start a state with the target reference
+
+([TOC](#table-of-contents))
 
 ### Function: RequestMessageBoxSelect (Global)
 `Function RequestMessageBoxSelect(int aiIndex) native global`
 
 Request to select a MessageBox option
 
+([TOC](#table-of-contents))
+
 ### Function: RequestHUDRolloverRefresh (Global)
 `Function RequestHUDRolloverRefresh() native global`
 
 Request that the HUD's rollover refresh itself
+
+([TOC](#table-of-contents))
 
 ### Function: RequestModel (Global)
 `Function RequestModel(string asModelName) native global`
 
 Requests the specified model
 
+([TOC](#table-of-contents))
+
 ### Function: RequestSave (Global)
 `Function RequestSave() native global`
 
 Request that a normal save be made
+
+([TOC](#table-of-contents))
 
 ### Function: RequestSaveByName
 `Function RequestSaveByName(string asSaveName) native global DebugOnly`
 
 Request that a save with a specific name be made
 
+([TOC](#table-of-contents))
+
 ### Function: CreateStarbornGame (Global)
 `Function CreateStarbornGame() native global`
 
 Request that the game resets into NG+ with the current player character
+
+([TOC](#table-of-contents))
 
 ### Function: RewardPlayerXP (Global)
 `Function RewardPlayerXP(int auiXPAmount, bool abDirect = false) native global`
 
 Rewards the player with XP, if direct is true, then will ignore various XP adjustments like entry points and intelligence
 
+([TOC](#table-of-contents))
+
 ### Function: ServeTime (Global)
 `Function ServeTime() native global`
 
 Has the player serve their prison time
+
+([TOC](#table-of-contents))
 
 ### Function: SetCameraTarget (Global)
 `Function SetCameraTarget(Actor arTarget) native global`
 
 Sets the camera target actor
 
+([TOC](#table-of-contents))
+
 ### Function: SetCharGenHUDMode (Global)
 `Function SetCharGenHUDMode(int aiCGHUDMode) native global`
 
 Sets or clears CharGen-specific HUD modes.
+
+([TOC](#table-of-contents))
 
 ### Function: SetHandscannerDistortionLevel (Global)
 `Function SetHandscannerDistortionLevel(int aLevel) native global`
 
 Sets the distortion level on the handscanner (0-3)
 
+([TOC](#table-of-contents))
+
 ### Function: SetInChargen (Global)
 `Function SetInChargen(bool abDisableSaving, bool abDisableWaiting, bool abShowControlsDisabledMessage) native global`
 
 Informs the game whether we are in CharGen or not
+
+([TOC](#table-of-contents))
 
 ### Function: SetPlayerAIDriven (Global)
 `Function SetPlayerAIDriven(bool abAIDriven = true) native global`
 
 Enables or disables the AI driven flag on Player
 
+([TOC](#table-of-contents))
+
 ### Function: SetPlayerOnElevator (Global)
 `Function SetPlayerOnElevator(bool abOnElevator= true) native global`
 
 Enables or disables the Player on Elevator flag
+
+([TOC](#table-of-contents))
 
 ### Function: TrySetPlayerHomeSpaceShip (Global)
 `bool Function TrySetPlayerHomeSpaceShip(ObjectReference akHomeShip) native global`
 
 Attempts to set the player's home ship
 
+([TOC](#table-of-contents))
+
 ### Function: GetPlayerHomeSpaceShip (Global)
 `SpaceshipReference Function GetPlayerHomeSpaceShip() native global`
 
 Gets the home ship of the player
+
+([TOC](#table-of-contents))
 
 ### Function: GetPlayerOwnedShips (Global)
 `SpaceshipReference[] Function GetPlayerOwnedShips() native global`
 
 Gets spaceships the player owns
 
+([TOC](#table-of-contents))
+
 ### Function: SetPlayerRadioFrequency (Global)
 `Function SetPlayerRadioFrequency(float afFrequency) native global`
 
 Sets the player's radio's current frequency
+
+([TOC](#table-of-contents))
 
 ### Function: SetPlayerReportCrime (Global)
 `Function SetPlayerReportCrime(bool abReportCrime = true) native global`
 
 Enables or disables  crime reporting on Player
 
+([TOC](#table-of-contents))
+
 ### Function: SetSittingRotation (Global)
 `Function SetSittingRotation(float afValue) native global`
 
 Set the players sitting camera rotation - in degrees, offset from the standard angle.
+
+([TOC](#table-of-contents))
 
 ### Function: ShakeCamera (Global)
 `Function ShakeCamera(ObjectReference akSource = None, float afStrength = 0.5, float afDuration = 0.0) native global`
@@ -3252,20 +3612,28 @@ Strength is clamped from 0 to 1
 
 Duration in seconds. By default (0.0) use the game setting.
 
+([TOC](#table-of-contents))
+
 ### Function: ShakeController (Global)
 `Function ShakeController(float afSmallMotorStrength, float afBigMotorStreangth, float afDuration) native global`
 
 Shakes the controller for the specified length of time (in seconds). The strength values are clamped from 0 to 1
+
+([TOC](#table-of-contents))
 
 ### Function: SetLocalTime (Global)
 `Function SetLocalTime(float afLocalTime) native global`
 
 Rotates the current planet such that the local time will match the specified time
 
+([TOC](#table-of-contents))
+
 ### Function: GetLocalTime (Global)
 `float Function GetLocalTime() native global`
 
 Get the local time in normalized 24-hour day scale for this planet
+
+([TOC](#table-of-contents))
 
 ### Function: ShowContrabandScanWarning (Global)
 `Function ShowContrabandScanWarning(int aiChanceToEvadeDetection, bool abScanInProgress = false) native global`
@@ -3276,69 +3644,99 @@ Shows the Contraband Scan Warning.
 
 `abScanInProgress`: a boolean that specifies whether a security scan is in progress.
 
+([TOC](#table-of-contents))
+
 ### Function: ShowCustomWatchAlert (Global)
 `Function ShowCustomWatchAlert(string aAnimName) native global`
 
 Shows a custom watch animation on the HUD watch
+
+([TOC](#table-of-contents))
 
 ### Function: ShowFatigueWarningOnHUD (Global)
 `Function ShowFatigueWarningOnHUD() native global`
 
 Causes the Fatigue Warning to show on the HUD
 
+([TOC](#table-of-contents))
+
 ### Function: ShowMissionBoardMenu (Global)
 `Function ShowMissionBoardMenu(keyword akFilterByKeyword = None, int iFaction = -1) native global`
 
 Opens the mission board menu with an optional keyword parameter to filter the list
+
+([TOC](#table-of-contents))
 
 ### Function: ShowRaceMenu (Global)
 `Function ShowRaceMenu( ObjectReference akMenuTarget = None, int uiMode = 0, ObjectReference akMenuSpouseFemale = None, ObjectReference akMenuSpouseMale = None, ObjectReference akVendor = None ) native global`
 
 Displays the race/sex menu
 
+([TOC](#table-of-contents))
+
 ### Function: ShowGalaxyStarMapMenu (Global)
 `Function ShowGalaxyStarMapMenu() native global`
 
 Shows the Galaxy Star Map menu.
 
+([TOC](#table-of-contents))
+
 ### Function: ShowTitleSequenceMenu (Global)
 `Function ShowTitleSequenceMenu() native global`
+
+([TOC](#table-of-contents))
 
 ### Function: HideTitleSequenceMenu (Global)
 `Function HideTitleSequenceMenu() native global`
 
+([TOC](#table-of-contents))
+
 ### Function: StartTitleSequence (Global)
 `Function StartTitleSequence(string asSequenceName) native global`
+
+([TOC](#table-of-contents))
 
 ### Function: TriggerScreenBlood (Global)
 `Function TriggerScreenBlood(int aiValue) native global`
 
 Trigger screen blood with the given count
 
+([TOC](#table-of-contents))
+
 ### Function: PlayEventCamera (Global)
 `Function PlayEventCamera(CameraShot akCamera, ObjectReference akRef) native global`
 
 Play an event camera
+
+([TOC](#table-of-contents))
 
 ### Function: StartDialogueCameraOrCenterOnTarget (Global)
 `Function StartDialogueCameraOrCenterOnTarget(ObjectReference akCameraTarget = None) native global`
 
 start dialogue camera if in third person or in dialogue camera or swing the camera to speaker if in 1st
 
+([TOC](#table-of-contents))
+
 ### Function: StopDialogueCamera (Global)
 `Function StopDialogueCamera(bool abConsiderResume = false, bool abSwitchingTo1stP = false) native global`
 
 Stop dialogue camera
+
+([TOC](#table-of-contents))
 
 ### Function: TurnPlayerRadioOn (Global)
 `Function TurnPlayerRadioOn(bool abRadioOn = true) native global`
 
 Turns on/off the player's radio
 
+([TOC](#table-of-contents))
+
 ### Function: UsingGamepad (Global)
 `bool Function UsingGamepad() native global`
 
 Returns true if we're using a gamepad
+
+([TOC](#table-of-contents))
 
 ### Function: Warning
 `Function Warning(string asMessage) native global betaOnly`
@@ -3348,95 +3746,133 @@ Issue a warning to the script log and warning system
 ## Script: Math
 `Scriptname Math Native Hidden`
 
+([TOC](#table-of-contents))
+
 ### Function: abs
 float Function abs(float afValue) global native
 
 Calculates the absolute value of the passed in value - N for N, and N for (-N)
+
+([TOC](#table-of-contents))
 
 ### Function: acos (Native)
 `float Function acos(float afValue) global native`
 
 Calculates the arccosine of the passed in value, returning degrees
 
+([TOC](#table-of-contents))
+
 ### Function: asin (Native)
 `float Function asin(float afValue) global native`
 
 Calculates the arcsine of the passed in value, returning degrees
+
+([TOC](#table-of-contents))
 
 ### Function: atan (Native)
 `float Function atan(float afValue) global native`
 
 Calculates the arctangent of the passed in value, returning degrees
 
+([TOC](#table-of-contents))
+
 ### Function: Ceiling (Native)
 `int Function Ceiling(float afValue) global native`
 
 Calculates the ceiling of the passed in value - the smallest integer greater than or equal to the value
+
+([TOC](#table-of-contents))
 
 ### Function: cos (Native)
 `float Function cos(float afValue) global native`
 
 Calculates the cosine of the passed in value (in degrees)
 
+([TOC](#table-of-contents))
+
 ### Function: DegreesToRadians (Native)
 `float Function DegreesToRadians(float afDegrees) global native`
 
 Converts degrees to radians
+
+([TOC](#table-of-contents))
 
 ### Function: Floor (Native)
 `int Function Floor(float afValue) global native`
 
 Calculates the floor of the passed in value - the largest integer less than or equal to the value
 
+([TOC](#table-of-contents))
+
 ### Function: pow (Native)
 `float Function pow(float x, float y) global native`
 
 Calculates x raised to the y power
+
+([TOC](#table-of-contents))
 
 ### Function: RadiansToDegrees (Native)
 `float Function RadiansToDegrees(float afRadians) global native`
 
 Converts radians to degrees
 
+([TOC](#table-of-contents))
+
 ### Function: sin (Native)
 `float Function sin(float afValue) global native`
 
 Calculates the sine of the passed in value (in degrees)
+
+([TOC](#table-of-contents))
 
 ### Function: sqrt (Native)
 `float Function sqrt(float afValue) global native`
 
 Calculate the square root of the passed in value
 
+([TOC](#table-of-contents))
+
 ### Function: tan (Native)
 `float Function tan(float afValue) global native`
 
 Calculates the tangent of the passed in value (in degrees)
+
+([TOC](#table-of-contents))
 
 ### Function: Max (Global)
 `float Function Max(float afValue1, float afValue2) global`
 
 return the max of the two numbers
 
+([TOC](#table-of-contents))
+
 ### Function: Min (Global)
 `float Function Min(float afValue1, float afValue2) global`
 
 return the min of the two numbers
+
+([TOC](#table-of-contents))
 
 ### Function: Clamp (Global)
 `float Function Clamp(float ValueToClamp, float afValueMin, float afValueMax) global`
 
 return clamped value
 
+([TOC](#table-of-contents))
+
 ### Function: Normalize (Global)
 `float Function Normalize(float afValue, float afMin, float afMax) global`
 
 return a normalized value between 0 and 1
 
+([TOC](#table-of-contents))
+
 ### Function: Round (Global)
 `int Function Round(float afValueToRound) global`
 
 rounds away from zero if decimal part is >= 0.5 otherwise rounds towards zero
+
+([TOC](#table-of-contents))
 
 ### Function: ExtractDigit (Global)
 `int Function ExtractDigit(int number, int position, int NonExistentDigit = -1) global`
@@ -3455,30 +3891,42 @@ examples:
 
 `ExtractDigit(567, 999, 0) == 0`
 
+([TOC](#table-of-contents))
+
 ### Function: HoursAsDays (Global)
 `float Function HoursAsDays(float afHours) global`
 
 return a number days for a number of hours - useful for doing math with `GameDaysPassed`, etc.
+
+([TOC](#table-of-contents))
 
 ### Function: MinutesAsDays (Global)
 `float Function MinutesAsDays(float afMinutes) global`
 
 return a number days for a number of minutes - useful for doing math with `GameDaysPassed`, etc.
 
+([TOC](#table-of-contents))
+
 ### Function: SecondsAsDays (Global)
 `float Function SecondsAsDays(float afSeconds) global`
 
 return a number of days for a number of seconds - useful for doing math with `GameDaysPassed`, etc.
+
+([TOC](#table-of-contents))
 
 ### Function: DaysAsHours (Global)
 `float Function DaysAsHours(float afDays) global`
 
 return a number of hours for a number of days - useful for doing math with `GameDaysPassed`, etc.
 
+([TOC](#table-of-contents))
+
 ### Function: DaysAsMinutes (Global)
 `float Function DaysAsMinutes(float afDays) global`
 
 return a number of Minutes for a number of days - useful for doing math with `GameDaysPassed`, etc.
+
+([TOC](#table-of-contents))
 
 ### Function: DaysAsSeconds (Global)
 `float Function DaysAsSeconds(float afDays) global`
@@ -3488,10 +3936,14 @@ return a number of Seconds for a number of days - useful for doing math with `Ga
 ## Script: ScriptObject
 `Scriptname ScriptObject Native Hidden`
 
+([TOC](#table-of-contents))
+
 ### Event: OnActorValueChanged
 `Event OnActorValueChanged(ObjectReference akObjRef, ActorValue akActorValue)`
 
 Event called when an actor value changed for a specified actor and actor value - must register for this event.
+
+([TOC](#table-of-contents))
 
 ### Event: OnActorValueGreaterThan
 `Event OnActorValueGreaterThan(ObjectReference akObjRef, ActorValue akActorValue)`
@@ -3500,6 +3952,8 @@ Event called when an actor value changed for a specified actor and actor value t
 
 Must register for this event. Must also re-register every time it is called.
 
+([TOC](#table-of-contents))
+
 ### Event: OnActorValueLessThan
 `Event OnActorValueLessThan(ObjectReference akObjRef, ActorValue akActorValue)`
 
@@ -3507,20 +3961,28 @@ Event called when an actor value changed for a specified actor and actor value t
 
 Must register for this event. Must also re-register every time it is called.
 
+([TOC](#table-of-contents))
+
 ### Event: OnAffinityEventSent
 `Event OnAffinityEventSent(AffinityEvent akAffinityEvent, ObjectReference akTarget)`
 
 Received when an affinity event is run (after registering)
+
+([TOC](#table-of-contents))
 
 ### Event: OnAnimationEvent
 `Event OnAnimationEvent(ObjectReference akSource, string asEventName)`
 
 Animation event, sent when an object we are listening to hits one of the events we are listening for
 
+([TOC](#table-of-contents))
+
 ### Event: OnAnimationEventUnregistered
 `Event OnAnimationEventUnregistered(ObjectReference akSource, string asEventName)`
 
 Event sent when you have been unregistered from receiving an animation event because the target object's animation graph has been unloaded
+
+([TOC](#table-of-contents))
 
 ### Event: OnBeginState
 `Event OnBeginState(string asOldState)`
@@ -3529,10 +3991,14 @@ Event called after the script's state changes - passing in the old state
 
 Not called on auto states when the script is first initialized
 
+([TOC](#table-of-contents))
+
 ### Event: OnChallengeCompleted
 `Event OnChallengeCompleted(ObjectReference akOwner, Challenge akChallenge)`
 
 Event called when a challenge is completed
+
+([TOC](#table-of-contents))
 
 ### Event: OnDistanceLessThan
 `Event OnDistanceLessThan(ObjectReference akObj1, ObjectReference akObj2, float afDistance, int aiEventID)`
@@ -3543,6 +4009,8 @@ Obj1 and Obj2 are interchangeable.
 
 check the event ID to make sure it's the event you're expecting
 
+([TOC](#table-of-contents))
+
 ### Event: OnDistanceGreaterThan
 `Event OnDistanceGreaterThan(ObjectReference akObj1, ObjectReference akObj2, float afDistance, int aiEventID)`
 
@@ -3552,110 +4020,154 @@ Obj1 and Obj2 are interchangeable.
 
 check the event ID to make sure it's the event you're expecting
 
+([TOC](#table-of-contents))
+
 ### Event: OnEndState
 `Event OnEndState(string asNewState)`
 
 Event called before the script's state changes - passing in the new state
+
+([TOC](#table-of-contents))
 
 ### Event: OnGainLOS
 `Event OnGainLOS(ObjectReference akViewer, ObjectReference akTarget)`
 
 LOS event, sent whenever the viewer first sees the target (after registering)
 
+([TOC](#table-of-contents))
+
 ### Event: OnHit
 `Event OnHit(ObjectReference akTarget, ObjectReference akAggressor, Form akSource, Projectile akProjectile, bool abPowerAttack, bool abSneakAttack, bool abBashAttack, bool abHitBlocked, string asMaterialName)`
 
 Event received when the target is hit by a source (weapon, spell, explosion) or projectile attack (after registering)
+
+([TOC](#table-of-contents))
 
 ### Event: OnInit
 `Event OnInit()`
 
 Event sent as soon as all of the scripts properties have received a value, and before any other event can be received. This should be used to set up any internal variables you have, but keep in mind that the world may not exist or be completely loaded yet.
 
+([TOC](#table-of-contents))
+
 ### Event: OnLostLOS
 `Event OnLostLOS(ObjectReference akViewer, ObjectReference akTarget)`
 
 Lost LOS event, sent whenever the viewer first loses sight of the target (after registering)
+
+([TOC](#table-of-contents))
 
 ### Event: OnMagicEffectApply
 `Event OnMagicEffectApply(ObjectReference akTarget, ObjectReference akCaster, MagicEffect akEffect)`
 
 Event received when a magic affect is being applied to the target (after registering)
 
+([TOC](#table-of-contents))
+
 ### Event: OnMenuOpenCloseEvent
 `Event OnMenuOpenCloseEvent(string asMenuName, bool abOpening)`
 
 Event received when a menu opens/closes
+
+([TOC](#table-of-contents))
 
 ### Event: OnPlayerFastTravel
 `Event OnPlayerFastTravel()`
 
 Received when the player fast travels(after registering)
 
+([TOC](#table-of-contents))
+
 ### Event: OnPlayerSleepStart
 `Event OnPlayerSleepStart(float afSleepStartTime, float afDesiredSleepEndTime, ObjectReference akBed)`
 
 Received when the player sleeps. Start and desired end time are in game time days (after registering)
+
+([TOC](#table-of-contents))
 
 ### Event: OnPlayerSleepStop
 `Event OnPlayerSleepStop(bool abInterrupted, ObjectReference akBed)`
 
 Received when the player stops sleeping - whether naturally or interrupted (after registering)
 
+([TOC](#table-of-contents))
+
 ### Event: OnPlayerTeleport
 `Event OnPlayerTeleport()`
 
 Received when the player teleports (load door, fast travel, moveto) (after registering)
+
+([TOC](#table-of-contents))
 
 ### Event: OnPlayerWaitStart
 `Event OnPlayerWaitStart(float afWaitStartTime, float afDesiredWaitEndTime)`
 
 Received when the player waits. Start and desired end time are in game time days (after registering)
 
+([TOC](#table-of-contents))
+
 ### Event: OnPlayerWaitStop
 `Event OnPlayerWaitStop(bool abInterrupted)`
 
 Received when the player stops waiting - whether naturally or interrupted (after registering)
+
+([TOC](#table-of-contents))
 
 ### Event: OnRadiationDamage
 `Event OnRadiationDamage(ObjectReference akTarget, bool abIngested)`
 
 Event received when a target takes radiation damage
 
+([TOC](#table-of-contents))
+
 ### Event: OnTimer
 `Event OnTimer(int aiTimerID)`
 
 Timer event, sent when a timer on this script expires. The ID of the expired timer is passed in as the parameter. This event is sent only once for each timer that expires.
+
+([TOC](#table-of-contents))
 
 ### Event: OnTimerGameTime
 `Event OnTimerGameTime(int aiTimerID)`
 
 Timer event, sent when a game-time timer on this script expires. The ID of the expired timer is passed in as the parameter. This event is sent only once for each timer that expires.
 
+([TOC](#table-of-contents))
+
 ### Event: OnTrackedStatsEvent
 `Event OnTrackedStatsEvent(string arStatName, int aiStatValue)`
 
 Event received when a tracked stat is updated for the player
+
+([TOC](#table-of-contents))
 
 ### Event: OnStarmapTargetSelectEvent
 `Event OnStarmapTargetSelectEvent(Location aSite)`
 
 Event sent from the Starmap to cue dialogue
 
+([TOC](#table-of-contents))
+
 ### Event: OnPlanetSiteSelectEvent
 `Event OnPlanetSiteSelectEvent(Location aSite)`
 
 Event sent from the PlanetLandingSiteSelectMenu to cue dialogue
+
+([TOC](#table-of-contents))
 
 ### Event: OnTutorialEvent
 `Event OnTutorialEvent(String asEventName, Message aMessage)`
 
 Occurrence of a tutorial-related event
 
+([TOC](#table-of-contents))
+
 ### Event: OnGameplayOptionChanged
 `Event OnGameplayOptionChanged(GameplayOption[] aChangedOptions)`
 
 Occurrence of a GameplayOptionChanged event from the settings menu
+
+([TOC](#table-of-contents))
 
 ### Function: AddInventoryEventFilter
 `Function AddInventoryEventFilter(Form akFilter) native protected selfonly`
@@ -3664,45 +4176,63 @@ Add an inventory event filter to this effect. Item added/removed events matching
 
 Objects without filters CANNOT receive inventory add/remove events!
 
+([TOC](#table-of-contents))
+
 ### Function: CallFunction (Native)
 `Var Function CallFunction(string asFuncName, Var[] aParams) native`
 
 Calls a member function on this script specified by name. Note that the compiler cannot check that the function exists, nor that the parameters are the right type. It will also not be able to auto-cast, so you must pre-cast the parameters to the right type (derived or parent types won't work). Will error if the function is not valid or doesn't exist on the object
+
+([TOC](#table-of-contents))
 
 ### Function: CallFunctionNoWait (Native)
 `Function CallFunctionNoWait(string asFuncName, Var[] aParams) native`
 
 Calls a member function on this script without waiting for it to return. Note that the compiler cannot check that the function exists, nor that the parameters are the right type. It will also not be able to auto-cast, so you must pre-cast the parameters to the right type (derived or parent types won't work). Will error if the function is not valid or doesn't exist on the object
 
+([TOC](#table-of-contents))
+
 ### Function: CancelTimer
 `Function CancelTimer(int aiTimerID = 0) native protected selfonly`
 
 Cancels a pending timer on this script with the specified ID
+
+([TOC](#table-of-contents))
 
 ### Function: CancelTimerGameTime
 `Function CancelTimerGameTime(int aiTimerID = 0) native protected selfonly`
 
 Cancels a pending game-time timer on this script with the specified ID
 
+([TOC](#table-of-contents))
+
 ### Function: GetPropertyValue (Native)
 `Var Function GetPropertyValue(string asPropertyName) native`
 
 Gets the value of a property on this script specified by name. Note that the compiler cannot check that the property exists. Will error if the property doesn't exist on the object, or is write-only
+
+([TOC](#table-of-contents))
 
 ### Function: GetState
 `string Function GetState() protected selfonly`
 
 Obtains the script's current state
 
+([TOC](#table-of-contents))
+
 ### Function: GotoState
 `Function GotoState(string asNewState) protected selfonly`
 
 Sets the script's current state, calling the appropriate end/begin state events
 
+([TOC](#table-of-contents))
+
 ### Function: CastAs (Native)
 `ScriptObject Function CastAs(string asScriptName) native`
 
 Attempts to cast this object as the specified script. The compiler won't type check this cast, and the cast may fail. But this will allow you to point at the specific script you want without adding a dependency on said script (for when it is part of a mod or DLC that the user may not have installed). If the type doesn't exist or the cast fails it will return None
+
+([TOC](#table-of-contents))
 
 ### Function: PauseTimer
 `Function PauseTimer(int aiTimerID, bool abPause = true) native protected selfonly`
@@ -3713,6 +4243,8 @@ it will attempt to pause if `abPause` is true or resume if false
 
 If the timer is already in the requested state nothing happens.
 
+([TOC](#table-of-contents))
+
 ### Function: PauseTimerGameTime
 `Function PauseTimerGameTime(int aiTimerID, bool abPause = true) native protected selfonly`
 
@@ -3722,15 +4254,21 @@ It will attempt to pause if abPause is true or resume if false
 
 If the timer is already in the requested state nothing happens.
 
+([TOC](#table-of-contents))
+
 ### Function: IsBoundGameObjectAvailable (Native)
 `bool Function IsBoundGameObjectAvailable() native`
 
 Returns true if this object is attached to an in-game object and that object is available to be operated on. If this returns false then any form, alias, or active magic effect native functions will most likely fail.
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForActorValueChangedEvent
 `Function RegisterForActorValueChangedEvent(ObjectReference akObjRef, ActorValue akActorValue) native protected selfonly`
 
 Registers to receive an event when an actor value changed for a specified actor and actor value
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForActorValueGreaterThanEvent
 `Function RegisterForActorValueGreaterThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
@@ -3739,6 +4277,8 @@ Registers to receive an event when an actor value is changed for a specified act
 
 This must be re-registered for every time it is received if the script wants to keep receiving the event
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForActorValueLessThanEvent
 `Function RegisterForActorValueLessThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
 
@@ -3746,20 +4286,28 @@ Registers to receive an event when an actor value is changed for a specified act
 
 This must be re-registered for every time it is received if the script wants to keep receiving the event
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForAffinityEvent
 `Function RegisterForAffinityEvent(AffinityEvent akAffinityEvent) native protected selfonly`
 
 Register for the specified affinity event is fired
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForAnimationEvent
 `bool Function RegisterForAnimationEvent(ObjectReference akSender, string asEventName) native protected selfonly`
 
 Register for the specified animation event from the specified object - returns true if it successfully registered
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForChallengeEvents
 `Function RegisterForChallengeEvents() native protected selfonly`
 
 Register for challenge events
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForCustomEvent
 `Function RegisterForCustomEvent(ScriptObject akSender, CustomEventName asEventName) native protected selfonly`
@@ -3772,6 +4320,8 @@ For example, `MySpecialEvent` on `MyQuest` would be:
 
 `Event MyQuest.MySpecialEvent(MyQuest akSender, Var[] akParams)`
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForDetectionLOSGain
 `Function RegisterForDetectionLOSGain(Actor akViewer, ObjectReference akTarget) native protected selfonly`
 
@@ -3780,6 +4330,8 @@ Register for only the first detection-based LOS gain event between the viewer an
 If the viewer is already looking at the target, an event will be received almost immediately
 
 If the viewer is not the player, the target must be another actor
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForDetectionLOSLost
 `Function RegisterForDetectionLOSLost(Actor akViewer, ObjectReference akTarget) native protected selfonly`
@@ -3790,12 +4342,16 @@ If the viewer is already not looking at the target, an event will be received al
 
 If the viewer is not the player, the target must be another actor
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForDirectLOSGain
 `Function RegisterForDirectLOSGain(ObjectReference akViewer, ObjectReference akTarget, string asViewerNode = "", string asTargetNode = "") native protected selfonly`
 
 Register for only the first direct LOS gain event between the viewer and the target
 
 If the viewer is already looking at the target, an event will be received almost immediately
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForDirectLOSLost
 `Function RegisterForDirectLOSLost(ObjectReference akViewer, ObjectReference akTarget, string asViewerNode = "", string asTargetNode = "") native protected selfonly`
@@ -3804,15 +4360,21 @@ Register for only the first direct LOS lost event between the viewer and the tar
 
 If the viewer is already not looking at the target, an event will be received almost immediately
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForDistanceLessThanEvent
 `Function RegisterForDistanceLessThanEvent(ScriptObject akObj1, ScriptObject akObj2, float afDistance, int aiEventID = 0) native protected selfonly`
 
 Register for OnDistanceLessThan when the two objects are less than then afDistance apart. The two objects are interchangeable, and if you register for the two swapped it will simply update the distance. The objects may be reference or reference aliases. use a unique aiEventID to specify multiple events per object. Using the same id for multiple register commands will simply update the distance on the existing event
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForDistanceGreaterThanEvent
 `Function RegisterForDistanceGreaterThanEvent(ScriptObject akObj1, ScriptObject akObj2, float afDistance, int aiEventID = 0) native protected selfonly`
 
 Register for OnDistanceGreaterThan when the two objects are greater than then afDistance apart. The two objects are interchangeable, and if you register for the two swapped it will simply update the distance. The objects may be reference or reference aliases. use a unique aiEventID to specify multiple events per object. Using the same id for multiple register commands will simply update the distance  on the existing event
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForHitEvent
 `Function RegisterForHitEvent(ScriptObject akTarget, ScriptObject akAggressorFilter = None, Form akSourceFilter = None, Form akProjectileFilter = None, int aiPowerFilter = -1, int aiSneakFilter = -1, int aiBashFilter = -1, int aiBlockFilter = -1, bool abMatch = true) native protected selfonly`
@@ -3827,15 +4389,21 @@ If abMatch is false, then it matches anything that DOESN'T match the filter (NOT
 
 Objects without registrations CANNOT receive hit events!
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForHitEventAggressorRefArray
 `Function RegisterForHitEventAggressorRefArray(ScriptObject akTarget, ObjectReference[] akAggressorFilterRefArray, Form akSourceFilter = None, Form akProjectileFilter = None, int aiPowerFilter = -1, int aiSneakFilter = -1, int aiBashFilter = -1, int aiBlockFilter = -1, bool abMatch = true) protected selfonly`
 
 takes an array for aggressors and calls `RegisterForHitEvent` for each one as `akAggressorFilter`
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForHitEventAggressorFactionArray
 `Function RegisterForHitEventAggressorRefAliasArray(ScriptObject akTarget, ReferenceAlias[] akAggressorFilterRefAliasArray, Form akSourceFilter = None, Form akProjectileFilter = None, int aiPowerFilter = -1, int aiSneakFilter = -1, int aiBashFilter = -1, int aiBlockFilter = -1, bool abMatch = true) protected selfonly`
 
 takes an array for aggressors and calls `RegisterForHitEvent` for each one as `akAggressorFilter`
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForMagicEffectApplyEvent
 `Function RegisterForMagicEffectApplyEvent(ScriptObject akTarget, ScriptObject akCasterFilter = None, Form akEffectFilter = None, bool abMatch = true) native protected selfonly`
@@ -3848,25 +4416,35 @@ If abMatch is false, then it matches anything that DOESN'T match the filter (NOT
 
 Objects without registrations CANNOT receive magic effect apply events!
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForMenuOpenCloseEvent
 `Function RegisterForMenuOpenCloseEvent(string asMenuName) native protected selfonly`
 
 Registers this alias to receive events when menus are opened / closed
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForPlayerSleep
 `Function RegisterForPlayerSleep() native protected selfonly`
 
 Registers this form to receive events when the player sleeps and wakes up
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForPlayerTeleport
 `Function RegisterForPlayerTeleport() native protected selfonly`
 
 Registers this form to receive events when the player teleports (load door, fast travel, moveto)
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForPlayerWait
 `Function RegisterForPlayerWait() native protected selfonly`
 
 Registers this form to receive events when the player waits
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForRadiationDamageEvent
 `Function RegisterForRadiationDamageEvent(ScriptObject akTarget) native protected selfonly`
@@ -3876,6 +4454,8 @@ Registers for a single radiation damage event from the specified target.
 Targets can be actors, ref aliases, or ref collection aliases
 
 Objects without registrations CANNOT receive radiation damage events!
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForRemoteEvent
 `bool Function RegisterForRemoteEvent(ScriptObject akEventSource, ScriptEventName asEventName) native protected selfonly`
@@ -3894,6 +4474,8 @@ But OnDeath on a reference alias would be:
 
 Returns true if the registration succeeded
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForTrackedStatsEvent
 `Function RegisterForTrackedStatsEvent(string asStat, int aiThreshold) native protected selfonly`
 
@@ -3901,30 +4483,42 @@ Registers this script to receive a single-shot stat event when the stat meets or
 
 If the stat already meets or passes the threshold the event will be sent immediately
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForStarmapTargetSelectEvent
 `Function RegisterForStarmapTargetSelectEvent() native protected selfonly`
 
 Registers to receive events from Starmap menu
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForPlanetSiteSelectEvent
 `Function RegisterForPlanetSiteSelectEvent() native protected selfonly`
 
 Registers to receive events from PlanetLandingSiteSelectMenu
 
+([TOC](#table-of-contents))
+
 ### Function: RegisterForTutorialEvent
 `Function RegisterForTutorialEvent(String asEventName) native protected selfonly`
 
 Registers to receive tutorial-related events
+
+([TOC](#table-of-contents))
 
 ### Function: RegisterForGameplayOptionChangedEvent
 `Function RegisterForGameplayOptionChangedEvent() native protected selfonly`
 
 Registers to receive GameplayOptionChanged events from the settings menu
 
+([TOC](#table-of-contents))
+
 ### Function: RemoveAllInventoryEventFilters
 `Function RemoveAllInventoryEventFilters() native protected selfonly`
 
 Remove all inventory event filters from this effect - it will no longer receive any inventory add/remove events
+
+([TOC](#table-of-contents))
 
 ### Function: RemoveInventoryEventFilter
 `Function RemoveInventoryEventFilter(Form akFilter) native protected selfonly`
@@ -3933,115 +4527,161 @@ Remove an inventory event filter from this object. Item added/removed events mat
 
 Objects without filters CANNOT receive inventory add/remove events!
 
+([TOC](#table-of-contents))
+
 ### Function: SendCustomEvent
 `Function SendCustomEvent(CustomEventName asEvent, Var[] akArgs = None) native protected selfonly`
 
 Sends out a custom event from this object. The custom event must be defined using "`CustomEvent <name of event>`" somewhere in the script that sends it or its parents
+
+([TOC](#table-of-contents))
 
 ### Function: SetPropertyValue (Native)
 `Function SetPropertyValue(string asPropertyName, Var aValue) native`
 
 Sets a property value on this script specified by name. Note that the compiler cannot check that the property exists, nor that the value is the right type. It will also not be able to auto-cast, so you must pre-cast the value to the right type (derived or parent types won't work). Will error if the property is not valid, doesn't exist on the object, is read-only or an auto-property specified as const.
 
+([TOC](#table-of-contents))
+
 ### Function: SetPropertyValueNoWait (Native)
 `Function SetPropertyValueNoWait(string asPropertyName, Var aValue) native`
 
 Sets a property value on this script without waiting for it to return. Note that the compiler cannot check that the property exists, nor that the value is the right type. It will also not be able to auto-cast, so you must pre-cast the value to the right type (derived or parent types won't work). Will error if the property is not valid, doesn't exist on the object, is read-only or an auto-property specified as const.
+
+([TOC](#table-of-contents))
 
 ### Function: StartTimer
 `Function StartTimer(float afInterval, int aiTimerID = 0) native protected selfonly`
 
 Start a timer on this script with the specified ID. Interval is in seconds and the timer event will fire only once.
 
+([TOC](#table-of-contents))
+
 ### Function: StartTimerGameTime
 `Function StartTimerGameTime(float afInterval, int aiTimerID = 0) native protected selfonly`
 
 Start a game-time timer on this script with the specified ID. Interval is in hours and the timer event will fire only once.
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForActorValueChangedEvent
 `Function UnregisterForActorValueChangedEvent(ObjectReference akObjRef, ActorValue akActorValue) native protected selfonly`
 
 Unregister for the actor value changed event for the specified actor and actor value.
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForActorValueGreaterThanEvent
 `Function UnregisterForActorValueGreaterThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
 
 Unregister for the actor value greater than event for the specified actor, actor value and comparison value.
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForActorValueLessThanEvent
 `Function UnregisterForActorValueLessThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
 
 Unregister for the actor value greater than event for the specified actor, actor value and comparison value.
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForAffinityEvent
 `Function UnregisterForAffinityEvent(AffinityEvent akAffinityEvent) native protected selfonly`
 
 Unregister for an affinity event
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForAllActorValueEvents
 `Function UnregisterForAllActorValueEvents() native protected selfonly`
 
 Unregister for all actor value events
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForAllAffinityEvents
 `Function UnregisterForAllAffinityEvents() native protected selfonly`
 
 Unregister for all affinity events
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForAllEvents
 `Function UnregisterForAllEvents() native protected selfonly`
 
 Remove all event registrations - useful if you're trying to delete something and event registrations are keeping it around
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForAllCustomEvents
 `Function UnregisterForAllCustomEvents() native protected selfonly`
 
 Remove all custom event registrations
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForAllHitEvents
 `Function UnregisterForAllHitEvents(ScriptObject akTarget = None) native protected selfonly`
 
 Remove all hit event registrations - if target is `None` - ALL event registrations for this script are removed
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForAllMagicEffectApplyEvents
 `Function UnregisterForAllMagicEffectApplyEvents(ScriptObject akTarget = None) native protected selfonly`
 
 Remove all magic effect apply registrations - if target is `None` - ALL event registrations for this script are removed
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForAllMenuOpenCloseEvents
 `Function UnregisterForAllMenuOpenCloseEvents() native protected selfonly`
 
 Remove all menu open/close event registrations
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForAllRadiationDamageEvents
 `Function UnregisterForAllRadiationDamageEvents() native protected selfonly`
 
 Remove all radiation damage event registrations
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForAllRemoteEvents
 `Function UnregisterForAllRemoteEvents() native protected selfonly`
 
 Remove all remote event registrations
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForAllTrackedStatsEvents
 `Function UnregisterForAllTrackedStatsEvents() native protected selfonly`
 
 Remove all tracked stat event registrations
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForAnimationEvent
 `Function UnregisterForAnimationEvent(ObjectReference akSender, string asEventName) native protected selfonly`
 
 Unregister for the specified animation event from the specified object
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForChallengeEvents
 `Function UnregisterForChallengeEvents() native protected selfonly`
 
 Unregisters this form to receive events when challenges are completed
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForCustomEvent
 `Function UnregisterForCustomEvent(ScriptObject akSender, CustomEventName asEventName) native protected selfonly`
 
 Unregister for the specified custom event from the specified object
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForDistanceEvents
 `Function UnregisterForDistanceEvents(ScriptObject akObj1, ScriptObject akObj2, int aiEventID = -1) native protected selfonly`
@@ -4050,93 +4690,131 @@ Unregister for any distance events between the two objects (which are interchang
 
 specify event id to unregister for a specific event, -1 to unregister for all events matching the two objects
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForHitEvent
 `Function UnregisterForHitEvent(ScriptObject akTarget, ScriptObject akAggressorFilter = None, Form akSourceFilter = None, Form akProjectileFilter = None, int aiPowerFilter = -1, int aiSneakFilter = -1, int aiBashFilter = -1, int aiBlockFilter = -1, bool abMatch = true) native protected selfonly`
 
 Unregister for the specified hit event.
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForLOS
 `Function UnregisterForLOS(ObjectReference akViewer, ObjectReference akTarget) native protected selfonly`
 
 Unregister for any LOS events between the viewer and target
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForMagicEffectApplyEvent
 `Function UnregisterForMagicEffectApplyEvent(ScriptObject akTarget, ScriptObject akCasterFilter = None, Form akEffectFilter = None, bool abMatch = true) native protected selfonly`
 
 Unregister for the specified magic effect apply event.
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForMenuOpenCloseEvent
 `Function UnregisterForMenuOpenCloseEvent(string asMenuName) native protected selfonly`
 
 Unregister for the specified menu open/close event
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForPlayerSleep
 `Function UnregisterForPlayerSleep() native protected selfonly`
 
 Unregisters this form to receive events when the player sleeps and wakes up
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForPlayerTeleport
 `Function UnregisterForPlayerTeleport() native protected selfonly`
 
 Unregisters this form to receive events when the player teleports
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForPlayerWait
 `Function UnregisterForPlayerWait() native protected selfonly`
 
 Unregisters this form to receive events when the player waits
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForRadiationDamageEvent
 `Function UnregisterForRadiationDamageEvent(ScriptObject akTarget) native protected selfonly`
 
 Unregister for the specified radiation damage event
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForRemoteEvent
 `Function UnregisterForRemoteEvent(ScriptObject akEventSource, ScriptEventName asEventName) native protected selfonly`
 
 Unregister this script for the specified event from the specified sender
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForTrackedStatsEvent
 `Function UnregisterForTrackedStatsEvent(string asStat) native protected selfonly`
 
 Unregisters this script from receiving an event for the specified stat
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForTrackedStatsEventThreshold
 `Function UnregisterForTrackedStatsEventThreshold(string asStat, int aiThreshold) native protected selfonly`
 
 Unregisters this script from receiving an event for the specified stat at the specified threshold
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForStarmapTargetSelectEvent
 `Function UnregisterForStarmapTargetSelectEvent() native protected selfonly`
 
 Unregisters from receiving events from Starmap menu
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForPlanetSiteSelectEvent
 `Function UnregisterForPlanetSiteSelectEvent() native protected selfonly`
 
 Unregisters from receiving events from PlanetLandingSiteSelectMenu
+
+([TOC](#table-of-contents))
 
 ### Function: UnregisterForTutorialEvent
 `Function UnregisterForTutorialEvent( String asEventName ) native protected selfonly`
 
 Unregisters from receiving tutorial-related events
 
+([TOC](#table-of-contents))
+
 ### Function: UnregisterForGameplayOptionChangedEvent
 `Function UnregisterForGameplayOptionChangedEvent() native protected selfonly`
 
 Unregisters from receiving GameplayOptionChanged events from the settings menu
 
+([TOC](#table-of-contents))
+
 ### Script: ActiveMagicEffect
 `Scriptname ActiveMagicEffect extends ScriptObject Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Event: OnEffectStart
 `Event OnEffectStart(ObjectReference akTarget, Actor akCaster, MagicEffect akBaseEffect, float afMagnitude, float afDuration)`
 
 Event received when this effect is first started (OnInit may not have been run yet!)
 
+([TOC](#table-of-contents))
+
 #### Event: OnEffectFinish
 `Event OnEffectFinish(ObjectReference akTarget, Actor akCaster, MagicEffect akBaseEffect, float afMagnitude, float afDuration)`
 
 Event received when this effect is finished (effect may already be deleted, calling functions on this effect will fail)
+
+([TOC](#table-of-contents))
 
 #### Event: OnActivate
 `Event OnActivate(ObjectReference akActionRef)`
@@ -4147,6 +4825,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnBuilderMenuSelect
 `Event OnBuilderMenuSelect(ActorValue akActorValue)`
 
@@ -4155,6 +4835,8 @@ Event received when the produced resource on an Workshop producer/builder has ch
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnCellAttach
 `Event OnCellAttach()`
@@ -4165,6 +4847,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnCellDetach
 `Event OnCellDetach()`
 
@@ -4173,6 +4857,8 @@ Event received when this object's parent cell is detached
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnCellLoad
 `Event OnCellLoad()`
@@ -4183,6 +4869,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnClose
 `Event OnClose(ObjectReference akActionRef)`
 
@@ -4191,6 +4879,8 @@ Event received when this object is closed
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnContainerChanged
 `Event OnContainerChanged(ObjectReference akNewContainer, ObjectReference akOldContainer)`
@@ -4201,6 +4891,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnCrewAssigned
 `Event OnCrewAssigned(Actor akCrew, ObjectReference akAssignmentRef, ObjectReference akPreviousAssignmentRef)`
 
@@ -4209,6 +4901,8 @@ Event received when a reference has a crew member assigned.
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnCrewDismissed
 `Event OnCrewDismissed(Actor akCrew, ObjectReference akPreviousAssignmentRef)`
@@ -4219,6 +4913,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnDestroyed
 `Event OnDestroyed(ObjectReference akDestroyer)`
 
@@ -4227,6 +4923,8 @@ Event received when this reference is destroyed
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnDestructionStageChanged
 `Event OnDestructionStageChanged(int aiOldStage, int aiCurrentStage)`
@@ -4237,6 +4935,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnEnterFurniture
 `Event OnEnterFurniture(Actor akActionRef)`
 
@@ -4245,6 +4945,8 @@ Event received when this furniture is entered.
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnEquipped
 `Event OnEquipped(Actor akActor)`
@@ -4255,6 +4957,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnExitFurniture
 `Event OnExitFurniture(ObjectReference akActionRef)`
 
@@ -4263,6 +4967,8 @@ Event received when this furniture is exited.
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnGrab
 `Event OnGrab()`
@@ -4273,6 +4979,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnItemAdded
 `Event OnItemAdded(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akSourceContainer, int aiTransferReason)`
 
@@ -4281,6 +4989,8 @@ Event received when an item is added to this object's inventory. If the item is 
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnItemRemoved
 `Event OnItemRemoved(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akDestContainer, int aiTransferReason)`
@@ -4291,6 +5001,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnLoad
 `Event OnLoad()`
 
@@ -4299,6 +5011,8 @@ Event received when this object is completely loaded - will be fired every time 
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnLockStateChanged
 `Event OnLockStateChanged()`
@@ -4309,6 +5023,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnMapMarkerDiscovered
 `Event OnMapMarkerDiscovered()`
 
@@ -4317,6 +5033,8 @@ Received when this map marker is discovered
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnObjectRepaired
 `Event OnObjectRepaired(ObjectReference akReference)`
@@ -4327,6 +5045,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnObjectDestroyed
 `Event OnObjectDestroyed(ObjectReference akReference)`
 
@@ -4335,6 +5055,8 @@ Event received when an item has been destroyed
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnOpen
 `Event OnOpen(ObjectReference akActionRef)`
@@ -4345,6 +5067,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnOutpostItemPowerOff
 `Event OnOutpostItemPowerOff(ObjectReference akPoweredItem)`
 
@@ -4353,6 +5077,8 @@ Event received when an Outpost item loses power
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnOutpostItemPowerOn
 `Event OnOutpostItemPowerOn(ObjectReference akPoweredItem, ObjectReference akPowerGenerator)`
@@ -4363,6 +5089,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnPipboyRadioDetection
 `Event OnPipboyRadioDetection( bool abDetected )`
 
@@ -4371,6 +5099,8 @@ Event that occurs when the Pipboy enters/leaves the outer-radius of this radio r
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerDialogueTarget
 `Event OnPlayerDialogueTarget()`
@@ -4381,6 +5111,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnPowerOn
 `Event OnPowerOn(ObjectReference akPowerGenerator)`
 
@@ -4389,6 +5121,8 @@ Event received when a workshop item receives power
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnPowerOff
 `Event OnPowerOff()`
@@ -4399,6 +5133,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnQuickContainerOpened
 `Event OnQuickContainerOpened()`
 
@@ -4407,6 +5143,8 @@ Received if the quick container opens
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnRead
 `Event OnRead()`
@@ -4417,6 +5155,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnRelease
 `Event OnRelease()`
 
@@ -4425,6 +5165,8 @@ Event received when this object is released by the player
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnReset
 `Event OnReset()`
@@ -4435,6 +5177,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnScanned
 `Event OnScanned()`
 
@@ -4443,6 +5187,8 @@ Received when this object is scanned
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnSell
 `Event OnSell(Actor akSeller)`
@@ -4453,6 +5199,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnTerminalMenuItemRun
 `Event OnTerminalMenuItemRun(int auiMenuItemID, TerminalMenu akTerminalBase, ObjectReference akTerminalRef)`
 
@@ -4461,6 +5209,8 @@ Received if terminal object has menu item clicked
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnWorkshopCargoLinkChanged
 `Event OnWorkshopCargoLinkChanged(ObjectReference akOldTarget, ObjectReference akNewTarget)`
@@ -4471,6 +5221,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnSpellCast
 `Event OnSpellCast(Form akSpell)`
 
@@ -4479,6 +5231,8 @@ Event received when a spell is cast by this object
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnTranslationAlmostComplete
 `Event OnTranslationAlmostComplete()`
@@ -4489,6 +5243,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnTranslationComplete
 `Event OnTranslationComplete()`
 
@@ -4497,6 +5253,8 @@ Event received when translation is complete (from a call to TranslateTo)
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnTranslationFailed
 `Event OnTranslationFailed()`
@@ -4507,6 +5265,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnTrapHitStart
 `Event OnTrapHitStart(ObjectReference akTarget, float afXVel, float afYVel, float afZVel, float afXPos, float afYPos, float afZPos, int aeMaterial, bool abInitialHit, int aeMotionType)`
 
@@ -4515,6 +5275,8 @@ Event received when this starts hitting a target
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnTrapHitStop
 `Event OnTrapHitStop(ObjectReference akTarget)`
@@ -4525,6 +5287,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnTriggerEnter
 `Event OnTriggerEnter(ObjectReference akActionRef)`
 
@@ -4533,6 +5297,8 @@ Event received when this trigger volume is entered
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnTriggerLeave
 `Event OnTriggerLeave(ObjectReference akActionRef)`
@@ -4543,6 +5309,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnUnequipped
 `Event OnUnequipped(Actor akActor)`
 
@@ -4551,6 +5319,8 @@ Event received when this object is unequipped by an actor
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnUnload
 `Event OnUnload()`
@@ -4561,6 +5331,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnWorkshopFlyCam
 `Event OnWorkshopFlyCam(bool aStart)`
 
@@ -4569,6 +5341,8 @@ Event received when the player enters or leaves Workshop FlyCam
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnWorkshopMode
 `Event OnWorkshopMode(bool aStart)`
@@ -4579,6 +5353,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnWorkshopObjectGrabbed
 `Event OnWorkshopObjectGrabbed(ObjectReference akReference)`
 
@@ -4587,6 +5363,8 @@ Event received when the player grabs an existing object reference for edit while
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnWorkshopObjectMoved
 `Event OnWorkshopObjectMoved(ObjectReference akReference)`
@@ -4597,6 +5375,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnWorkshopObjectPlaced
 `Event OnWorkshopObjectPlaced(ObjectReference akReference)`
 
@@ -4605,6 +5385,8 @@ Event received when a workshop item is placed in the world
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnWorkshopObjectRemoved
 `Event OnWorkshopObjectRemoved(ObjectReference akReference)`
@@ -4615,6 +5397,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnWorkshopOutputLink
 `Event OnWorkshopOutputLink(ObjectReference akSource, ObjectReference akTarget)`
 
@@ -4623,6 +5407,8 @@ Event received when a new Output Link is created at a Workshop.
 Received from the actor this effect is attached to
 
 Event from object reference
+
+([TOC](#table-of-contents))
 
 #### Event: OnWorkshopNPCTransfer
 `Event OnWorkshopNPCTransfer(Location akNewWorkshop, Keyword akActionKW)`
@@ -4633,6 +5419,8 @@ Received from the actor this effect is attached to
 
 Event from object reference
 
+([TOC](#table-of-contents))
+
 #### Event: OnActorActivatedRef
 `Event OnActorActivatedRef(ObjectReference akActivatedRef)`
 
@@ -4641,6 +5429,8 @@ Event received when this actor activates a ref
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnAffinityEvent
 `Event OnAffinityEvent(AffinityEvent akAffinityEvent, ActorValue akActorValue, GlobalVariable akReactionValue, ObjectReference akTarget)`
@@ -4651,6 +5441,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnCombatListAdded
 `Event OnCombatListAdded(Actor akTarget)`
 
@@ -4660,6 +5452,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnCombatListRemoved
 `Event OnCombatListRemoved(Actor akTarget)`
 
@@ -4668,6 +5462,8 @@ Event that is triggered when this actor removes another actor from its combat li
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnCombatStateChanged
 `Event OnCombatStateChanged(ObjectReference akTarget, int aeCombatState)`
@@ -4685,6 +5481,8 @@ State is as follows:
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnCommandModeCompleteCommand
 `Event OnCommandModeCompleteCommand(int aeCommandType, ObjectReference akTarget)`
@@ -4723,6 +5521,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnCommandModeEnter
 `Event OnCommandModeEnter()`
 
@@ -4732,6 +5532,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnCommandModeExit
 `Event OnCommandModeExit()`
 
@@ -4740,6 +5542,8 @@ Event received when the player ends commanding this actor.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnCommandModeGiveCommand
 `Event OnCommandModeGiveCommand(int aeCommandType, ObjectReference akTarget)`
@@ -4778,6 +5582,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnCompanionDismiss
 `Event OnCompanionDismiss()`
 
@@ -4786,6 +5592,8 @@ Received when player dismisses teammate companion
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnConsciousnessStateChanged
 `Event OnConsciousnessStateChanged(bool abUnconscious)`
@@ -4796,6 +5604,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnCripple
 `Event OnCripple(ActorValue akActorValue, bool abCrippled)`
 
@@ -4804,6 +5614,8 @@ Received immediately after a limb has become crippled or uncrippled.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnDeferredKill
 `Event OnDeferredKill(Actor akKiller)`
@@ -4814,6 +5626,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnDeath
 `Event OnDeath(ObjectReference akKiller)`
 
@@ -4822,6 +5636,8 @@ Event that is triggered when this actor finishes dying
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnDifficultyChanged
 `Event OnDifficultyChanged(int aOldDifficulty, int aNewDifficulty)`
@@ -4846,6 +5662,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnDying
 `Event OnDying(ObjectReference akKiller)`
 
@@ -4854,6 +5672,8 @@ Event that is triggered when this actor begins dying
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnEnterBleedout
 `Event OnEnterBleedout()`
@@ -4864,6 +5684,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnEnterOutpostBeaconMode
 `Event OnEnterOutpostBeaconMode()`
 
@@ -4872,6 +5694,8 @@ Event received when the player enters Outpost Beacon placement mode.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnEnterShipInterior
 `Event OnEnterShipInterior(ObjectReference akShip)`
@@ -4882,6 +5706,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnEnterSneaking
 `Event OnEnterSneaking()`
 
@@ -4890,6 +5716,8 @@ Event received when an actor enters sneaking.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnEscortWaitStart
 `Event OnEscortWaitStart()`
@@ -4900,6 +5728,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnEscortWaitStop
 `Event OnEscortWaitStop()`
 
@@ -4908,6 +5738,8 @@ Event received when this actor is in an Escort procedure and stops waiting becau
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnExitShipInterior
 `Event OnExitShipInterior(ObjectReference akShip)`
@@ -4918,6 +5750,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerFollowerWarp
 `Event OnPlayerFollowerWarp(ObjectReference akFollower)`
 
@@ -4926,6 +5760,8 @@ Event received when a player follower is warped
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnGetUp
 `Event OnGetUp(ObjectReference akFurniture)`
@@ -4936,6 +5772,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnHomeShipSet
 `Event OnHomeShipSet(SpaceshipReference akShip, SpaceshipReference akPrevious)`
 
@@ -4944,6 +5782,8 @@ Event that is triggered when the actors home ship is set.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerFailedPlotRoute
 `Event OnPlayerFailedPlotRoute(int aeFailedPlotReason)`
@@ -4964,6 +5804,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerModifiedShip
 `Event OnPlayerModifiedShip(SpaceshipReference akShip)`
 
@@ -4972,6 +5814,8 @@ Event that is triggered when an actor modifies a ship
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnItemEquipped
 `Event OnItemEquipped(Form akBaseObject, ObjectReference akReference)`
@@ -4982,6 +5826,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnItemUnequipped
 `Event OnItemUnequipped(Form akBaseObject, ObjectReference akReference)`
 
@@ -4990,6 +5836,8 @@ Event received when this actor unequips something - akReference may be None if o
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnKill
 `Event OnKill(ObjectReference akVictim)`
@@ -5000,6 +5848,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnLocationChange
 `Event OnLocationChange(Location akOldLoc, Location akNewLoc)`
 
@@ -5008,6 +5858,8 @@ Event that is triggered when this actor changes from one location to another
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPackageChange
 `Event OnPackageChange(Package akOldPackage)`
@@ -5018,6 +5870,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPackageEnd
 `Event OnPackageEnd(Package akOldPackage)`
 
@@ -5026,6 +5880,8 @@ Event received when this actor's package ends
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPackageStart
 `Event OnPackageStart(Package akNewPackage)`
@@ -5036,6 +5892,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPartialCripple
 `Event OnPartialCripple(ActorValue akActorValue, bool abCrippled)`
 
@@ -5044,6 +5902,8 @@ Received immediately after the limb of a robot (or other actor whose race allows
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPickLock
 `Event OnPickLock(ObjectReference akLockedRef, bool abCrime, bool abSucceeded, TerminalMenu akLockedTerminalMenu, int aiTerminalMenuItem)`
@@ -5054,6 +5914,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPickpocketFailed
 `Event OnPickpocketFailed()`
 
@@ -5062,6 +5924,8 @@ Received when the player fails to pickpocket this actor
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerCompleteResearch
 `Event OnPlayerCompleteResearch(ObjectReference akBench, Location akLocation, ResearchProject akProject)`
@@ -5072,6 +5936,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerCraftItem
 `Event OnPlayerCraftItem(ObjectReference akBench, Location akLocation, Form akCreatedItem)`
 
@@ -5080,6 +5946,8 @@ Received when player crafts an item
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerCreateRobot
 `Event OnPlayerCreateRobot(Actor akNewRobot)`
@@ -5090,6 +5958,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerEnterVertibird
 `Event OnPlayerEnterVertibird(ObjectReference akVertibird)`
 
@@ -5098,6 +5968,8 @@ Received when player enters vertibird
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerFallLongDistance
 `Event OnPlayerFallLongDistance(float afDamage)`
@@ -5108,6 +5980,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerFireWeapon
 `Event OnPlayerFireWeapon(Form akBaseObject)`
 
@@ -5117,6 +5991,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerHealTeammate
 `Event OnPlayerHealTeammate(Actor akTeammate)`
 
@@ -5125,6 +6001,8 @@ Received when player heals his teammate
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerItemAdded
 `Event OnPlayerItemAdded(Form akBaseObject, ObjectReference akOwner, ObjectReference akSourceContainer, int aeAcquireType)`
@@ -5151,6 +6029,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerLoadGame
 `Event OnPlayerLoadGame()`
 
@@ -5159,6 +6039,8 @@ Received immediately after the player has loaded a save game. A good time to che
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerLoiteringBegin
 `Event OnPlayerLoiteringBegin()`
@@ -5169,6 +6051,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerLoiteringEnd
 `Event OnPlayerLoiteringEnd()`
 
@@ -5177,6 +6061,8 @@ Received when player stops loitering
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerModArmorWeapon
 `Event OnPlayerModArmorWeapon(Form akBaseObject, ObjectMod akModBaseObject)`
@@ -5187,6 +6073,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerModRobot
 `Event OnPlayerModRobot(Actor akRobot, ObjectMod akModBaseObject)`
 
@@ -5195,6 +6083,8 @@ Received when the player mods a robot
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerSwimming
 `Event OnPlayerSwimming()`
@@ -5205,6 +6095,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerUseWorkBench
 `Event OnPlayerUseWorkBench(ObjectReference akWorkBench)`
 
@@ -5213,6 +6105,8 @@ Received when player uses a workbench
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnRaceSwitchComplete
 `Event OnRaceSwitchComplete()`
@@ -5223,6 +6117,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnRecoverFromBleedout
 `Event OnRecoverFromBleedout()`
 
@@ -5231,6 +6127,8 @@ Event received when an actor exits bleedout.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnSit
 `Event OnSit(ObjectReference akFurniture)`
@@ -5241,6 +6139,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnSpeechChallengeAvailable
 `Event OnSpeechChallengeAvailable(ObjectReference akSpeaker)`
 
@@ -5249,6 +6149,8 @@ Received when player gets a speech challenge in dialogue
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerPlanetSurveyComplete
 `Event OnPlayerPlanetSurveyComplete(Planet akPlanet)`
@@ -5259,6 +6161,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerScannedObject
 `Event OnPlayerScannedObject(ObjectReference akScannedRef)`
 
@@ -5267,6 +6171,8 @@ Received by the player when they scan an object
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnOutpostPlaced
 `Event OnOutpostPlaced(ObjectReference akOutpostBeacon)`
@@ -5277,6 +6183,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerArrested
 `Event OnPlayerArrested(ObjectReference akGuard, Location akLocation, int aeCrimeType )`
 
@@ -5285,6 +6193,8 @@ Event that is triggered when the player is arrested.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerAssaultActor
 `Event OnPlayerAssaultActor(ObjectReference akVictim, Location akLocation, bool aeCrime )`
@@ -5295,6 +6205,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerCrimeGold
 `Event OnPlayerCrimeGold(ObjectReference akVictim, Form akFaction, int aeCrimeGold, int aeCrimeType )`
 
@@ -5303,6 +6215,8 @@ Event that is triggered when the player gets crimegold .
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerJail
 `Event OnPlayerJail(ObjectReference akGuard, Form akFaction,  Location akLocation,int aeCrimeGold)`
@@ -5313,6 +6227,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerPayFine
 `Event OnPlayerPayFine(ObjectReference akGuard, Form akFaction, int aeCrimeGold)`
 
@@ -5321,6 +6237,8 @@ Event that is triggered when the player pays fine.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerMurderActor
 `Event OnPlayerMurderActor(ObjectReference akVictim, Location akLocation, bool aeCrime )`
@@ -5331,6 +6249,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerTrespass
 `Event OnPlayerTrespass(ObjectReference akVictim, Location akLocation,bool aeCrime)`
 
@@ -5339,6 +6259,8 @@ Event that is triggered when the player trespassing.
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnPlayerBuyShip
 `Event OnPlayerBuyShip(SpaceshipReference akShip)`
@@ -5349,6 +6271,8 @@ Received from the actor this effect is attached to
 
 Event from actor
 
+([TOC](#table-of-contents))
+
 #### Event: OnPlayerSellShip
 `Event OnPlayerSellShip(SpaceshipReference akShip)`
 
@@ -5357,6 +6281,8 @@ Event that is triggered when the player sells a ship
 Received from the actor this effect is attached to
 
 Event from actor
+
+([TOC](#table-of-contents))
 
 #### Event: OnShipBought
 `Event OnShipBought()`
@@ -5367,6 +6293,8 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Event: OnShipDock
 `Event OnShipDock(bool abComplete, SpaceshipReference akDocking, SpaceshipReference akParent)`
 
@@ -5375,6 +6303,8 @@ Event received when a ship initiates and completes docking with a parent
 Received from the actor this effect is attached to
 
 Event from ship
+
+([TOC](#table-of-contents))
 
 #### Event: OnShipFarTravel
 `Event OnShipFarTravel(Location aDepartureLocation, Location aArrivalLocation, int aState)`
@@ -5385,6 +6315,8 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Event: OnShipGravJump
 `Event OnShipGravJump(Location aDestination, int aState)`
 
@@ -5393,6 +6325,8 @@ Event received when a ship grav jump event occurs - State { Initiated = 0, AnimS
 Received from the actor this effect is attached to
 
 Event from ship
+
+([TOC](#table-of-contents))
 
 #### Event: OnShipLanding
 `Event OnShipLanding(bool abComplete)`
@@ -5403,6 +6337,8 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Event: OnShipRampDown
 `Event OnShipRampDown()`
 
@@ -5411,6 +6347,8 @@ Event received when a ship's landing ramp has lowered all the way and connected 
 Received from the actor this effect is attached to
 
 Event from ship
+
+([TOC](#table-of-contents))
 
 #### Event: OnShipRefueled
 `Event OnShipRefueled(int aFuelAdded)`
@@ -5421,6 +6359,8 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Event: OnShipScan
 `Event OnShipScan(Location aPlanet, ObjectReference[] aMarkersArray)`
 
@@ -5429,6 +6369,8 @@ Event that is triggered when the player scans a planet with this spaceship
 Received from the actor this effect is attached to
 
 Event from ship
+
+([TOC](#table-of-contents))
 
 #### Event: OnShipSold
 `Event OnShipSold()`
@@ -5439,6 +6381,8 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Event: OnShipSystemDamaged
 `Event OnShipSystemDamaged(ActorValue akSystem, int aBlocksLost, bool aElectromagneticDamage, bool aFullyDamaged)`
 
@@ -5447,6 +6391,8 @@ Event that is triggered when one of this spaceship's systems loses a power block
 Received from the actor this effect is attached to
 
 Event from ship
+
+([TOC](#table-of-contents))
 
 #### Event: OnShipSystemPowerChange
 `Event OnShipSystemPowerChange(ActorValue akSystem, bool abAddPower, bool abDamageRelated)`
@@ -5457,6 +6403,8 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Event: OnShipSystemRepaired
 `Event OnShipSystemRepaired(ActorValue akSystem, int aBlocksGained, bool aElectromagneticDamage)`
 
@@ -5465,6 +6413,8 @@ Event that is triggered when one of this spaceship's systems gains a power block
 Received from the actor this effect is attached to
 
 Event from ship
+
+([TOC](#table-of-contents))
 
 #### Event: OnShipTakeOff
 `Event OnShipTakeOff(bool abComplete)`
@@ -5475,6 +6425,8 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Event: OnShipUndock
 `Event OnShipUndock(bool abComplete, SpaceshipReference akUndocking, SpaceshipReference akParent)`
 
@@ -5484,50 +6436,70 @@ Received from the actor this effect is attached to
 
 Event from ship
 
+([TOC](#table-of-contents))
+
 #### Function: Dispel (Native)
 `Function Dispel() native`
 
 Dispel this effect
+
+([TOC](#table-of-contents))
 
 #### Function: GetBaseObject (Native)
 `MagicEffect Function GetBaseObject() native`
 
 Get the base MagicEffect this active effect is using
 
+([TOC](#table-of-contents))
+
 #### Function: GetCasterActor (Native)
 `Actor Function GetCasterActor() native`
 
 Get the actor that cast this spell
+
+([TOC](#table-of-contents))
 
 #### Function: GetDuration (Native)
 `float Function GetDuration() native`
 
 Get the duration of this effect
 
+([TOC](#table-of-contents))
+
 #### Function: GetElapsedTime (Native)
 `float Function GetElapsedTime() native`
 
 Get the elapsed time of this effect
+
+([TOC](#table-of-contents))
 
 #### Function: GetMagicItem (Native)
 `Form Function GetMagicItem() native`
 
 Gets the magic item associated with this effect. May be a Potion, Enchantment, Ingredient, or Spell
 
+([TOC](#table-of-contents))
+
 #### Function: GetMagnitude (Native)
 `float Function GetMagnitude() native`
 
 Get the magnitude of this effect
+
+([TOC](#table-of-contents))
 
 #### Function: GetResistanceValue (Native)
 `ActorValue Function GetResistanceValue() native`
 
 Get the Resistance ActorValue of this effect
 
+([TOC](#table-of-contents))
+
 #### Function: GetTargetActor (Native)
 `Actor Function GetTargetActor() native`
 
 Get the actor this spell is targeting (is attached to)
+
+([TOC](#table-of-contents))
 
 #### Function: StartObjectProfiling
 `Function StartObjectProfiling() native debugOnly`
@@ -5536,6 +6508,8 @@ Turns on profiling for this specific object and all scripts attached to it - set
 
 Will do nothing on release console builds, and if the Papyrus:bEnableProfiling ini setting is off
 
+([TOC](#table-of-contents))
+
 #### Function: StopObjectProfiling
 `Function StopObjectProfiling() native debugOnly`
 
@@ -5543,18 +6517,26 @@ Turns off profiling for this specific object and all scripts attached to it - se
 
 Will do nothing on release console builds, and if the Papyrus:bEnableProfiling ini setting is off
 
+([TOC](#table-of-contents))
+
 ### Script: Alias
 `Scriptname Alias extends ScriptObject Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Event: OnAliasInit
 `Event OnAliasInit()`
 
 Event received when this alias is initialized and filled - before quest startup stage is run (other aliases on the same quest will also be filled)
 
+([TOC](#table-of-contents))
+
 #### Event: OnAliasReset
 `Event OnAliasReset()`
 
 Event received when the quest owning this alias is reset
+
+([TOC](#table-of-contents))
 
 #### Event: OnAliasShutdown
 `Event OnAliasShutdown()`
@@ -5563,25 +6545,35 @@ Event received when the alias has been shut down (because the quest has been shu
 
 Note that the alias will be empty by the time this event is received
 
+([TOC](#table-of-contents))
+
 #### Event: OnAliasStarted
 `Event OnAliasStarted()`
 
 Event received when this alias has been started - after quest startup is run
+
+([TOC](#table-of-contents))
 
 #### Function: GetOwningQuest (Native)
 `Quest Function GetOwningQuest() native`
 
 Returns the quest that owns this alias
 
+([TOC](#table-of-contents))
+
 #### Function: RefillAlias (Native)
 `Function RefillAlias() native`
 
 Refills this alias. Function won't return until alias has been re-filled.
 
+([TOC](#table-of-contents))
+
 #### Function: RefillDependentAliases (Native)
 `Function RefillDependentAliases() native`
 
 Refills the dependent aliases of this alias
+
+([TOC](#table-of-contents))
 
 #### Function: StartObjectProfiling
 `Function StartObjectProfiling() native debugOnly`
@@ -5590,6 +6582,8 @@ Turns on profiling for this specific object and all scripts attached to it - set
 
 Will do nothing on release console builds, and if the Papyrus:bEnableProfiling ini setting is off
 
+([TOC](#table-of-contents))
+
 #### Function: StopObjectProfiling
 `Function StopObjectProfiling() native debugOnly`
 
@@ -5597,15 +6591,21 @@ Turns off profiling for this specific object and all scripts attached to it - se
 
 Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling` ini setting is off
 
+([TOC](#table-of-contents))
+
 #### Function: IsFilled
 `bool Function IsFilled()`
 
 checks to see if there is anything in this alias
 
+([TOC](#table-of-contents))
+
 #### Function: IsSameType
 `bool Function IsSameType(Alias AliasToCheck)`
 
 checks to see if the passed in alias is the same type (ReferenceAlias, RefCollectionAlias, or LocationAlias)
+
+([TOC](#table-of-contents))
 
 #### Function: CopyIntoAlias
 `bool Function CopyIntoAlias(Alias TargetAlias, bool SkipIfEmpty = true, bool CopyOver = true)`
@@ -5618,36 +6618,52 @@ Copies contents of this alias over the contents of the `TargetAlias`, if it's th
 
 returns `true` if it copied; returns `false` if it did not copy
 
+([TOC](#table-of-contents))
+
 #### Script: LocationAlias
 `Scriptname LocationAlias extends Alias Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Clear (Native)
 `Function Clear() native`
 
 Clears the alias - fails on non-optional aliases
 
+([TOC](#table-of-contents))
+
 ##### Function: GetLocation (Native)
 `Location Function GetLocation() native`
 
 Get the object reference this alias refers to
+
+([TOC](#table-of-contents))
 
 ##### Function: ForceLocationTo (Native)
 `Function ForceLocationTo(Location akNewLocation) native`
 
 Forces this alias to the specified location
 
+([TOC](#table-of-contents))
+
 ##### Function: ClearAndRefillAlias
 `Function ClearAndRefillAlias()`
 
 first clears, then refills alias (so alias will be empty if nothing is found by `RefillAlias` call)
 
+([TOC](#table-of-contents))
+
 #### Script: RefCollectionAlias
 `Scriptname RefCollectionAlias extends Alias Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Event: OnAliasChanged
 `Event OnAliasChanged(ObjectReference akObject, bool abRemove)`
 
 Event received when an object has been added/removed to this refcollectionalias.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnActivate
 `Event OnActivate(ObjectReference akSenderRef, ObjectReference akActionRef)`
@@ -5658,6 +6674,8 @@ Event from object reference
 
 Event received when this reference is activated
 
+([TOC](#table-of-contents))
+
 ##### Event: OnBuilderMenuSelect
 `Event OnBuilderMenuSelect(ObjectReference akSenderRef, ActorValue akActorValue)`
 
@@ -5666,6 +6684,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when the produced resource on an Workshop producer/builder has changed.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCellAttach
 `Event OnCellAttach(ObjectReference akSenderRef)`
@@ -5676,6 +6696,8 @@ Event from object reference
 
 Event received when this object's parent cell is attached
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCellDetach
 `Event OnCellDetach(ObjectReference akSenderRef)`
 
@@ -5685,12 +6707,16 @@ Event from object reference
 
 Event received when this object's parent cell is detached
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCellLoad
 `Event OnCellLoad(ObjectReference akSenderRef)`
 
 Received if the object the alias points at receives the events. The sender of each event is the specific ref or actor in the collection that fired the event
 
 Event received when every object in this object's parent cell is loaded (TODO: Find restrictions)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnClose
 `Event OnClose(ObjectReference akSenderRef, ObjectReference akActionRef)`
@@ -5701,6 +6727,8 @@ Event from object reference
 
 Event received when this object is closed
 
+([TOC](#table-of-contents))
+
 ##### Event: OnContainerChanged
 `Event OnContainerChanged(ObjectReference akSenderRef, ObjectReference akNewContainer, ObjectReference akOldContainer)`
 
@@ -5709,6 +6737,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this object enters, exits, or changes containers
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCrewAssigned
 `Event OnCrewAssigned(ObjectReference akSenderRef, Actor akCrew, ObjectReference akAssignmentRef, ObjectReference akPreviousAssignmentRef)`
@@ -5719,6 +6749,8 @@ Event from object reference
 
 Event received when a reference has a crew member assigned.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCrewDismissed
 `Event OnCrewDismissed(ObjectReference akSenderRef, Actor akCrew, ObjectReference akPreviousAssignmentRef)`
 
@@ -5727,6 +6759,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a reference has a crew member dismissed.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnDestroyed
 `Event OnDestroyed(ObjectReference akSenderRef, ObjectReference akDestroyer)`
@@ -5737,6 +6771,8 @@ Event from object reference
 
 Event received when this reference is destroyed
 
+([TOC](#table-of-contents))
+
 ##### Event: OnDestructionStageChanged
 `Event OnDestructionStageChanged(ObjectReference akSenderRef, int aiOldStage, int aiCurrentStage)`
 
@@ -5745,6 +6781,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this reference's destruction stage has changed
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEnterFurniture
 `Event OnEnterFurniture(ObjectReference akSenderRef, Actor akActionRef)`
@@ -5755,6 +6793,8 @@ Event from object reference
 
 Event received when this furniture is entered.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEquipped
 `Event OnEquipped(ObjectReference akSenderRef, Actor akActor)`
 
@@ -5763,6 +6803,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this object is equipped by an actor
+
+([TOC](#table-of-contents))
 
 ##### Event: OnExitFurniture
 `Event OnExitFurniture(ObjectReference akSenderRef, ObjectReference akActionRef)`
@@ -5773,6 +6815,8 @@ Event from object reference
 
 Event received when this furniture is exited.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnGrab
 `Event OnGrab(ObjectReference akSenderRef)`
 
@@ -5781,6 +6825,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this object is grabbed by the player
+
+([TOC](#table-of-contents))
 
 ##### Event: OnItemAdded
 `Event OnItemAdded(ObjectReference akSenderRef, Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akSourceContainer, int aiTransferReason)`
@@ -5791,6 +6837,8 @@ Event from object reference
 
 Event received when an item is added to this object's inventory. If the item is a persistent reference, akItemReference will point at it - otherwise the parameter will be None. For valid Transfer Reasons please refer to the wiki.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnItemRemoved
 `Event OnItemRemoved(ObjectReference akSenderRef, Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akDestContainer, int aiTransferReason)`
 
@@ -5799,6 +6847,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when an item is removed from this object's inventory. If the item is a persistent reference, akItemReference will point at it - otherwise the parameter will be None. For valid Transfer Reasons please refer to the wiki.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnLoad
 `Event OnLoad(ObjectReference akSenderRef)`
@@ -5809,6 +6859,8 @@ Event from object reference
 
 Event received when this object is completely loaded - will be fired every time this object is loaded
 
+([TOC](#table-of-contents))
+
 ##### Event: OnLockStateChanged
 `Event OnLockStateChanged(ObjectReference akSenderRef)`
 
@@ -5817,6 +6869,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when the lock on this object changes
+
+([TOC](#table-of-contents))
 
 ##### Event: OnMapMarkerDiscovered
 `Event OnMapMarkerDiscovered(ObjectReference akSenderRef)`
@@ -5827,6 +6881,8 @@ Event from object reference
 
 Received when this map marker is discovered
 
+([TOC](#table-of-contents))
+
 ##### Event: OnObjectRepaired
 `Event OnObjectRepaired(ObjectReference akSenderRef, ObjectReference akReference)`
 
@@ -5836,12 +6892,16 @@ Event from object reference
 
 Event received when an item has been repaired
 
+([TOC](#table-of-contents))
+
 ##### Event: OnObjectDestroyed
 `Event OnObjectDestroyed(ObjectReference akSenderRef, ObjectReference akReference)`
 
 Received if the object the alias points at receives the events. The sender of each event is the specific ref or actor in the collection that fired the event
 
 Event received when an item has been destroyed
+
+([TOC](#table-of-contents))
 
 ##### Event: OnOpen
 `Event OnOpen(ObjectReference akSenderRef, ObjectReference akActionRef)`
@@ -5852,6 +6912,8 @@ Event from object reference
 
 Event received when this object is opened
 
+([TOC](#table-of-contents))
+
 ##### Event: OnOutpostItemPowerOff
 `Event OnOutpostItemPowerOff(ObjectReference akSenderRef, ObjectReference akPoweredItem)`
 
@@ -5860,6 +6922,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when an Outpost item loses power
+
+([TOC](#table-of-contents))
 
 ##### Event: OnOutpostItemPowerOn
 `Event OnOutpostItemPowerOn(ObjectReference akSenderRef, ObjectReference akPoweredItem, ObjectReference akPowerGenerator)`
@@ -5870,6 +6934,8 @@ Event from object reference
 
 Event received when an Outpost item receives power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPipboyRadioDetection
 `Event OnPipboyRadioDetection(ObjectReference akSenderRef, bool abDetected)`
 
@@ -5878,6 +6944,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event that occurs when the Pipboy enters/leaves the outer-radius of this radio ref
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPowerOn
 `Event OnPowerOn(ObjectReference akSenderRef, ObjectReference akPowerGenerator)`
@@ -5888,6 +6956,8 @@ Event from object reference
 
 Event received when a workshop item receives power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPowerOff
 `Event OnPowerOff(ObjectReference akSenderRef)`
 
@@ -5896,6 +6966,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a workshop loses all power
+
+([TOC](#table-of-contents))
 
 ##### Event: OnQuickContainerOpened
 `Event OnQuickContainerOpened(ObjectReference akSenderRef)`
@@ -5906,6 +6978,8 @@ Event from object reference
 
 Received if the quick container opens
 
+([TOC](#table-of-contents))
+
 ##### Event: OnRead
 `Event OnRead(ObjectReference akSenderRef)`
 
@@ -5914,6 +6988,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this object, if a book, is read
+
+([TOC](#table-of-contents))
 
 ##### Event: OnRelease
 `Event OnRelease(ObjectReference akSenderRef)`
@@ -5924,6 +7000,8 @@ Event from object reference
 
 Event received when this object is released by the player
 
+([TOC](#table-of-contents))
+
 ##### Event: OnReset
 `Event OnReset(ObjectReference akSenderRef)`
 
@@ -5932,6 +7010,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this reference is reset
+
+([TOC](#table-of-contents))
 
 ##### Event: OnScanned
 `Event OnScanned(ObjectReference akSenderRef)`
@@ -5942,6 +7022,8 @@ Event from object reference
 
 Received when this object is scanned
 
+([TOC](#table-of-contents))
+
 ##### Event: OnSell
 `Event OnSell(ObjectReference akSenderRef, Actor akSeller)`
 
@@ -5950,6 +7032,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this reference is sold by an actor
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipDock
 `Event OnShipDock(ObjectReference akSenderRef, bool abComplete, SpaceshipReference akDocking, SpaceshipReference akParent)`
@@ -5960,6 +7044,8 @@ Event from object reference
 
 Event received when a ship initiates and completes docking with a parent
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipFarTravel
 `Event OnShipFarTravel(ObjectReference akSenderRef, Location aDepartureLocation, Location aArrivalLocation, int aState)`
 
@@ -5968,6 +7054,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a ship begins or ends far travel - State { Departure = 0, Arrival = 1 }
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipGravJump
 `Event OnShipGravJump(ObjectReference akSenderRef, Location aDestination, int aState)`
@@ -5978,6 +7066,8 @@ Event from object reference
 
 Event received when a ship grav jump event occurs - State { Initiated = 0, AnimStarted = 1, Completed = 2, Failed = 3 }
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipLanding
 `Event OnShipLanding(ObjectReference akSenderRef, bool abComplete)`
 
@@ -5986,6 +7076,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a ship initiates or completes landing
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipSystemPowerChange
 `Event OnShipSystemPowerChange(ObjectReference akSenderRef, ActorValue akSystem, bool abAddPower, bool abDamageRelated)`
@@ -5996,6 +7088,8 @@ Event from object reference
 
 Event received when a ship system adds or removes power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipTakeOff
 `Event OnShipTakeOff(ObjectReference akSenderRef, bool abComplete)`
 
@@ -6004,6 +7098,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a ship initiates or completes takeoff
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipUndock
 `Event OnShipUndock(ObjectReference akSenderRef, bool abComplete, SpaceshipReference akUndocking, SpaceshipReference akParent)`
@@ -6014,6 +7110,8 @@ Event from object reference
 
 Event received when a ship initiates or completes undocking with a parent
 
+([TOC](#table-of-contents))
+
 ##### Event: OnSpellCast
 `Event OnSpellCast(ObjectReference akSenderRef, Form akSpell)`
 
@@ -6022,6 +7120,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a spell is cast by this object
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTerminalMenuItemRun
 `Event OnTerminalMenuItemRun(ObjectReference akSenderRef, int auiMenuItemID, TerminalMenu akTerminalBase, ObjectReference akTerminalRef)`
@@ -6032,6 +7132,8 @@ Event from object reference
 
 Received if terminal object has menu item clicked
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTranslationAlmostComplete
 `Event OnTranslationAlmostComplete(ObjectReference akSenderRef)`
 
@@ -6040,6 +7142,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when translation is almost complete (from a call to TranslateTo, "almost" is determined by a gamesetting, default is 90% of the way)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTranslationComplete
 `Event OnTranslationComplete(ObjectReference akSenderRef)`
@@ -6050,6 +7154,8 @@ Event from object reference
 
 Event received when translation is complete (from a call to TranslateTo)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTranslationFailed
 `Event OnTranslationFailed(ObjectReference akSenderRef)`
 
@@ -6058,6 +7164,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when translation is aborted (from a call to StopTranslateTo)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTrapHitStart
 `Event OnTrapHitStart(ObjectReference akSenderRef, ObjectReference akTarget, float afXVel, float afYVel, float afZVel, float afXPos, float afYPos, float afZPos, int aeMaterial, bool abInitialHit, int aeMotionType)`
@@ -6068,6 +7176,8 @@ Event from object reference
 
 Event received when this starts hitting a target
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTrapHitStop
 `Event OnTrapHitStop(ObjectReference akSenderRef, ObjectReference akTarget)`
 
@@ -6076,6 +7186,8 @@ Event from object reference
 Received if the object the alias points at receives the events. The sender of each event is the specific ref or actor in the collection that fired the event
 
 Event received when this stops hitting a target
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTriggerEnter
 `Event OnTriggerEnter(ObjectReference akSenderRef, ObjectReference akActionRef)`
@@ -6086,6 +7198,8 @@ Event from object reference
 
 Event received when this trigger volume is entered
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTriggerLeave
 `Event OnTriggerLeave(ObjectReference akSenderRef, ObjectReference akActionRef)`
 
@@ -6094,6 +7208,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this trigger volume is left
+
+([TOC](#table-of-contents))
 
 ##### Event: OnUnequipped
 `Event OnUnequipped(ObjectReference akSenderRef, Actor akActor)`
@@ -6104,6 +7220,8 @@ Event from object reference
 
 Event received when this object is unequipped by an actor
 
+([TOC](#table-of-contents))
+
 ##### Event: OnUnload
 `Event OnUnload(ObjectReference akSenderRef)`
 
@@ -6112,6 +7230,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when this object is being unloaded - will be fired every time this object is unloaded
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopCargoLinkChanged
 `Event OnWorkshopCargoLinkChanged(ObjectReference akSenderRef, ObjectReference akOldTarget, ObjectReference akNewTarget)`
@@ -6122,6 +7242,8 @@ Event from object reference
 
 Event that is triggered when the target for a cargo link on workshop item changes.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopFlyCam
 `Event OnWorkshopFlyCam(ObjectReference akSenderRef, bool aStart)`
 
@@ -6130,6 +7252,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when the player enters or leaves Workshop FlyCam
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopMode
 `Event OnWorkshopMode(ObjectReference akSenderRef, bool aStart)`
@@ -6140,6 +7264,8 @@ Event from object reference
 
 Event received when the player enters or leaves Workshop Mode
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopObjectGrabbed
 `Event OnWorkshopObjectGrabbed(ObjectReference akSenderRef, ObjectReference akReference)`
 
@@ -6148,6 +7274,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when the player grabs an existing object reference for edit while in Workshop mode.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopObjectMoved
 `Event OnWorkshopObjectMoved(ObjectReference akSenderRef, ObjectReference akReference)`
@@ -6158,6 +7286,8 @@ Event from object reference
 
 Event received when an existing workshop item is moved in the world
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopObjectPlaced
 `Event OnWorkshopObjectPlaced(ObjectReference akSenderRef, ObjectReference akReference)`
 
@@ -6166,6 +7296,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a workshop item is placed in the world
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopObjectRemoved
 `Event OnWorkshopObjectRemoved(ObjectReference akSenderRef, ObjectReference akReference)`
@@ -6176,6 +7308,8 @@ Event from object reference
 
 Event received when a workshop item is removed ( from world and added back to workshop )
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopOutputLink
 `Event OnWorkshopOutputLink(ObjectReference akSenderRef, ObjectReference akSource, ObjectReference akTarget)`
 
@@ -6184,6 +7318,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from object reference
 
 Event received when a new Output Link is created at a Workshop.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopNPCTransfer
 `Event OnWorkshopNPCTransfer(ObjectReference akSenderRef, Location akNewWorkshop, Keyword akActionKW)`
@@ -6194,6 +7330,8 @@ Event from object reference
 
 Event that occurs when a workshop NPC is directed to move to another settlement
 
+([TOC](#table-of-contents))
+
 ##### Event: OnActorActivatedRef
 `Event OnActorActivatedRef(ObjectReference akSenderRef, ObjectReference akActivatedRef)`
 
@@ -6202,6 +7340,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when this actor activates a ref
+
+([TOC](#table-of-contents))
 
 ##### Event: OnAffinityEvent
 `Event OnAffinityEvent(ObjectReference akSenderRef, AffinityEvent akAffinityEvent, ActorValue akActorValue, GlobalVariable akReactionValue, ObjectReference akTarget)`
@@ -6212,6 +7352,8 @@ Event from actor
 
 Event received when affinity event is run
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCombatListAdded
 `Event OnCombatListAdded(ObjectReference akSenderRef, Actor akTarget)`
 
@@ -6221,6 +7363,8 @@ Event from actor
 
 Event that is triggered when this actor adds another actor to its combat list.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCombatListRemoved
 `Event OnCombatListRemoved(ObjectReference akSenderRef, Actor akTarget)`
 
@@ -6229,6 +7373,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when this actor removes another actor from its combat list.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCombatStateChanged
 `Event OnCombatStateChanged(ObjectReference akSenderRef, ObjectReference akTarget, int aeCombatState)`
@@ -6240,12 +7386,11 @@ Event from actor
 Event that is triggered when this reference's combat state against the target changes
 
 State is as follows:
+- 0 - not in combat
+- 1 - in combat
+- 2 - searching
 
-0 - not in combat
-
-1 - in combat
-
-2 - searching
+([TOC](#table-of-contents))
 
 ##### Event: OnCommandModeCompleteCommand
 `Event OnCommandModeCompleteCommand(ObjectReference akSenderRef,  int aeCommand, ObjectReference akTarget)`
@@ -6284,6 +7429,8 @@ Type is as follows:
 
 12 - Enter
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCommandModeEnter
 `Event OnCommandModeEnter(ObjectReference akSenderRef)`
 
@@ -6293,6 +7440,8 @@ Event from actor
 
 Event received when the player begins commanding this object
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCommandModeExit
 `Event OnCommandModeExit(ObjectReference akSenderRef)`
 
@@ -6301,6 +7450,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when the player ends commanding this object
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCommandModeGiveCommand
 `Event OnCommandModeGiveCommand(ObjectReference akSenderRef, int aeCommand, ObjectReference akTarget)`
@@ -6339,6 +7490,8 @@ Type is as follows:
 
 12 - Enter
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCompanionDismiss
 `Event OnCompanionDismiss(ObjectReference akSenderRef)`
 
@@ -6347,6 +7500,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when player dismisses teammate companion
+
+([TOC](#table-of-contents))
 
 ##### Event: OnConsciousnessStateChanged
 `Event OnConsciousnessStateChanged(ObjectReference akSenderRef, bool abUnconscious)`
@@ -6357,10 +7512,14 @@ Event from actor
 
 Event that is triggered when this actor's consciousness state changes
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCripple
 `Event OnCripple(ObjectReference akSenderRef, ActorValue akActorValue, bool abCrippled)`
 
 received immediately after a limb has become crippled or uncrippled.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnDeferredKill
 `Event OnDeferredKill(ObjectReference akSenderRef, Actor akKiller)`
@@ -6373,6 +7532,8 @@ Event that is triggered when this actor gets a deferred kill added
 
 (they were in deferred kill mode and got "killed")
 
+([TOC](#table-of-contents))
+
 ##### Event: OnDeath
 `Event OnDeath(ObjectReference akSenderRef, ObjectReference akKiller)`
 
@@ -6381,6 +7542,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when this actor finishes dying (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnDifficultyChanged
 `Event OnDifficultyChanged(ObjectReference akSenderRef, int aOldDifficulty, int aNewDifficulty)`
@@ -6405,6 +7568,8 @@ Type is as follows:
 
 5 - Survival
 
+([TOC](#table-of-contents))
+
 ##### Event: OnDying
 `Event OnDying(ObjectReference akSenderRef, ObjectReference akKiller)`
 
@@ -6413,6 +7578,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when this actor begins dying (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEnterBleedout
 `Event OnEnterBleedout(ObjectReference akSenderRef)`
@@ -6423,6 +7590,8 @@ Event from actor
 
 Event received when an actor enters bleedout. (only if this alias points at an actor)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEnterOutpostBeaconMode
 `Event OnEnterOutpostBeaconMode(ObjectReference akSenderRef)`
 
@@ -6431,6 +7600,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when the player enters Outpost Beacon placement mode.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEnterShipInterior
 `Event OnEnterShipInterior(ObjectReference akSenderRef, ObjectReference akShip)`
@@ -6441,6 +7612,8 @@ Event from actor
 
 Event received when an actor enters a ship interior cell
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEnterSneaking
 `Event OnEnterSneaking(ObjectReference akSenderRef)`
 
@@ -6449,6 +7622,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when an actor enters sneaking.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEscortWaitStart
 `Event OnEscortWaitStart(ObjectReference akSenderRef)`
@@ -6459,6 +7634,8 @@ Event from actor
 
 Event received when this actor is in an Escort procedure and begins waiting for the escorted actor to catch up.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEscortWaitStop
 `Event OnEscortWaitStop(ObjectReference akSenderRef)`
 
@@ -6467,6 +7644,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when this actor is in an Escort procedure and stops waiting because the escorted actor has caught up.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnExitShipInterior
 `Event OnExitShipInterior(ObjectReference akSenderRef, ObjectReference akShip)`
@@ -6477,6 +7656,8 @@ Event from actor
 
 Event received when an actor exits a ship interior cell
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerFollowerWarp
 `Event OnPlayerFollowerWarp(ObjectReference akSenderRef, ObjectReference akFollower)`
 
@@ -6485,6 +7666,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when a player follower is warped
+
+([TOC](#table-of-contents))
 
 ##### Event: OnGetUp
 `Event OnGetUp(ObjectReference akSenderRef, ObjectReference akFurniture)`
@@ -6495,6 +7678,8 @@ Event from actor
 
 Event that is triggered when this actor leaves the furniture
 
+([TOC](#table-of-contents))
+
 ##### Event: OnHomeShipSet
 `Event OnHomeShipSet(ObjectReference akSenderRef, SpaceshipReference akShip, SpaceshipReference akPrevious)`
 
@@ -6504,12 +7689,16 @@ Event from actor
 
 Event that is triggered when the actors home ship is set.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnOutpostPlaced
 `Event OnOutpostPlaced(ObjectReference akSenderRef, ObjectReference akOutpostBeacon)`
 
 Received if the object the alias points at receives the events. The sender of each event is the specific ref or actor in the collection that fired the event
 
 Received when player placed an outpost beacon
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerFailedPlotRoute
 `Event OnPlayerFailedPlotRoute(ObjectReference akSenderRef, int aeFailedPlotReason)`
@@ -6530,6 +7719,8 @@ Type is as follows:
 
 3 - Unexplored System
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerModifiedShip
 `Event OnPlayerModifiedShip(ObjectReference akSenderRef, SpaceshipReference akShip)`
 
@@ -6538,6 +7729,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when an actor modifies a ship
+
+([TOC](#table-of-contents))
 
 ##### Event: OnItemEquipped
 `Event OnItemEquipped(ObjectReference akSenderRef, Form akBaseObject, ObjectReference akReference)`
@@ -6548,6 +7741,8 @@ Event from actor
 
 Event received when this actor equips something - akReference may be None if object is not persistent (only if this alias points at an actor)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnItemUnequipped
 `Event OnItemUnequipped(ObjectReference akSenderRef, Form akBaseObject, ObjectReference akReference)`
 
@@ -6556,6 +7751,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when this actor unequips something - akReference may be None if object is not persistent (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnKill
 `Event OnKill(ObjectReference akSenderRef, ObjectReference akVictim)`
@@ -6566,6 +7763,8 @@ Event from actor
 
 Event that is triggered when this actor kills another
 
+([TOC](#table-of-contents))
+
 ##### Event: OnLocationChange
 `Event OnLocationChange(ObjectReference akSenderRef, Location akOldLoc, Location akNewLoc)`
 
@@ -6574,6 +7773,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when this actor changes from one location to another (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPackageChange
 `Event OnPackageChange(ObjectReference akSenderRef, Package akOldPackage)`
@@ -6584,6 +7785,8 @@ Event from actor
 
 Event received when this actor's package changes (only if this alias points at an actor)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPackageEnd
 `Event OnPackageEnd(ObjectReference akSenderRef, Package akOldPackage)`
 
@@ -6592,6 +7795,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when this actor's package ends (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPackageStart
 `Event OnPackageStart(ObjectReference akSenderRef, Package akNewPackage)`
@@ -6602,6 +7807,8 @@ Event from actor
 
 Event received when this actor starts a new package (only if this alias points at an actor)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPartialCripple
 `Event OnPartialCripple(ObjectReference akSenderRef, ActorValue akActorValue, bool abCrippled)`
 
@@ -6610,6 +7817,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 received immediately after the limb of a robot (or other actor whose race allows sub-segment damage) has become (or ceased to be) partially crippled.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPickLock
 `Event OnPickLock(ObjectReference akSenderRef, ObjectReference akLockedRef, bool abCrime, bool abSucceeded, TerminalMenu akLockedTerminalMenu, int aiTerminalMenuItem)`
@@ -6620,6 +7829,8 @@ Event from actor
 
 Event received when an actor picks a lock
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPickpocketFailed
 `Event OnPickpocketFailed(ObjectReference akSenderRef)`
 
@@ -6628,6 +7839,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when the player fails to pickpocket this actor
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerCompleteResearch
 `Event OnPlayerCompleteResearch(ObjectReference akSenderRef, ObjectReference akBench, Location akLocation, ResearchProject akProject)`
@@ -6638,6 +7851,8 @@ Event from actor
 
 Received when player completes research
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerCraftItem
 `Event OnPlayerCraftItem(ObjectReference akSenderRef, ObjectReference akBench, Location akLocation, Form akCreatedItem)`
 
@@ -6646,6 +7861,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when player crafts an item
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerCreateRobot
 `Event OnPlayerCreateRobot(ObjectReference akSenderRef, Actor akNewRobot)`
@@ -6656,6 +7873,8 @@ Event from actor
 
 Received when player creates a new robot
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerDialogueTarget
 `Event OnPlayerDialogueTarget(ObjectReference akSenderRef)`
 
@@ -6664,6 +7883,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when ref goes into dialogue with player
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerEnterVertibird
 `Event OnPlayerEnterVertibird(ObjectReference akSenderRef, ObjectReference akVertibird)`
@@ -6674,6 +7895,8 @@ Event from actor
 
 Received when player enters vertibird
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerFallLongDistance
 `Event OnPlayerFallLongDistance(ObjectReference akSenderRef, float afDamage)`
 
@@ -6682,6 +7905,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when player takes fall damage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerFireWeapon
 `Event OnPlayerFireWeapon(ObjectReference akSenderRef, Form akBaseObject)`
@@ -6692,6 +7917,8 @@ Event from actor
 
 Received when player fires a weapon out of combat and based on timer
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerHealTeammate
 `Event OnPlayerHealTeammate(ObjectReference akSenderRef, Actor akTeammate)`
 
@@ -6700,6 +7927,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when player heals his teammate
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerItemAdded
 `Event OnPlayerItemAdded(ObjectReference akSenderRef, Form akBaseObject, ObjectReference akOwner, ObjectReference akSourceContainer, int aeAcquireType)`
@@ -6726,6 +7955,8 @@ aeAcquireType is one of the following:
 
 6: Dead body
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerLoadGame
 `Event OnPlayerLoadGame(ObjectReference akSenderRef)`
 
@@ -6734,6 +7965,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received immediately after the player has loaded a save game. A good time to check for additional content.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerLoiteringBegin
 `Event OnPlayerLoiteringBegin(ObjectReference akSenderRef)`
@@ -6744,6 +7977,8 @@ Event from actor
 
 Received when player starts loitering
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerLoiteringEnd
 `Event OnPlayerLoiteringEnd(ObjectReference akSenderRef)`
 
@@ -6752,6 +7987,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when player stops loitering
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerModArmorWeapon
 `Event OnPlayerModArmorWeapon(ObjectReference akSenderRef, Form akBaseObject, ObjectMod akModBaseObject)`
@@ -6762,6 +7999,8 @@ Event from actor
 
 Received when player mods a weapon or armor in the menu.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerModRobot
 `Event OnPlayerModRobot(ObjectReference akSenderRef, Actor akRobot, ObjectMod akModBaseObject)`
 
@@ -6770,6 +8009,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when the player mods a robot
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerSwimming
 `Event OnPlayerSwimming(ObjectReference akSenderRef)`
@@ -6780,6 +8021,8 @@ Event from actor
 
 Received when player starts swimming
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerUseWorkBench
 `Event OnPlayerUseWorkBench(ObjectReference akSenderRef, ObjectReference akWorkBench)`
 
@@ -6788,6 +8031,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when player uses a workbench
+
+([TOC](#table-of-contents))
 
 ##### Event: OnRaceSwitchComplete
 `Event OnRaceSwitchComplete(ObjectReference akSenderRef)`
@@ -6798,6 +8043,8 @@ Event from actor
 
 Event received when this actor finishes changing its race
 
+([TOC](#table-of-contents))
+
 ##### Event: OnRecoverFromBleedout
 `Event OnRecoverFromBleedout(ObjectReference akSenderRef)`
 
@@ -6806,6 +8053,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event received when an actor exits bleedout. (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnSit
 `Event OnSit(ObjectReference akSenderRef, ObjectReference akFurniture)`
@@ -6816,6 +8065,8 @@ Event from actor
 
 Event that is triggered when this actor sits in the furniture
 
+([TOC](#table-of-contents))
+
 ##### Event: OnSpeechChallengeAvailable
 `Event OnSpeechChallengeAvailable(ObjectReference akSenderRef, ObjectReference akSpeaker)`
 
@@ -6824,6 +8075,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received when player gets a speech challenge in dialogue
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerPlanetSurveyComplete
 `Event OnPlayerPlanetSurveyComplete(ObjectReference akSenderRef, Planet akPlanet)`
@@ -6834,6 +8087,8 @@ Event from actor
 
 Received when player completely surveyed a planet
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerScannedObject
 `Event OnPlayerScannedObject(ObjectReference akSenderRef, ObjectReference akScannedRef)`
 
@@ -6842,6 +8097,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Received by the player when they scan an object
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerArrested
 `Event OnPlayerArrested(ObjectReference akSenderRef,ObjectReference akGuard, Location akLocation, int aeCrimeType )`
@@ -6852,6 +8109,8 @@ Event from actor
 
 Event that is triggered when the player is arrested.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerAssaultActor
 `Event OnPlayerAssaultActor(ObjectReference akSenderRef,ObjectReference akVictim, Location akLocation, bool aeCrime )`
 
@@ -6860,6 +8119,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when the player assaults someone.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerCrimeGold
 `Event OnPlayerCrimeGold(ObjectReference akSenderRef,ObjectReference akVictim, Form akFaction, int aeCrimeGold, int aeCrimeType )`
@@ -6870,6 +8131,8 @@ Event from actor
 
 Event that is triggered when the player gets crimegold .
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerJail
 `Event OnPlayerJail(ObjectReference akSenderRef,ObjectReference akGuard, Form akFaction,  Location akLocation,int aeCrimeGold)`
 
@@ -6878,6 +8141,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when the player goes to jail.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerPayFine
 `Event OnPlayerPayFine(ObjectReference akSenderRef,ObjectReference akGuard, Form akFaction, int aeCrimeGold)`
@@ -6888,6 +8153,8 @@ Event from actor
 
 Event that is triggered when the player pays fine.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerMurderActor
 `Event OnPlayerMurderActor(ObjectReference akSenderRef,ObjectReference akVictim, Location akLocation, bool aeCrime )`
 
@@ -6896,6 +8163,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when the player murders someone.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerTrespass
 `Event OnPlayerTrespass(ObjectReference akSenderRef,ObjectReference akVictim, Location akLocation, bool aeCrime)`
@@ -6906,6 +8175,8 @@ Event from actor
 
 Event that is triggered when the player trespassing.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerBuyShip
 `Event OnPlayerBuyShip(ObjectReference akSenderRef, SpaceshipReference akShip)`
 
@@ -6914,6 +8185,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from actor
 
 Event that is triggered when the player buys a ship
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerSellShip
 `Event OnPlayerSellShip(ObjectReference akSenderRef, SpaceshipReference akShip)`
@@ -6924,6 +8197,8 @@ Event from actor
 
 Event that is triggered when the player sells a ship
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipBought
 `Event OnShipBought(ObjectReference akSenderRef)`
 
@@ -6932,6 +8207,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from spaceship
 
 Event this is triggered when a ship is bought
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipSold
 `Event OnShipSold(ObjectReference akSenderRef)`
@@ -6942,6 +8219,8 @@ Event from spaceship
 
 Event this is triggered when a ship is sold
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipSystemDamaged
 `Event OnShipSystemDamaged(ObjectReference akSenderRef, ActorValue akSystem, int aBlocksLost, bool aElectromagneticDamage, bool aFullyDamaged)`
 
@@ -6950,6 +8229,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from spaceship
 
 Event that is triggered when one of this spaceship's systems loses a power block due to damage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipSystemRepaired
 `Event OnShipSystemRepaired(ObjectReference akSenderRef, ActorValue akSystem, int aBlocksGained, bool aElectromagneticDamage)`
@@ -6960,6 +8241,8 @@ Event from spaceship
 
 Event that is triggered when one of this spaceship's systems gains a power block due to being repaired
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipRampDown
 `Event OnShipRampDown(ObjectReference akSenderRef)`
 
@@ -6968,6 +8251,8 @@ Received if the object the alias points at receives the events. The sender of ea
 Event from spaceship
 
 Event received when a ship's landing ramp has lowered all the way and connected to the surrounding navmesh
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipRefueled
 `Event OnShipRefueled(ObjectReference akSenderRef, int aFuelAdded)`
@@ -6978,6 +8263,8 @@ Event from spaceship
 
 Event that is triggered when fuel has been added to this spaceship
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipScan
 `Event OnShipScan(ObjectReference akSenderRef, Location aPlanet, ObjectReference[] aMarkersArray)`
 
@@ -6987,175 +8274,245 @@ Event from spaceship
 
 Event that is triggered when the player scans a planet with this spaceship
 
+([TOC](#table-of-contents))
+
 ##### Function: AddToFaction
 `Function AddToFaction(faction akFaction)`
 
 add all actors in list to specified faction
+
+([TOC](#table-of-contents))
 
 ##### Function: BlockActivation
 `Function BlockActivation(bool abBlocked = True, bool abHideActivateText = false)`
 
 block activation on all refs in collection
 
+([TOC](#table-of-contents))
+
 ##### Function: GetActorAt
 `Actor Function GetActorAt( int aiIndex )`
 
 convenience function - casts the reference at aiIndex as an actor before returning it
+
+([TOC](#table-of-contents))
 
 ##### Function: GetShipAt
 `SpaceshipReference Function GetShipAt( int aiIndex )`
 
 convenience function - casts the reference at aiIndex as an actor before returning it
 
+([TOC](#table-of-contents))
+
 ##### Function: GetRandom
 `ObjectReference Function GetRandom()`
 
 return a random reference
+
+([TOC](#table-of-contents))
 
 ##### Function: GetRandomObjects
 `ObjectReference[] Function GetRandomObjects(int aiNumberToGet = 0)`
 
 Gets a random number of things from the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: GetFirstOwnedObject
 `ObjectReference function GetFirstOwnedObject(Actor actorOwner)`
 
 return (first) owned object in collection
+
+([TOC](#table-of-contents))
 
 ##### Function: EnableAll
 `function EnableAll(bool bFadeIn = false)`
 
 Enable everyone in the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: DisableAll
 `function DisableAll(bool bFadeOut = false)`
 
 Disable everyone in the collection
+
+([TOC](#table-of-contents))
 
 ##### Function: EvaluateAll
 `function EvaluateAll()`
 
 Evaluate the packages of everyone in the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: MoveAllTo
 `function MoveAllTo(ObjectReference akTarget)`
 
 Move everyone in collection
+
+([TOC](#table-of-contents))
 
 ##### Function: MoveAllToPackageLocation
 `function MoveAllToPackageLocation()`
 
 Move all actors to packages locations.
 
+([TOC](#table-of-contents))
+
 ##### Function: IsOwnedObjectInList
 `bool function IsOwnedObjectInList(Actor actorOwner)`
 
 return true if actorOwner owns anything in the collection
+
+([TOC](#table-of-contents))
 
 ##### Function: IsDetectedBy
 `bool function IsDetectedBy(Actor detectionTarget)`
 
 return true if detectionTarget is detected by any actor in the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: HasDetectionLOS
 `bool function HasDetectionLOS(Actor actorTarget)`
 
 return true if any actor in the collection has detection LOS on actorTarget
+
+([TOC](#table-of-contents))
 
 ##### Function: SetOpen
 `Function SetOpen(bool abOpen = true)`
 
 Open or close all refs.
 
+([TOC](#table-of-contents))
+
 ##### Function: Lock
 `Function Lock(bool abLock = true, bool abAsOwner = false, bool abTraverseLinkedLockables = true)`
 
 lock/unlock all refs
+
+([TOC](#table-of-contents))
 
 ##### Function: KillAll
 `Function KillAll(ObjectReference akKiller = NONE)`
 
 convenience function - kills everything in the collection (ships or actors)
 
+([TOC](#table-of-contents))
+
 ##### Function: StartCombatAll
 `Function StartCombatAll(ObjectReference akCombatTarget)`
 
 convenience function - everything in the collection starts combat with target
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveFromFaction
 `Function RemoveFromFaction(faction akFaction)`
 
 remove all actors in list to specified faction
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveFromAllFactions
 `Function RemoveFromAllFactions()`
 
 remove all actors in list from all factions
+
+([TOC](#table-of-contents))
 
 ##### Function: ResetAll
 `function ResetAll()`
 
 Reset everyone in the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: SetGhost
 `Function SetGhost(bool bSetGhost = True)`
 
 convenience function - set ghost on everyone
+
+([TOC](#table-of-contents))
 
 ##### Function: SetProtected
 `Function SetProtected(bool bSetProtected = true)`
 
 convenience function - sets/clears Protected on everyone
 
+([TOC](#table-of-contents))
+
 ##### Function: SetEssential
 `Function SetEssential(bool bSetEssential = true)`
 
 convenience function - sets/clears Essential on everyone
+
+([TOC](#table-of-contents))
 
 ##### Function: StopCombat
 `Function StopCombat()`
 
 convenience function - stops combat on everyone
 
+([TOC](#table-of-contents))
+
 ##### Function: StopCombatAlarm
 `Function StopCombatAlarm()`
 
 convenience function - stop combat alarm on everyone
+
+([TOC](#table-of-contents))
 
 ##### Function: AddRefCollection
 `Function AddRefCollection(RefCollectionAlias refCollectionAliasToAdd)`
 
 Adds the contents of the passed-in collection alias to this one
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveRefCollection
 `Function RemoveRefCollection(RefCollectionAlias refCollectionAliasToRemove)`
 
 Removes the contents of the passed-in collection alias from this one
+
+([TOC](#table-of-contents))
 
 ##### Function: AddArray
 `Function AddArray(ObjectReference[] refArrayToAdd)`
 
 add an array of references to a collection
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCountDead
 `int Function GetCountDead()`
 
 Get count of dead actors in Collection
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCountDeadOr3DUnloaded
 `int Function GetCountDeadOr3DUnloaded()`
 
 Get count of dead actors and/or unloaded refs in Collection
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCountAliveAnd3DLoaded
 `int Function GetCountAliveAnd3DLoaded()`
 
 Get count of dead actors and unloaded refs in Collection
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCountDisabled
 `int Function GetCountDisabled()`
 
 Get count of disabled refs in Collection
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveDisabled
 `int Function RemoveDisabled()`
@@ -7164,10 +8521,14 @@ remove disabled refs in Collection
 
 returns number of refs removed
 
+([TOC](#table-of-contents))
+
 ##### Function: SetValue
 `function SetValue(ActorValue akActorValue, float fValue)`
 
 set an actor value on all refs in the collection
+
+([TOC](#table-of-contents))
 
 ##### Function: LinkCollectionTo
 `bool function LinkCollectionTo(RefCollectionAlias LinkedRefCollectionAlias, keyword LinkKeyword = none, bool WrapLinks = false)`
@@ -7178,58 +8539,82 @@ Limited by the number of objects in the refCollectionAlias it is called on
 
 If wrapLinks == true : this will not be limited by the link target, but will wrap around to the top of that list
 
+([TOC](#table-of-contents))
+
 ##### Function: SetUnconscious
 `function SetUnconscious(bool abUnconscious = true)`
 
 lvc Set the conscious/unconscious state of a ref collection
+
+([TOC](#table-of-contents))
 
 ##### Function: AddRef (Native)
 `Function AddRef(ObjectReference akNewRef) native`
 
 Adds the given ref to this ref collection
 
+([TOC](#table-of-contents))
+
 ##### Function: Find (Native)
 `int Function Find(ObjectReference akFindRef) native`
 
 Finds the specified reference in the collection. Returns a negative value if not found.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetArray (Native)
 `ObjectReference[] Function GetArray() native`
 
 Gets an array of all refs in the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: GetActorArray (Native)
 `Actor[] Function GetActorArray() native`
 
 Gets an array of all actors in the collection
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAt (Native)
 `ObjectReference Function GetAt( int aiIndex ) native`
 
 Gets the ref at the given index in the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCount (Native)
 `int Function GetCount() native`
 
 Gets the count of refs in the collection
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveAll (Native)
 `Function RemoveAll( ) native`
 
 Empties all refs from the collection
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveRef (Native)
 `Function RemoveRef(ObjectReference akRemoveRef ) native`
 
 Takes the specific ref out of the collection
 
+([TOC](#table-of-contents))
+
 #### Script: ReferenceAlias
 `Scriptname ReferenceAlias extends Alias Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Event: OnAliasChanged
 `Event OnAliasChanged(ObjectReference akObject, bool abRemove)`
 
 Event received when an object has been added/removed to this referencealias
+
+([TOC](#table-of-contents))
 
 ##### Event: OnActivate
 `Event OnActivate(ObjectReference akActionRef)`
@@ -7240,6 +8625,8 @@ Event from object reference
 
 Event received when this reference is activated
 
+([TOC](#table-of-contents))
+
 ##### Event: OnBuilderMenuSelect
 `Event OnBuilderMenuSelect(ActorValue akActorValue)`
 
@@ -7248,6 +8635,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when the produced resource on an Workshop producer/builder has changed.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCellAttach
 `Event OnCellAttach()`
@@ -7258,6 +8647,8 @@ Event from object reference
 
 Event received when this object's parent cell is attached
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCellDetach
 `Event OnCellDetach()`
 
@@ -7266,6 +8657,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this object's parent cell is detached
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCellLoad
 `Event OnCellLoad()`
@@ -7276,6 +8669,8 @@ Event from object reference
 
 Event received when every object in this object's parent cell is loaded (TODO: Find restrictions)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnClose
 `Event OnClose(ObjectReference akActionRef)`
 
@@ -7284,6 +8679,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this object is closed
+
+([TOC](#table-of-contents))
 
 ##### Event: OnContainerChanged
 `Event OnContainerChanged(ObjectReference akNewContainer, ObjectReference akOldContainer)`
@@ -7294,6 +8691,8 @@ Event from object reference
 
 Event received when this object enters, exits, or changes containers
 
+([TOC](#table-of-contents))
+
 ##### Event: OnDestroyed
 `Event OnDestroyed(ObjectReference akDestroyer)`
 
@@ -7302,6 +8701,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this reference is destroyed
+
+([TOC](#table-of-contents))
 
 ##### Event: OnDestructionStageChanged
 `Event OnDestructionStageChanged(int aiOldStage, int aiCurrentStage)`
@@ -7312,6 +8713,8 @@ Event from object reference
 
 Event received when this reference's destruction stage has changed
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEnterFurniture
 `Event OnEnterFurniture(Actor akActionRef)`
 
@@ -7320,6 +8723,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this furniture is entered.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEquipped
 `Event OnEquipped(Actor akActor)`
@@ -7330,6 +8735,8 @@ Event from object reference
 
 Event received when this object is equipped by an actor
 
+([TOC](#table-of-contents))
+
 ##### Event: OnExitFurniture
 `Event OnExitFurniture(ObjectReference akActionRef)`
 
@@ -7338,6 +8745,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this furniture is exited.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnGrab
 `Event OnGrab()`
@@ -7348,6 +8757,8 @@ Event from object reference
 
 Event received when this object is grabbed by the player
 
+([TOC](#table-of-contents))
+
 ##### Event: OnItemAdded
 `Event OnItemAdded(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akSourceContainer, int aiTransferReason)`
 
@@ -7356,6 +8767,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when an item is added to this object's inventory. If the item is a persistent reference, akItemReference will point at it - otherwise the parameter will be None. For valid Transfer Reasons please refer to the wiki.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnItemRemoved
 `Event OnItemRemoved(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akDestContainer, int aiTransferReason)`
@@ -7366,6 +8779,8 @@ Event from object reference
 
 Event received when an item is removed from this object's inventory. If the item is a persistent reference, akItemReference will point at it - otherwise the parameter will be None. For valid Transfer Reasons please refer to the wiki.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnLoad
 `Event OnLoad()`
 
@@ -7374,6 +8789,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this object is completely loaded - will be fired every time this object is loaded
+
+([TOC](#table-of-contents))
 
 ##### Event: OnLockStateChanged
 `Event OnLockStateChanged()`
@@ -7384,6 +8801,8 @@ Event from object reference
 
 Event received when the lock on this object changes
 
+([TOC](#table-of-contents))
+
 ##### Event: OnMapMarkerDiscovered
 `Event OnMapMarkerDiscovered()`
 
@@ -7392,6 +8811,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Received when this map marker is discovered
+
+([TOC](#table-of-contents))
 
 ##### Event: OnObjectRepaired
 `Event OnObjectRepaired(ObjectReference akReference)`
@@ -7402,6 +8823,8 @@ Event from object reference
 
 Event received when an item has been repaired
 
+([TOC](#table-of-contents))
+
 ##### Event: OnObjectDestroyed
 `Event OnObjectDestroyed(ObjectReference akReference)`
 
@@ -7410,6 +8833,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when an item has been destroyed
+
+([TOC](#table-of-contents))
 
 ##### Event: OnOpen
 `Event OnOpen(ObjectReference akActionRef)`
@@ -7420,6 +8845,8 @@ Event from object reference
 
 Event received when this object is opened
 
+([TOC](#table-of-contents))
+
 ##### Event: OnOutpostItemPowerOff
 `Event OnOutpostItemPowerOff(ObjectReference akPoweredItem)`
 
@@ -7428,6 +8855,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when an Outpost item loses power
+
+([TOC](#table-of-contents))
 
 ##### Event: OnOutpostItemPowerOn
 `Event OnOutpostItemPowerOn(ObjectReference akPoweredItem, ObjectReference akPowerGenerator)`
@@ -7438,6 +8867,8 @@ Event from object reference
 
 Event received when an Outpost item receives power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPipboyRadioDetection
 `Event OnPipboyRadioDetection( bool abDetected )`
 
@@ -7446,6 +8877,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event that occurs when the Pipboy enters/leaves the outer-radius of this radio ref
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerDialogueTarget
 `Event OnPlayerDialogueTarget()`
@@ -7456,6 +8889,8 @@ Event from object reference
 
 Event received when ref goes into dialogue with player
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPowerOn
 `Event OnPowerOn(ObjectReference akPowerGenerator)`
 
@@ -7464,6 +8899,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when a workshop item receives power
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPowerOff
 `Event OnPowerOff()`
@@ -7474,6 +8911,8 @@ Event from object reference
 
 Event received when a workshop loses all power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnQuickContainerOpened
 `Event OnQuickContainerOpened()`
 
@@ -7482,6 +8921,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Received if the quick container opens
+
+([TOC](#table-of-contents))
 
 ##### Event: OnRead
 `Event OnRead()`
@@ -7492,6 +8933,8 @@ Event from object reference
 
 Event received when this object, if a book, is read
 
+([TOC](#table-of-contents))
+
 ##### Event: OnRelease
 `Event OnRelease()`
 
@@ -7500,6 +8943,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this object is released by the player
+
+([TOC](#table-of-contents))
 
 ##### Event: OnReset
 `Event OnReset()`
@@ -7510,6 +8955,8 @@ Event from object reference
 
 Event received when this reference is reset
 
+([TOC](#table-of-contents))
+
 ##### Event: OnScanned
 `Event OnScanned()`
 
@@ -7518,6 +8965,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Received when this object is scanned
+
+([TOC](#table-of-contents))
 
 ##### Event: OnSell
 `Event OnSell(Actor akSeller)`
@@ -7528,6 +8977,8 @@ Event from object reference
 
 Event received when this reference is sold by an actor
 
+([TOC](#table-of-contents))
+
 ##### Event: OnSpellCast
 `Event OnSpellCast(Form akSpell)`
 
@@ -7536,6 +8987,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when a spell is cast by this object
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTerminalMenuItemRun
 `Event OnTerminalMenuItemRun(int auiMenuItemID, TerminalMenu akTerminalBase, ObjectReference akTerminalRef)`
@@ -7546,6 +8999,8 @@ Event from object reference
 
 Received if terminal object has menu item clicked
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTranslationAlmostComplete
 `Event OnTranslationAlmostComplete()`
 
@@ -7554,6 +9009,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when translation is almost complete (from a call to TranslateTo, "almost" is determined by a gamesetting, default is 90% of the way)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTranslationComplete
 `Event OnTranslationComplete()`
@@ -7564,6 +9021,8 @@ Event from object reference
 
 Event received when translation is complete (from a call to TranslateTo)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTranslationFailed
 `Event OnTranslationFailed()`
 
@@ -7572,6 +9031,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when translation is aborted (from a call to StopTranslateTo)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTrapHitStart
 `Event OnTrapHitStart(ObjectReference akTarget, float afXVel, float afYVel, float afZVel, float afXPos, float afYPos, float afZPos, int aeMaterial, bool abInitialHit, int aeMotionType)`
@@ -7582,6 +9043,8 @@ Event from object reference
 
 Event received when this starts hitting a target
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTrapHitStop
 `Event OnTrapHitStop(ObjectReference akTarget)`
 
@@ -7590,6 +9053,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this stops hitting a target
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTriggerEnter
 `Event OnTriggerEnter(ObjectReference akActionRef)`
@@ -7600,6 +9065,8 @@ Event from object reference
 
 Event received when this trigger volume is entered
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTriggerLeave
 `Event OnTriggerLeave(ObjectReference akActionRef)`
 
@@ -7608,6 +9075,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this trigger volume is left
+
+([TOC](#table-of-contents))
 
 ##### Event: OnUnequipped
 `Event OnUnequipped(Actor akActor)`
@@ -7618,6 +9087,8 @@ Event from object reference
 
 Event received when this object is unequipped by an actor
 
+([TOC](#table-of-contents))
+
 ##### Event: OnUnload
 `Event OnUnload()`
 
@@ -7626,6 +9097,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when this object is being unloaded - will be fired every time this object is unloaded
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopCargoLinkChanged
 `Event OnWorkshopCargoLinkChanged(ObjectReference akOldTarget, ObjectReference akNewTarget)`
@@ -7636,6 +9109,8 @@ Event from object reference
 
 Event that iakNewLinkRefs triggered when the target for a cargo link on workshop item changes.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopFlyCam
 `Event OnWorkshopFlyCam(bool aStart)`
 
@@ -7644,6 +9119,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when the player enters or leaves Workshop FlyCam
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopMode
 `Event OnWorkshopMode(bool aStart)`
@@ -7654,6 +9131,8 @@ Event from object reference
 
 Event received when the player enters or leaves Workshop Mode
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopObjectGrabbed
 `Event OnWorkshopObjectGrabbed(ObjectReference akReference)`
 
@@ -7662,6 +9141,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when the player grabs an existing object reference for edit while in Workshop mode.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopObjectMoved
 `Event OnWorkshopObjectMoved(ObjectReference akReference)`
@@ -7672,6 +9153,8 @@ Event from object reference
 
 Event received when an existing workshop item is moved in the world
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopObjectPlaced
 `Event OnWorkshopObjectPlaced(ObjectReference akReference)`
 
@@ -7680,6 +9163,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when a workshop item is placed in the world
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopObjectRemoved
 `Event OnWorkshopObjectRemoved(ObjectReference akReference)`
@@ -7690,6 +9175,8 @@ Event from object reference
 
 Event received when a workshop item is removed ( from world and added back to workshop )
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopOutputLink
 `Event OnWorkshopOutputLink(ObjectReference akSource, ObjectReference akTarget)`
 
@@ -7698,6 +9185,8 @@ Event is received if the object the alias points at receives the event
 Event from object reference
 
 Event received when a new Output Link is created at a Workshop.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopNPCTransfer
 `Event OnWorkshopNPCTransfer(Location akNewWorkshop, Keyword akActionKW)`
@@ -7708,6 +9197,8 @@ Event from object reference
 
 Event that occurs when a workshop NPC is directed to move to another settlement
 
+([TOC](#table-of-contents))
+
 ##### Event: OnActorActivatedRef
 `Event OnActorActivatedRef(ObjectReference akActivatedRef)`
 
@@ -7716,6 +9207,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when this actor activates a ref
+
+([TOC](#table-of-contents))
 
 ##### Event: OnAffinityEvent
 `Event OnAffinityEvent(AffinityEvent akAffinityEvent, ActorValue akActorValue, GlobalVariable akReactionValue, ObjectReference akTarget)`
@@ -7726,6 +9219,8 @@ Event from actor
 
 Event received when affinity event is run
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCombatListAdded
 `Event OnCombatListAdded(Actor akTarget)`
 
@@ -7735,6 +9230,8 @@ Event from actor
 
 Event that is triggered when this actor adds another actor to its combat list.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCombatListRemoved
 `Event OnCombatListRemoved(Actor akTarget)`
 
@@ -7743,6 +9240,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when this actor removes another actor from its combat list.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCombatStateChanged
 `Event OnCombatStateChanged(ObjectReference akTarget, int aeCombatState)`
@@ -7760,6 +9259,8 @@ State is as follows:
 1 - in combat
 
 2 - searching
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCommandModeCompleteCommand
 `Event OnCommandModeCompleteCommand(int aeCommandType, ObjectReference akTarget)`
@@ -7798,6 +9299,8 @@ Type is as follows:
 
 12 - Enter
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCommandModeEnter
 `Event OnCommandModeEnter()`
 
@@ -7807,6 +9310,8 @@ Event from actor
 
 Event received when the player begins commanding this object
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCommandModeExit
 `Event OnCommandModeExit()`
 
@@ -7815,6 +9320,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when the player ends commanding this object
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCommandModeGiveCommand
 `Event OnCommandModeGiveCommand(int aeCommandType, ObjectReference akTarget)`
@@ -7853,6 +9360,8 @@ Type is as follows:
 
 12 - Enter
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCompanionDismiss
 `Event OnCompanionDismiss()`
 
@@ -7861,6 +9370,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player dismisses teammate companion
+
+([TOC](#table-of-contents))
 
 ##### Event: OnConsciousnessStateChanged
 `Event OnConsciousnessStateChanged(bool abUnconscious)`
@@ -7871,6 +9382,8 @@ Event from actor
 
 Event that is triggered when this actor's consciousness state changes
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCrewAssigned
 `Event OnCrewAssigned(Actor akCrew, ObjectReference akAssignmentRef, ObjectReference akPreviousAssignmentRef)`
 
@@ -7879,6 +9392,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when a reference has a crew member assigned.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCrewDismissed
 `Event OnCrewDismissed(Actor akCrew, ObjectReference akPreviousAssignmentRef)`
@@ -7889,6 +9404,8 @@ Event from actor
 
 Event received when a reference has a crew member dismissed.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCripple
 `Event OnCripple(ActorValue akActorValue, bool abCrippled)`
 
@@ -7897,6 +9414,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 received immediately after a limb has become crippled or uncrippled.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnDeferredKill
 `Event OnDeferredKill(Actor akKiller)`
@@ -7909,6 +9428,8 @@ Event that is triggered when this actor gets a deferred kill added
 
 (they were in deferred kill mode and got "killed")
 
+([TOC](#table-of-contents))
+
 ##### Event: OnDeath
 `Event OnDeath(ObjectReference akKiller)`
 
@@ -7917,6 +9438,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when this actor finishes dying (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnDifficultyChanged
 `Event OnDifficultyChanged(int aOldDifficulty, int aNewDifficulty)`
@@ -7941,6 +9464,8 @@ Type is as follows:
 
 5 - Survival
 
+([TOC](#table-of-contents))
+
 ##### Event: OnDying
 `Event OnDying(ObjectReference akKiller)`
 
@@ -7949,6 +9474,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when this actor begins dying (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnUnconscious
 `Event OnUnconscious(ObjectReference akAttacker)`
@@ -7959,6 +9486,8 @@ Event from actor
 
 Event that is triggered when an actor has been "killed" with EM weapons (the actor is still alive)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEnterBleedout
 `Event OnEnterBleedout()`
 
@@ -7967,6 +9496,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when an actor enters bleedout. (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEnterOutpostBeaconMode
 `Event OnEnterOutpostBeaconMode()`
@@ -7977,6 +9508,8 @@ Event from actor
 
 Event received when the player enters Outpost Beacon placement mode.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEnterShipInterior
 `Event OnEnterShipInterior(ObjectReference akShip)`
 
@@ -7985,6 +9518,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when an actor enters a ship interior cell
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEnterSneaking
 `Event OnEnterSneaking()`
@@ -7995,6 +9530,8 @@ Event from actor
 
 Event received when an actor enters sneaking.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEscortWaitStart
 `Event OnEscortWaitStart()`
 
@@ -8003,6 +9540,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when this actor is in an Escort procedure and begins waiting for the escorted actor to catch up.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEscortWaitStop
 `Event OnEscortWaitStop()`
@@ -8013,6 +9552,8 @@ Event from actor
 
 Event received when this actor is in an Escort procedure and stops waiting because the escorted actor has caught up.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnExitShipInterior
 `Event OnExitShipInterior(ObjectReference akShip)`
 
@@ -8021,6 +9562,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when an actor exits a ship interior cell
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerFollowerWarp
 `Event OnPlayerFollowerWarp(ObjectReference akFollower)`
@@ -8031,6 +9574,8 @@ Event from actor
 
 Event received when a player follower is warped
 
+([TOC](#table-of-contents))
+
 ##### Event: OnGetUp
 `Event OnGetUp(ObjectReference akFurniture)`
 
@@ -8039,6 +9584,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when this actor leaves the furniture
+
+([TOC](#table-of-contents))
 
 ##### Event: OnHomeShipSet
 `Event OnHomeShipSet(SpaceshipReference akShip, SpaceshipReference akPrevious)`
@@ -8049,6 +9596,8 @@ Event from actor
 
 Event that is triggered when the actors home ship is set.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerArrested
 `Event OnPlayerArrested(ObjectReference akGuard, Location akLocation, int aeCrimeType )`
 
@@ -8058,6 +9607,8 @@ Event from actor
 
 Event that is triggered when the player is arrested.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerAssaultActor
 `Event OnPlayerAssaultActor(ObjectReference akVictim, Location akLocation, bool aeCrime )`
 
@@ -8066,6 +9617,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when the player assaults someone.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerFailedPlotRoute
 `Event OnPlayerFailedPlotRoute(int aeFailedPlotReason)`
@@ -8086,6 +9639,8 @@ Type is as follows:
 
 3 - Unexplored System
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerModifiedShip
 `Event OnPlayerModifiedShip(SpaceshipReference akShip)`
 
@@ -8094,6 +9649,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when an actor modifies a ship
+
+([TOC](#table-of-contents))
 
 ##### Event: OnItemEquipped
 `Event OnItemEquipped(Form akBaseObject, ObjectReference akReference)`
@@ -8104,6 +9661,8 @@ Event from actor
 
 Event received when this actor equips something - akReference may be None if object is not persistent (only if this alias points at an actor)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnItemUnequipped
 `Event OnItemUnequipped(Form akBaseObject, ObjectReference akReference)`
 
@@ -8112,6 +9671,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when this actor unequips something - akReference may be None if object is not persistent (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnKill
 `Event OnKill(ObjectReference akVictim)`
@@ -8122,6 +9683,8 @@ Event from actor
 
 Event that is triggered when this actor kills another
 
+([TOC](#table-of-contents))
+
 ##### Event: OnLocationChange
 `Event OnLocationChange(Location akOldLoc, Location akNewLoc)`
 
@@ -8130,6 +9693,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when this actor changes from one location to another (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnOutpostPlaced
 `Event OnOutpostPlaced(ObjectReference akOutpostBeacon)`
@@ -8140,6 +9705,8 @@ Event from actor
 
 Received when player placed an outpost beacon
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPackageChange
 `Event OnPackageChange(Package akOldPackage)`
 
@@ -8148,6 +9715,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when this actor's package changes (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPackageEnd
 `Event OnPackageEnd(Package akOldPackage)`
@@ -8158,6 +9727,8 @@ Event from actor
 
 Event received when this actor's package ends (only if this alias points at an actor)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPackageStart
 `Event OnPackageStart(Package akNewPackage)`
 
@@ -8166,6 +9737,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when this actor starts a new package (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPartialCripple
 `Event OnPartialCripple(ActorValue akActorValue, bool abCrippled)`
@@ -8176,6 +9749,8 @@ Event from actor
 
 received immediately after the limb of a robot (or other actor whose race allows sub-segment damage) has become (or ceased to be) partially crippled.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPickLock
 `Event OnPickLock(ObjectReference akLockedRef, bool abCrime, bool abSucceeded, TerminalMenu akLockedTerminalMenu, int aiTerminalMenuItem)`
 
@@ -8184,6 +9759,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when an actor picks a lock
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPickpocketFailed
 `Event OnPickpocketFailed()`
@@ -8194,6 +9771,8 @@ Event from actor
 
 Received when the player fails to pickpocket this actor
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerBuyShip
 `Event OnPlayerBuyShip(SpaceshipReference akShip)`
 
@@ -8202,6 +9781,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when the player buys a ship
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerCompleteResearch
 `Event OnPlayerCompleteResearch(ObjectReference akBench, Location akLocation, ResearchProject akProject)`
@@ -8212,6 +9793,8 @@ Event from actor
 
 Received when player completes research
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerCraftItem
 `Event OnPlayerCraftItem(ObjectReference akBench, Location akLocation, Form akCreatedItem)`
 
@@ -8220,6 +9803,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player crafts an item
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerCreateRobot
 `Event OnPlayerCreateRobot(Actor akNewRobot)`
@@ -8230,6 +9815,8 @@ Event from actor
 
 Received when player creates a new robot
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerCrimeGold
 `Event OnPlayerCrimeGold(ObjectReference akVictim, Form akFaction, int aeCrimeGold, int aeCrimeType )`
 
@@ -8238,6 +9825,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when the player gets crimegold .
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerEnterVertibird
 `Event OnPlayerEnterVertibird( ObjectReference akVertibird)`
@@ -8248,6 +9837,8 @@ Event from actor
 
 Received when player enters vertibird
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerFallLongDistance
 `Event OnPlayerFallLongDistance(float afDamage)`
 
@@ -8256,6 +9847,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player takes fall damage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerFireWeapon
 `Event OnPlayerFireWeapon(Form akBaseObject)`
@@ -8266,6 +9859,8 @@ Event from actor
 
 Received when player fires a weapon out of combat and based on timer
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerJail
 `Event OnPlayerJail(ObjectReference akGuard, Form akFaction,  Location akLocation,int aeCrimeGold)`
 
@@ -8275,6 +9870,8 @@ Event from actor
 
 Event that is triggered when the player goes to jail.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerHealTeammate
 `Event OnPlayerHealTeammate(Actor akTeammate)`
 
@@ -8283,6 +9880,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player heals his teammate
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerItemAdded
 `Event OnPlayerItemAdded(Form akBaseObject, ObjectReference akOwner, ObjectReference akSourceContainer, int aeAcquireType)`
@@ -8309,6 +9908,8 @@ aeAcquireType is one of the following:
 
 6: Dead body
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerLoadGame
 `Event OnPlayerLoadGame()`
 
@@ -8317,6 +9918,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received immediately after the player has loaded a save game. A good time to check for additional content.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerLoiteringBegin
 `Event OnPlayerLoiteringBegin()`
@@ -8327,6 +9930,8 @@ Event from actor
 
 Received when player starts loitering
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerLoiteringEnd
 `Event OnPlayerLoiteringEnd()`
 
@@ -8335,6 +9940,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player stops loitering
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerModArmorWeapon
 `Event OnPlayerModArmorWeapon(Form akBaseObject, ObjectMod akModBaseObject)`
@@ -8345,6 +9952,8 @@ Event from actor
 
 Received when player mods a weapon or armor in the menu.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerModRobot
 `Event OnPlayerModRobot(Actor akRobot, ObjectMod akModBaseObject)`
 
@@ -8353,6 +9962,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when the player mods a robot
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerMurderActor
 `Event OnPlayerMurderActor(ObjectReference akVictim, Location akLocation, bool aeCrime )`
@@ -8363,6 +9974,8 @@ Event from actor
 
 Event that is triggered when the player murders someone.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerPayFine
 `Event OnPlayerPayFine(ObjectReference akGuard, Form akFaction, int aeCrimeGold)`
 
@@ -8371,6 +9984,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event that is triggered when the player pays fine.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerSellShip
 `Event OnPlayerSellShip(SpaceshipReference akShip)`
@@ -8381,6 +9996,8 @@ Event from actor
 
 Event that is triggered when the player sells a ship
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerSwimming
 `Event OnPlayerSwimming()`
 
@@ -8389,6 +10006,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player starts swimming
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerTrespass
 `Event OnPlayerTrespass(ObjectReference akVictim, Location akLocation, bool aeCrime)`
@@ -8399,6 +10018,8 @@ Event from actor
 
 Event that is triggered when the player trespassing.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerUseWorkBench
 `Event OnPlayerUseWorkBench( ObjectReference akWorkBench)`
 
@@ -8407,6 +10028,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player uses a workbench
+
+([TOC](#table-of-contents))
 
 ##### Event: OnRaceSwitchComplete
 `Event OnRaceSwitchComplete()`
@@ -8417,6 +10040,8 @@ Event from actor
 
 Event received when this actor finishes changing its race
 
+([TOC](#table-of-contents))
+
 ##### Event: OnRecoverFromBleedout
 `Event OnRecoverFromBleedout()`
 
@@ -8425,6 +10050,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Event received when an actor exits bleedout. (only if this alias points at an actor)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnSit
 `Event OnSit(ObjectReference akFurniture)`
@@ -8435,6 +10062,8 @@ Event from actor
 
 Event that is triggered when this actor sits in the furniture
 
+([TOC](#table-of-contents))
+
 ##### Event: OnSpeechChallengeAvailable
 `Event OnSpeechChallengeAvailable(ObjectReference akSpeaker)`
 
@@ -8443,6 +10072,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received when player gets a speech challenge in dialogue
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerPlanetSurveyComplete
 `Event OnPlayerPlanetSurveyComplete(Planet akPlanet)`
@@ -8453,6 +10084,8 @@ Event from actor
 
 Received when player completely surveyed a planet
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPlayerScannedObject
 `Event OnPlayerScannedObject(ObjectReference akScannedRef)`
 
@@ -8461,6 +10094,8 @@ Event is received if the object the alias points at receives the event
 Event from actor
 
 Received by the player when they scan an object
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipDock
 `Event OnShipDock(bool abComplete, SpaceshipReference akDocking, SpaceshipReference akParent)`
@@ -8471,6 +10106,8 @@ Event from spaceship
 
 Event received when a ship initiates and completes docking with a parent
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipFarTravel
 `Event OnShipFarTravel(Location aDepartureLocation, Location aArrivalLocation, int aState)`
 
@@ -8479,6 +10116,8 @@ Event is received if the object the alias points at receives the event
 Event from spaceship
 
 Event received when a ship begins or ends far travel - State { Departure = 0, Arrival = 1 }
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipGravJump
 `Event OnShipGravJump(Location aDestination, int aState)`
@@ -8489,6 +10128,8 @@ Event from spaceship
 
 Event received when a ship grav jump event occurs - State { Initiated = 0, AnimStarted = 1, Completed = 2, Failed = 3 }
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipLanding
 `Event OnShipLanding(bool abComplete)`
 
@@ -8497,6 +10138,8 @@ Event is received if the object the alias points at receives the event
 Event from spaceship
 
 Event received when a ship initiates or completes landing
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipRampDown
 `Event OnShipRampDown()`
@@ -8507,6 +10150,8 @@ Event from spaceship
 
 Event received when a ship's landing ramp has lowered all the way and connected to the surrounding navmesh
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipScan
 `Event OnShipScan(Location aPlanet, ObjectReference[] aMarkersArray)`
 
@@ -8515,6 +10160,8 @@ Event is received if the object the alias points at receives the event
 Event from spaceship
 
 Event that is triggered when the player scans a planet with this spaceship
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipSystemPowerChange
 `Event OnShipSystemPowerChange(ActorValue akSystem,bool abAddPower, bool abDamageRelated)`
@@ -8525,6 +10172,8 @@ Event from spaceship
 
 Event received when a ship system adds or removes power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipTakeOff
 `Event OnShipTakeOff(bool abComplete)`
 
@@ -8533,6 +10182,8 @@ Event is received if the object the alias points at receives the event
 Event from spaceship
 
 Event received when a ship initiates or completes takeoff
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipUndock
 `Event OnShipUndock(bool abComplete, SpaceshipReference akUndocking, SpaceshipReference akParent)`
@@ -8543,6 +10194,8 @@ Event from spaceship
 
 Event received when a ship initiates or completes undocking with a parent
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipSystemDamaged
 `Event OnShipSystemDamaged(ActorValue akSystem, int aBlocksLost, bool aElectromagneticDamage, bool aFullyDamaged)`
 
@@ -8551,6 +10204,8 @@ Event is received if the object the alias points at receives the event
 Event from spaceship
 
 Event that is triggered when one of this spaceship's systems loses a power block due to damage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipSystemRepaired
 `Event OnShipSystemRepaired(ActorValue akSystem, int aBlocksGained, bool aElectromagneticDamage)`
@@ -8561,6 +10216,8 @@ Event from spaceship
 
 Event that is triggered when one of this spaceship's systems gains a power block due to being repaired
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipRefueled
 `Event OnShipRefueled(int aFuelAdded)`
 
@@ -8569,6 +10226,8 @@ Event is received if the object the alias points at receives the event
 Event from spaceship
 
 Event that is triggered when fuel has been added to this spaceship
+
+([TOC](#table-of-contents))
 
 ##### Event: OnShipBought
 `Event OnShipBought()`
@@ -8579,6 +10238,8 @@ Event from spaceship
 
 Event this is triggered when a ship is bought
 
+([TOC](#table-of-contents))
+
 ##### Event: OnShipSold
 `Event OnShipSold()`
 
@@ -8588,170 +10249,238 @@ Event from spaceship
 
 Event this is triggered when a ship is sold
 
+([TOC](#table-of-contents))
+
 ##### Function: ApplyToRef (Native)
 `Function ApplyToRef(ObjectReference akRef) native`
 
 Applies the alias data to the given ref without putting the ref in the alias
+
+([TOC](#table-of-contents))
 
 ##### Function: Clear (Native)
 `Function Clear() native`
 
 Clears the alias - fails on non-optional aliases
 
+([TOC](#table-of-contents))
+
 ##### Function: GetReference (Native)
 `ObjectReference Function GetReference() native`
 
 Get the object reference this alias refers to
+
+([TOC](#table-of-contents))
 
 ##### Function: ForceRefTo (Native)
 `Function ForceRefTo(ObjectReference akNewRef) native`
 
 Forces this alias to use the specified reference
 
+([TOC](#table-of-contents))
+
 ##### Function: ForceRefIfEmpty
 `bool Function ForceRefIfEmpty(ObjectReference akNewRef)`
 
 returns true if the alias now holds the passed reference, false if it was already filled.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetActorReference
 `Actor Function GetActorReference()`
 
 Autocast to Actor
 
+([TOC](#table-of-contents))
+
 ##### Function: GetRef
 `ObjectReference Function GetRef()`
 
 Convenience function
+
+([TOC](#table-of-contents))
 
 ##### Function: GetActorRef
 `Actor Function GetActorRef()`
 
 Convenience function
 
+([TOC](#table-of-contents))
+
 ##### Function: GetShipReference
 `SpaceshipReference Function GetShipReference()`
 
 Autocast to ShipReference
+
+([TOC](#table-of-contents))
 
 ##### Function: GetShipRef
 `SpaceshipReference Function GetShipRef()`
 
 Autocast to ShipReference
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveFromRef (Native)
 `Function RemoveFromRef(ObjectReference akRef) native`
 
 Removes this data alias from the given ref
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToAddToFaction
 `bool Function TryToAddToFaction(Faction FactionToAddTo)`
 
 Attempt to add to given faction
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToRemoveFromFaction
 `bool Function TryToRemoveFromFaction(Faction FactionToRemoveFrom)`
 
 Attempt to remove from given faction
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToStopCombat
 `bool Function TryToStopCombat()`
 
 Attempt to stop combat
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToDisable
 `bool Function TryToDisable()`
 
 Attempt to disable this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToDisableNoWait
 `bool Function TryToDisableNoWait()`
 
 Attempt to disable this reference without waiting
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToEnable
 `bool Function TryToEnable()`
 
 Attempt to enable this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToEnableNoWait
 `bool Function TryToEnableNoWait()`
 
 Attempt to enable this reference without waiting
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToEvaluatePackage
 `bool Function TryToEvaluatePackage()`
 
 Attempt to evaluate package
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToKill
 `bool Function TryToKill(ObjectReference akKiller = NONE)`
 
 attempt to kill this reference with the given killer
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToMoveTo
 `bool Function TryToMoveTo(ObjectReference RefToMoveTo)`
 
 attempt to move this reference to the given reference
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToReset
 `bool Function TryToReset()`
 
 attempt to reset this reference
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToClear
 `bool Function TryToClear()`
 
 attempt to clear this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToDelete
 `bool Function TryToDelete()`
 
 attempt to delete this reference
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToGetCurrentLocation
 `location Function TryToGetCurrentLocation()`
 
 attempt to get the current location of this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToGetActorValue
 `float Function TryToGetActorValue(ActorValue ActorValueToGet)`
 
 attempt to get the specified actor value from this reference (wrapper for `TryToGetValue`)
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToGetValue
 `float Function TryToGetValue(ActorValue akAV)`
 
 attempt to get the specified actor value from this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToSetActorValue
 `bool Function TryToSetActorValue(ActorValue ValueToSet, float afValue)`
 
 attempt to set the specified actor value on this reference to the given value (wrapper for `TryToSetValue`)
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToSetValue
 `bool Function TryToSetValue(ActorValue akAV, float afValue)`
 
 attempt to set the specified actor value on this reference to the given value
+
+([TOC](#table-of-contents))
 
 ##### Function: TryIsLocked
 `bool Function TryIsLocked()`
 
 attempt to determine if this reference is locked
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToSetPlayerResistingArrest
 `Function TryToSetPlayerResistingArrest()`
 
 attempt to set that the player is resisting arrest on this reference (Actor or SpaceshipReference)
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToSendPlayerToJail
 `Function TryToSendPlayerToJail(bool abRemoveInventory = true, bool abRealJail = false)`
 
 attempt to send the player to jail
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToPlayerPayFine
 `Function TryToPlayerPayFine(bool abRemoveStolenItems = true, bool abGoToJail = true)`
 
 attempt to have player pay their fine
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToSendSmugglingAlarm
 `Function TryToSendSmugglingAlarm()`
@@ -8760,6 +10489,8 @@ attempt to have this reference (SpaceshipReference) send a smuggling alarm
 
 does nothing if called on actor
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToInstantDock
 `bool Function TryToInstantDock(ReferenceAlias akTarget)`
 
@@ -8767,58 +10498,82 @@ attempt to have this reference (SpaceshipReference) instantly dock with the give
 
 Does nothing if either reference is an actor.
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToMoveNear
 `bool Function TryToMoveNear(ObjectReference akTarget, int positionVal=0, int distanceVal=0, int facingVal=0)`
 
 attempt to move this reference near to the given reference
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToGetCrimeFaction
 `Faction Function TryToGetCrimeFaction()`
 
 attempt to get crime faction
 
+([TOC](#table-of-contents))
+
 ##### Function: ClearAndRefillAlias
 `Function ClearAndRefillAlias()`
 
 first clears, then refills alias (so alias will be empty if nothing is found by RefillAlias call)
 
+([TOC](#table-of-contents))
+
 ### Script: Form
 `Scriptname Form extends ScriptObject Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Function: GetFormID (Native)
 `Int Function GetFormID() native`
 
 Returns the formID for this object
 
+([TOC](#table-of-contents))
+
 #### Function: GetFormEditorID
 `string Function GetFormEditorID() native DebugOnly`
 
 Returns the editor formID string for this object
+
+([TOC](#table-of-contents))
 
 #### Function: GetGoldValue (Native)
 `int Function GetGoldValue() native`
 
 Obtains this form's value in gold. Will return -1 if the form doesn't have any value (like a quest)
 
+([TOC](#table-of-contents))
+
 #### Function: GetWeight (Native)
 `float Function GetWeight() native`
 
 Get this object's weight
+
+([TOC](#table-of-contents))
 
 #### Function: HasKeyword (Native)
 `bool Function HasKeyword(Keyword akKeyword) native`
 
 Returns if this form has the specified keyword attached
 
+([TOC](#table-of-contents))
+
 #### Function: HasKeywordInFormList (Native)
 `bool Function HasKeywordInFormList(FormList akKeywordList) native`
 
 Returns if this form has any of the keywords in the list attached
 
+([TOC](#table-of-contents))
+
 #### Function: PlayerKnows (Native)
 `bool Function PlayerKnows() native`
 
 Is the "Known" flag set for this form?
+
+([TOC](#table-of-contents))
 
 #### Function: StartObjectProfiling
 `Function StartObjectProfiling() native debugOnly`
@@ -8827,6 +10582,8 @@ Turns on profiling for this specific object and all scripts attached to it - set
 
 Will do nothing on release console builds, and if the Papyrus:bEnableProfiling ini setting is off
 
+([TOC](#table-of-contents))
+
 #### Function: StopObjectProfiling
 `Function StopObjectProfiling() native debugOnly`
 
@@ -8834,63 +10591,93 @@ Turns off profiling for this specific object and all scripts attached to it - se
 
 Will do nothing on release console builds, and if the Papyrus:bEnableProfiling ini setting is off
 
+([TOC](#table-of-contents))
+
 #### Script: Action
 `Scriptname Action extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Activator
 `Scriptname Activator extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: IsRadio (Native)
 `bool Function IsRadio() Native`
 
 Returns whether this activator is a radio or not
 
+([TOC](#table-of-contents))
+
 ##### Script: Flora
 `Scriptname Flora extends Activator Native Hidden`
 
+([TOC](#table-of-contents))
+
 ##### Script: Furniture
 `Scriptname Furniture extends Activator Native Hidden`
+
+([TOC](#table-of-contents))
 
 ###### Function: GetAssociatedForm (Native)
 `Form Function GetAssociatedForm() native`
 
 Get the associated form for this furniture
 
+([TOC](#table-of-contents))
+
 ##### Script: TalkingActivator
 `Scriptname TalkingActivator extends Activator Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: ActorBase
 `Scriptname ActorBase extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetClass (Native)
 `Class Function GetClass() native`
 
 Returns this actor's class
 
+([TOC](#table-of-contents))
+
 ##### Function: GetDeadCount (Native)
 `int Function GetDeadCount() native`
 
 Gets the number of actors of this type that have been killed
+
+([TOC](#table-of-contents))
 
 ##### Function: GetGiftFilter (Native)
 `FormList Function GetGiftFilter() native`
 
 Returns this actor's gift filter formlist
 
+([TOC](#table-of-contents))
+
 ##### Function: GetRace (Native)
 `Race Function GetRace() native`
 
 Returns this actor's race
+
+([TOC](#table-of-contents))
 
 ##### Function: GetLevel (Native)
 `int Function GetLevel() native`
 
 Obtains this actor's level
 
+([TOC](#table-of-contents))
+
 ##### Function: GetLevelExact (Native)
 `int Function GetLevelExact() native`
 
 Obtains this actor's level, unmodified by matching the player's level
+
+([TOC](#table-of-contents))
 
 ##### Function: GetSex (Native)
 `int Function GetSex() native`
@@ -8902,6 +10689,8 @@ Returns this actor's sex. Values for sex are:
 0 - Male
 
 1 - Female
+
+([TOC](#table-of-contents))
 
 ##### Function: GetPronoun (Native)
 `int Function GetPronoun() native`
@@ -8916,197 +10705,287 @@ Returns this actor's pronoun.
 
 3 - They_Them
 
+([TOC](#table-of-contents))
+
 ##### Function: DeriveGeneticParentAppearance (Native)
 `Function DeriveGeneticParentAppearance(ActorBase akChildSourceToDeriveFrom) native`
 
 Copy some genetic parent appearance related information from another npc to the calling npc
+
+([TOC](#table-of-contents))
 
 ##### Function: GetUniqueActor (Native)
 `Actor Function GetUniqueActor() native`
 
 Gets the actor for this UniqueNPC
 
+([TOC](#table-of-contents))
+
 ##### Function: IsEssential (Native)
 `bool Function IsEssential() native`
 
 Is this actor essential?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsProtected (Native)
 `bool Function IsProtected() native`
 
 Is this actor protected (can only be killed by player)?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsUnique (Native)
 `bool Function IsUnique() native`
 
 Is this actor base unique?
+
+([TOC](#table-of-contents))
 
 ##### Function: SetEssential (Native)
 `Function SetEssential(bool abEssential = true) native`
 
 Sets this actor as essential or not - if set as essential, will UNSET protected
 
+([TOC](#table-of-contents))
+
 ##### Function: SetProtected (Native)
 `Function SetProtected(bool abProtected = true) native`
 
 Sets this actor as protected or not - if set as protected, will UNSET essential
+
+([TOC](#table-of-contents))
 
 ##### Function: SetOutfit (Native)
 `Function SetOutfit( Outfit akOutfit, bool abSleepOutfit = false ) native`
 
 Sets the actors outfit
 
+([TOC](#table-of-contents))
+
 #### Script: ActorValue
 `Scriptname ActorValue extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetResource (Native)
 `Resource Function GetResource() native`
 
 Get the Resource this ActorValue is pointing to, if any
 
+([TOC](#table-of-contents))
+
 #### Script: AffinityEvent
 `Scriptname AffinityEvent extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Send (Native)
 `Function Send(ObjectReference akTarget = None) native`
 
 Run the affinity event on all actors that qualify
 
+([TOC](#table-of-contents))
+
 ##### Function: Reset (Native)
 `Function Reset() native`
 
 Reset the flags and timers on this affinity event
 
+([TOC](#table-of-contents))
+
 #### Script: Ammo
 `Scriptname Ammo extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: Armor
 `Scriptname Armor extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: AssociationType
 `Scriptname AssociationType extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: Book
 `Scriptname Book Extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: CameraShot
 `Scriptname CameraShot extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Cell
 `Scriptname Cell extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: EnableFastTravel (Native)
 `Function EnableFastTravel(bool abEnable = true) native`
 
 Enables/disables fast travel in this cell
 
+([TOC](#table-of-contents))
+
 ##### Function: GetActorOwner (Native)
 `ActorBase Function GetActorOwner() native`
 
 Gets the actor that owns this cell (or none if not owned by an actor)
+
+([TOC](#table-of-contents))
 
 ##### Function: GetFactionOwner (Native)
 `Faction Function GetFactionOwner() native`
 
 Gets the faction that owns this cell (or none if not owned by a faction)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetParentRef (Native)
 `ObjectReference Function GetParentRef() native`
 
 Gets the 'parent' reference for this cell, if any (i.e. the ship if this is a ship interior/exterior cell)
+
+([TOC](#table-of-contents))
 
 ##### Function: IsAttached (Native)
 `bool Function IsAttached() native`
 
 Is this cell "attached"? (In the loaded area)
 
+([TOC](#table-of-contents))
+
 ##### Function: IsInterior (Native)
 `bool Function IsInterior() native`
 
 Is this cell an interior cell?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsLoaded (Native)
 `bool Function IsLoaded() native`
 
 Is this cell currently loaded?
 
+([TOC](#table-of-contents))
+
 ##### Function: Reset (Native)
 `Function Reset() native`
 
 Flags the cell for reset on next load
+
+([TOC](#table-of-contents))
 
 ##### Function: SetActorOwner (Native)
 `Function SetActorOwner(ActorBase akActor) native`
 
 Sets this cell's owner as the specified actor
 
+([TOC](#table-of-contents))
+
 ##### Function: SetFactionOwner (Native)
 `Function SetFactionOwner(Faction akFaction) native`
 
 Sets this cell's owner as the specified faction
+
+([TOC](#table-of-contents))
 
 ##### Function: SetFogColor (Native)
 `Function SetFogColor(int aiNearRed, int aiNearGreen, int aiNearBlue, int aiFarRed, int aiFarGreen, int aiFarBlue) native`
 
 Sets the fog color for this cell (interior, non-sky-lit cells only)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetFogPlanes (Native)
 `Function SetFogPlanes(float afNear, float afFar) native`
 
 Adjusts this cell's fog near and far planes (interior, non-sky-lit cells only)
+
+([TOC](#table-of-contents))
 
 ##### Function: SetFogPower (Native)
 `Function SetFogPower(float afPower) native`
 
 Sets the fog power for this cell (interior, non-sky-lit cells only)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetGravityScale (Native)
 `Function SetGravityScale(float aScale) native`
 
 Sets the gravity scale on this cell, works on interiors only
+
+([TOC](#table-of-contents))
 
 ##### Function: SetOffLimits (Native)
 `Function SetOffLimits(bool abOffLimits = true) native`
 
 Sets the OffLimits flag on this cell
 
+([TOC](#table-of-contents))
+
 ##### Function: SetPublic (Native)
 `Function SetPublic(bool abPublic = true) native`
 
 Sets this cell as public or private
 
+([TOC](#table-of-contents))
+
 #### Script: Challenge
 `Scriptname Challenge extends Form native hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: StartPlayerChallenge (Native)
 `Function StartPlayerChallenge() native`
 
 Starts the specified challenge on the player
 
+([TOC](#table-of-contents))
+
 #### Script: Class
 `Scriptname Class extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: CombatStyle
 `Scriptname CombatStyle extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: ConditionForm
 `Scriptname ConditionForm extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: IsTrue (Native)
 `bool Function IsTrue(ObjectReference akRefObject = None, ObjectReference akTargetObject = None) native`
 
 IsTrue this condition function on on a refobject and target object returns true if the condition is true
 
+([TOC](#table-of-contents))
+
 #### Script: Container
 `Scriptname Container extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Curve
 `Scriptname Curve extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: HasValueAt (Native)
 `bool Function HasValueAt(float afInput) native`
 
 Check whether the given input value is within the range of defined values for the curve.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetValueAt (Native)
 `float Function GetValueAt(float afInput) native`
@@ -9115,75 +10994,109 @@ Get the output value for the given input value.
 
 NOTE: Depending on the curve edge setting, it will clamp/mirror/repeat. Use HasValueAt first if you need to check if its within range.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetValues
 `float[] Function GetValues(float[] Inputs)`
 
 gets an array of values for a given array of inputs
 
+([TOC](#table-of-contents))
+
 #### Script: Door
 `Scriptname Door extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: EffectShader
 `Scriptname EffectShader extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Play (Native)
 `Function Play(ObjectReference akObject, float afDuration = -1.0) native`
 
 Starts playing this effect shader on the specified object for the specified length of time in seconds. Negative values indicate "infinite"
 
+([TOC](#table-of-contents))
+
 ##### Function: Stop (Native)
 `Function Stop(ObjectReference akObject) native`
 
 Stops playing this effect shader on the specified object
 
+([TOC](#table-of-contents))
+
 #### Script: Enchantment
 `Scriptname Enchantment extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: IsHostile (Native)
 `bool Function IsHostile() native`
 
 Is this enchantment classified as hostile?
 
+([TOC](#table-of-contents))
+
 #### Script: Explosion
 `Scriptname Explosion extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Faction
 `Scriptname Faction extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: CanPayCrimeGold (Native)
 `bool Function CanPayCrimeGold() native`
 
 Checks to see if the player can pay the crime gold for this faction
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCrimeGold (Native)
 `int Function GetCrimeGold() native`
 
 Gets the amount of gold the player is to pay to this faction for crimes
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCrimeGoldNonViolent (Native)
 `int Function GetCrimeGoldNonViolent() native`
 
 Gets the amount of gold the player is to pay to this faction for non-violent crimes
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCrimeGoldViolent (Native)
 `int Function GetCrimeGoldViolent() native`
 
 Gets the amount of gold the player is to pay to this faction for violent crimes
+
+([TOC](#table-of-contents))
 
 ##### Function: GetInfamy (Native)
 `int Function GetInfamy() native`
 
 Get the player's "infamy" with this faction (accumulated crime gold)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetInfamyNonViolent (Native)
 `int Function GetInfamyNonViolent() native`
 
 Get the player's "non-violent infamy" with this faction (accumulated non-violent crime gold)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetInfamyViolent (Native)
 `int Function GetInfamyViolent() native`
 
 Get the player's "violent infamy" with this faction (accumulated violent crime gold)
+
+([TOC](#table-of-contents))
 
 ##### Function: GetFactionReaction (Native)
 `int Function GetFactionReaction(Actor akOther) native`
@@ -9198,93 +11111,131 @@ Obtains this factions faction-based reaction to the actor
 
 3 - Friend
 
+([TOC](#table-of-contents))
+
 ##### Function: GetStolenItemValueCrime (Native)
 `int Function GetStolenItemValueCrime() native`
 
 Obtains the value of all items stolen by the player from this faction that was witnessed
+
+([TOC](#table-of-contents))
 
 ##### Function: GetStolenItemValueNoCrime (Native)
 `int Function GetStolenItemValueNoCrime() native`
 
 Obtains the value of all items stolen by the player from this faction that was NOT witnessed
 
+([TOC](#table-of-contents))
+
 ##### Function: IsFactionInCrimeGroup (Native)
 `bool Function IsFactionInCrimeGroup(Faction akOther) native`
 
 Is the passed in faction in this faction's crime group
+
+([TOC](#table-of-contents))
 
 ##### Function: IsPlayerEnemy (Native)
 `bool Function IsPlayerEnemy() native`
 
 Is the player an enemy of this faction?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsPlayerExpelled (Native)
 `bool Function IsPlayerExpelled() native`
 
 Is the player expelled from this faction?
+
+([TOC](#table-of-contents))
 
 ##### Function: ModCrimeGold (Native)
 `Function ModCrimeGold(int aiAmount, bool abViolent = false) native`
 
 Modifies the amount of crime gold for this faction - violent or non-violent
 
+([TOC](#table-of-contents))
+
 ##### Function: PlayerPayCrimeGold (Native)
 `Function PlayerPayCrimeGold(bool abRemoveStolenItems = true, bool abGoToJail = true) native`
 
 Has the player pay the crime gold for this faction
+
+([TOC](#table-of-contents))
 
 ##### Function: RemovePlayerContrabandAndStolenItems (Native)
 `Function RemovePlayerContrabandAndStolenItems() native`
 
 Removes all contraband and stolen items from the player, their ship, and crew
 
+([TOC](#table-of-contents))
+
 ##### Function: SendAssaultAlarm (Native)
 `Function SendAssaultAlarm() native`
 
 Finds a nearby NPC in this faction and has them behave as if assaulted
+
+([TOC](#table-of-contents))
 
 ##### Function: SendPlayerToJail (Native)
 `Function SendPlayerToJail(bool abRemoveInventory = true, bool abRealJail = false) native`
 
 Sends the player to this faction's jail - removing inventory if requested, and to a "real" jail or not
 
+([TOC](#table-of-contents))
+
 ##### Function: SetAlly (Native)
 `Function SetAlly(Faction akOther, bool abSelfIsFriendToOther = false, bool abOtherIsFriendToSelf = false) native`
 
 Sets this faction and the other as allies or friends - if the friend booleans are true - the specified one-way relationship is a friend instead of an ally
+
+([TOC](#table-of-contents))
 
 ##### Function: SetCrimeGold (Native)
 `Function SetCrimeGold(int aiGold) native`
 
 Sets the non-violent crime gold on this faction
 
+([TOC](#table-of-contents))
+
 ##### Function: SetCrimeGoldViolent (Native)
 `Function SetCrimeGoldViolent(int aiGold) native`
 
 Sets the violent crime gold on this faction
+
+([TOC](#table-of-contents))
 
 ##### Function: SetEnemy (Native)
 `Function SetEnemy(Faction akOther, bool abSelfIsNeutralToOther = false, bool abOtherIsNeutralToSelf = false) native`
 
 Sets this faction and the other as enemies or neutral - if the friend booleans are true - the specified one-way relationship is a neutral instead of an enemy
 
+([TOC](#table-of-contents))
+
 ##### Function: SetPlayerEnemy (Native)
 `Function SetPlayerEnemy(bool abIsEnemy = true) native`
 
 Sets or clears the player as an enemy of this faction
+
+([TOC](#table-of-contents))
 
 ##### Function: SetPlayerExpelled (Native)
 `Function SetPlayerExpelled(bool abIsExpelled = true) native`
 
 Sets or clears the expelled flag for this faction on the player
 
+([TOC](#table-of-contents))
+
 #### Script: FormList
 `Scriptname FormList extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: AddForm (Native)
 `Function AddForm(Form apForm) native`
 
 Adds the given form to this form list
+
+([TOC](#table-of-contents))
 
 ##### Function: Find (Native)
 `int Function Find(Form apForm) native`
@@ -9293,265 +11244,389 @@ Finds the specified form in the form list and returns its index.
 
 If not found, returns a negative number
 
+([TOC](#table-of-contents))
+
 ##### Function: GetSize (Native)
 `int Function GetSize() native`
 
 Returns the number of forms in the list
+
+([TOC](#table-of-contents))
 
 ##### Function: GetArray (Native)
 `Form[] Function GetArray(bool abRecurse = false) native`
 
 Returns an array of all forms in the list, with a parameter to specify whether to recurse one level
 
+([TOC](#table-of-contents))
+
 ##### Function: GetAt (Native)
 `Form Function GetAt(int aiIndex) native`
 
 Returns the form at index 'aiIndex' in the list
+
+([TOC](#table-of-contents))
 
 ##### Function: HasForm (Native)
 `bool Function HasForm(Form akForm) native`
 
 Queries the form list to see if it contains the passed in form
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveAddedForm (Native)
 `Function RemoveAddedForm(Form apForm) native`
 
 Removes the given added form from this form list
+
+([TOC](#table-of-contents))
 
 ##### Function: Revert (Native)
 `Function Revert() native`
 
 Removes all script added forms from this form list
 
+([TOC](#table-of-contents))
+
 #### Script: GameplayOption
 `Scriptname GameplayOption extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetRewardValue (Native)
 `float Function GetRewardValue() native`
 
 Get the numerical reward value for the current setting on this GameplayOption form
 
+([TOC](#table-of-contents))
+
 ##### Function: GetValue (Native)
 `float Function GetValue() native`
 
 Get this GameplayOption form's current value. Bools are represented as 0 for false and non-zero for true
+
+([TOC](#table-of-contents))
 
 ##### Function: GetXPTotal (Global)
 `float Function GetXPTotal() native global`
 
 Get the sum total of all active XP modifiers across every GameplayOption
 
+([TOC](#table-of-contents))
+
 ##### Function: NotifyGameplayOptionUpdateFinished (Global)
 `Function NotifyGameplayOptionUpdateFinished() native global`
 
 Notify native code that script is finished updating values related to GameplayOptions and may operate on the new state
 
+([TOC](#table-of-contents))
+
 #### Script: GlobalVariable
 `Scriptname GlobalVariable extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetValue (Native)
 `float Function GetValue() native`
 
 Obtains the global's current value
 
+([TOC](#table-of-contents))
+
 ##### Function: SetValue (Native)
 `Function SetValue(float afNewValue) native`
 
 Sets the global's current value
+
+([TOC](#table-of-contents))
 
 ##### Function: GetValueInt
 `int Function GetValueInt()`
 
 convenience functions for ints
 
+([TOC](#table-of-contents))
+
 ##### Function: SetValueInt
 `Function SetValueInt(int aiNewValue)`
 
 Sets the global's current value
+
+([TOC](#table-of-contents))
 
 ##### Function: Mod
 `float Function Mod(float afHowMuch)`
 
 the threadsafe way to modify a global variable
 
+([TOC](#table-of-contents))
+
 ##### Property: Value
 `float Property Value Hidden`
 ; Easy access to the global's value
 
+([TOC](#table-of-contents))
+
 ###### Function: get
 `float Function get()`
+
+([TOC](#table-of-contents))
 
 ###### Function: set
 `Function set(float afValue)`
 
+([TOC](#table-of-contents))
+
 #### Script: Hazard
 `Scriptname Hazard extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: HeadPart
 `Scriptname HeadPart Extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Idle
 `Scriptname Idle extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: IdleMarker
 `Scriptname IdleMarker extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: ImageSpaceModifier
 `Scriptname ImageSpaceModifier extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Apply (Native)
 `Function Apply(float afStrength = 1.0) native`
 
 Applies this modifier with the specified strength (which is not clamped)
 
+([TOC](#table-of-contents))
+
 ##### Function: ApplyCrossFade (Native)
 `Function ApplyCrossFade(float afFadeDuration = 1.0) native`
 
 Adds this modifier to the cross-fade chain, removing the previous modifier, and fading over the specified duration (in seconds)
+
+([TOC](#table-of-contents))
 
 ##### Function: PopTo (Native)
 `Function PopTo(ImageSpaceModifier akNewModifier, float afStrength = 1.0) native`
 
 Disables this modifier and enables the new one, "popping" between the two. Will not interrupt any running cross-fade (if the modifiers aren't the ones fading)
 
+([TOC](#table-of-contents))
+
 ##### Function: Remove (Native)
 `Function Remove() native`
 
 Removes this modifier
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveCrossFade (Global)
 `Function RemoveCrossFade(float afFadeDuration = 1.0) native global`
 
 Removes whatever modifier is on the cross-fade chain, fading it out
 
+([TOC](#table-of-contents))
+
 #### Script: ImpactDataSet
 `Scriptname ImpactDataSet extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Ingredient
 `Scriptname Ingredient extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: IsHostile (Native)
 `bool Function IsHostile() native`
 
 Is this ingredient classified as hostile?
 
+([TOC](#table-of-contents))
+
 ##### Function: LearnEffect (Native)
 `Function LearnEffect(int aiIndex) native`
 
 Flags the effect with the given 0 based index as known by the player
+
+([TOC](#table-of-contents))
 
 ##### Function: LearnNextEffect (Native)
 `int Function LearnNextEffect() native`
 
 Flags the next unknown effect as known by the player, returning index of effect learned
 
+([TOC](#table-of-contents))
+
 ##### Function: LearnAllEffects (Native)
 `Function LearnAllEffects() native`
 
 Flags the all effects as known by the player
 
+([TOC](#table-of-contents))
+
 #### Script: InstanceNamingRules
 `Scriptname InstanceNamingRules extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: MergeWith (Native)
 `Function MergeWith(InstanceNamingRules aSource) native`
 
+([TOC](#table-of-contents))
+
 #### Script: Keyword
 `Scriptname Keyword Extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: SendStoryEvent (Native)
 `Function SendStoryEvent(Location akLoc = None, ObjectReference akRef1 = None, ObjectReference akRef2 = None, int aiValue1 = 0, int aiValue2 = 0) native`
 
 Sends this keyword as a story event to the story manager
 
+([TOC](#table-of-contents))
+
 ##### Function: SendStoryEventAndWait (Native)
 `Quest[] Function SendStoryEventAndWait(Location akLoc = None, ObjectReference akRef1 = None, ObjectReference akRef2 = None, int aiValue1 = 0, int aiValue2 = 0) native`
 
 Sends this keyword as a story event to the story manager and waits for it to be processed. Returns the array of quests that were started if any.
 
+([TOC](#table-of-contents))
+
 ##### Script: LocationRefType
 `Scriptname LocationRefType extends Keyword Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: LegendaryItem
 `Scriptname LegendaryItem extends Form native hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: LeveledActor
 `Scriptname LeveledActor extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: AddForm (Native)
 `Function AddForm(Form apForm, int aiLevel) native`
 
 Adds the given count of the given form to the under the given level in this leveled list
 
+([TOC](#table-of-contents))
+
 ##### Function: Revert (Native)
 `Function Revert() native`
 
 Removes all script added forms from this leveled list
 
+([TOC](#table-of-contents))
+
 #### Script: LeveledItem
 `Scriptname LeveledItem extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: AddForm (Native)
 `Function AddForm(Form apForm, int aiLevel, int aiCount) native`
 
 Adds the given count of the given form to the under the given level in this leveled list
 
+([TOC](#table-of-contents))
+
 ##### Function: Revert (Native)
 `Function Revert() native`
 
 Removes all script added forms from this leveled list
 
+([TOC](#table-of-contents))
+
 #### Script: LeveledSpaceshipBase
 `Scriptname LeveledSpaceshipBase extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: AddForm (Native)
 `Function AddForm(SpaceshipBase apSpaceship, int aiLevel) native`
 
 Adds the given spaceship to this leveled list under the given level
 
+([TOC](#table-of-contents))
+
 ##### Function: Revert (Native)
 `Function Revert() native`
 
 Removes all script added forms from this leveled list
 
+([TOC](#table-of-contents))
+
 #### Script: LeveledSpell
 `Scriptname LeveledSpell extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: AddForm (Native)
 `Function AddForm(Form apForm, int aiLevel) native`
 
 Adds the given count of the given form to the under the given level in this leveled list
 
+([TOC](#table-of-contents))
+
 ##### Function: Revert (Native)
 `Function Revert() native`
 
 Removes all script added forms from this leveled list
 
+([TOC](#table-of-contents))
+
 #### Script: Light
 `Scriptname Light extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Location
 `Scriptname Location extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Event: OnLocationExplored
 `Event OnLocationExplored()`
 
 Event sent to location when its explored
 
+([TOC](#table-of-contents))
+
 ##### Event: OnLocationLoaded
 `Event OnLocationLoaded()`
 
 Event sent when a location is loaded
+
+([TOC](#table-of-contents))
 
 ##### Function: AddKeyword (Native)
 `Function AddKeyword(Keyword akKeyword) native`
 
 Adds the specified keyword to the location
 
+([TOC](#table-of-contents))
+
 ##### Function: AddLinkedLocation (Native)
 `Function AddLinkedLocation(Location akLoc, Keyword akKeyword) native`
 
 Links the given location to this one under the given keyword
+
+([TOC](#table-of-contents))
 
 ##### Function: CountActors (Native)
 `int Function CountActors( Keyword apRequiredLinkedRefKeyword = None, Keyword apExcludeLinkedRefKeyword = None ) native`
@@ -9564,15 +11639,21 @@ Can optionally specify a keyword for a linkedref that they must have (apRequired
 
 (NOTE: if you're also necessarily going to call GetActors, just do that and check its size, instead of calling this.)
 
+([TOC](#table-of-contents))
+
 ##### Function: DisableSpaceTravelToAllExcept (Native)
 `bool Function DisableSpaceTravelToAllExcept(Quest akQuest, bool abAddLocation = true) native`
 
 Disables player space travel to all locations except the specified location. Can call on multiple locations.
 
+([TOC](#table-of-contents))
+
 ##### Function: EnableSpaceTravel (Native)
 `bool Function EnableSpaceTravel(Quest akQuest, bool abEnable = true) native`
 
 Enables player space travel to the specified location.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetActors (Native)
 `Actor[] Function GetActors( Keyword apRequiredLinkedRefKeyword = None, Keyword apExcludeLinkedRefKeyword = None ) native`
@@ -9583,30 +11664,42 @@ Can optionally specify a keyword for a linkedref that they must have (apRequired
 
 (Presence or absence of the keywordless linkedref cannot be checked.)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetAllLinkedLocations (Native)
 `Location[] Function GetAllLinkedLocations(Keyword akKeyword) native`
 
 Returns an array of all locations linked to this one under the given keyword
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCurrentPlanet (Native)
 `Planet Function GetCurrentPlanet() native`
 
 Returns this location's planet
 
+([TOC](#table-of-contents))
+
 ##### Function: GetKeywordData (Native)
 `float Function GetKeywordData(Keyword akKeyword) native`
 
 Returns the float value attached to the specified keyword attached to this location
+
+([TOC](#table-of-contents))
 
 ##### Function: GetMinLevel (Native)
 `int Function GetMinLevel() native`
 
 Gets this location's minimum level
 
+([TOC](#table-of-contents))
+
 ##### Function: GetMaxLevel (Native)
 `int Function GetMaxLevel() native`
 
 Gets this location's maximum level
+
+([TOC](#table-of-contents))
 
 ##### Function: GetParentLocations (Native)
 `Location[] Function GetParentLocations(Keyword apKeyword = None) native`
@@ -9615,131 +11708,185 @@ Gets this location's parent locations
 
 Can optionally specify a keyword that the parent location must have
 
+([TOC](#table-of-contents))
+
 ##### Function: GetRefTypeAliveCount (Native)
 `int Function GetRefTypeAliveCount(LocationRefType akRefType) native`
 
 Returns the number of alive references matching the specified reference type
+
+([TOC](#table-of-contents))
 
 ##### Function: GetRefTypeDeadCount (Native)
 `int Function GetRefTypeDeadCount(LocationRefType akRefType) native`
 
 Returns the number of dead references matching the specified reference type
 
+([TOC](#table-of-contents))
+
 ##### Function: GetValue (Native)
 `float Function GetValue(ActorValue akActorValue) native`
 
 Gets an actor value on location
+
+([TOC](#table-of-contents))
 
 ##### Function: HasCommonParent (Native)
 `bool Function HasCommonParent(Location akOther, Keyword akFilter = None) native`
 
 Returns if these two locations have a common parent - filtered with the keyword, if provided
 
+([TOC](#table-of-contents))
+
 ##### Function: HasEverBeenExplored (Native)
 `bool Function HasEverBeenExplored() native`
 
 Returns if this location has ever been explored
+
+([TOC](#table-of-contents))
 
 ##### Function: HasRefType (Native)
 `bool Function HasRefType(LocationRefType akRefType) native`
 
 Returns if this location has the specified reference type
 
+([TOC](#table-of-contents))
+
 ##### Function: IsExplored (Native)
 `bool Function IsExplored() native`
 
 Returns whether this location is flagged as "explored" or not
+
+([TOC](#table-of-contents))
 
 ##### Function: IsChild (Native)
 `bool Function IsChild(Location akOther) native`
 
 Returns whether the other location is a child of this one
 
+([TOC](#table-of-contents))
+
 ##### Function: IsLinkedLocation (Native)
 `bool Function IsLinkedLocation(Location akLocation, Keyword akKeyword) native`
 
 Is this location linked to the given one under the given keyword?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsLoaded (Native)
 `bool Function IsLoaded() native`
 
 Is this location loaded in game?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsSameLocation
 `bool Function IsSameLocation(Location akOtherLocation, Keyword akKeyword = None)`
 
 Returns true if the calling location is the same as the supplied location - if an optional keyword is supplied, it also returns true if the locations share a parent with that keyword, or if either location is a child of the other and the other has that keyword.
+
+([TOC](#table-of-contents))
 
 ##### Function: ModifyKeywordData
 `Function ModifyKeywordData(Keyword akKeyword, float afData)`
 
 adds afData to the current keyword value (threadsafe)
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveKeyword (Native)
 `Function RemoveKeyword(Keyword akKeyword) native`
 
 Removed the specified keyword from the location
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveLinkedLocation (Native)
 `Function RemoveLinkedLocation(Location akLoc, Keyword akKeyword) native`
 
 Removes any link between this location and the given one under the given keyword
 
+([TOC](#table-of-contents))
+
 ##### Function: Reset (Native)
 `Function Reset() native`
 
 Forces reset on all encounter zones and interior cells which use this location
+
+([TOC](#table-of-contents))
 
 ##### Function: SetKeywordData (Native)
 `Function SetKeywordData(Keyword akKeyword, float afData) native`
 
 Sets the specified keyword's data on the location
 
+([TOC](#table-of-contents))
+
 ##### Function: SetExplored (Native)
 `Function SetExplored(bool abExplored = true) native`
 
 Sets this location as explored or not
+
+([TOC](#table-of-contents))
 
 ##### Function: SetFactionOwner (Native)
 `Function SetFactionOwner(Faction akFaction) native`
 
 Set the given faction as the faction owner for this location
 
+([TOC](#table-of-contents))
+
 ##### Function: SetMinLevel (Native)
 `Function SetMinLevel( int aiMinLevel ) native`
 
 Sets this encounter zone's minimum level
+
+([TOC](#table-of-contents))
 
 ##### Function: SetMaxLevel (Native)
 `Function SetMaxLevel( int aiMaxLevel ) native`
 
 Sets this encounter zone's maximum level
 
+([TOC](#table-of-contents))
+
 ##### Function: SetNeverResets (Native)
 `Function SetNeverResets(bool abFlag = true) native`
 
 Forces the value of the never reset flag on this location
+
+([TOC](#table-of-contents))
 
 ##### Function: SetValue (Native)
 `Function SetValue(ActorValue akActorValue, float afValue) native`
 
 Sets an actor value on location
 
+([TOC](#table-of-contents))
+
 ##### Function: ModValue
 `Function ModValue(ActorValue akActorValue, float afAmount)`
 
 Modifies an actor value on location
 
+([TOC](#table-of-contents))
+
 #### Script: MagicEffect
 `Scriptname MagicEffect extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAssociatedSkill (Native)
 `ActorValue Function GetAssociatedSkill() native`
 
 Get the Associated Skill for this MagicEffect
 
+([TOC](#table-of-contents))
+
 #### Script: Message
 `Scriptname Message extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Show (Native)
 `int Function Show(float afArg1 = 0.0, float afArg2 = 0.0, float afArg3 = 0.0, float afArg4 = 0.0, float afArg5 = 0.0, float afArg6 = 0.0, float afArg7 = 0.0, float afArg8 = 0.0, float afArg9 = 0.0) native`
@@ -9747,638 +11894,902 @@ Get the Associated Skill for this MagicEffect
 Show this message on the screen, substituting the values as appropriate. If a message box, it will wait until the user closes the box before returning - returning the button the user hit. If not a message box, or something went wrong, it will return -1
 
 
+([TOC](#table-of-contents))
+
 ##### Function: ShowAsHelpMessage (Native)
 `Function ShowAsHelpMessage(string asEvent, float afDuration, float afInterval, int aiMaxTimes, string asContext="", int aiPriority=0, Message GamepadMsg=None) native`
 
 Shows help message for a user action on screen.
+
+([TOC](#table-of-contents))
 
 ##### Function: UnshowAsHelpMessage (Native)
 `Function UnshowAsHelpMessage() native`
 
 Ends the showing of a help message and makes the message inactive.
 
+([TOC](#table-of-contents))
+
 ##### Function: ClearHelpMessages (Global)
 `Function ClearHelpMessages() native global`
 
 Hides the help message without marking it as "complete"
+
+([TOC](#table-of-contents))
 
 ##### Function: ResetHelpMessage (Global)
 `Function ResetHelpMessage(string asEvent) native global`
 
 Resets help message status for an input event so a new message can be displayed for that event.
 
+([TOC](#table-of-contents))
+
 ##### Function: AttachLoadDoors (Native)
 `Function AttachLoadDoors(ObjectReference[] aDoorRefsToAdd) native`
 
 Assigns the given array of load doors to each option in the message respectively.  References passed must be of type door.
 
+([TOC](#table-of-contents))
+
 #### Script: MiscObject
 `Scriptname MiscObject extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetObjectResourceCount (Native)
 `int Function GetObjectResourceCount( Resource akResource ) native`
 
 Returns the number of the given resource this form has.
 
+([TOC](#table-of-contents))
+
 ##### Script: ConstructibleObject
 `Scriptname ConstructibleObject extends MiscObject Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Script: Key
 `Scriptname Key extends MiscObject Native Hidden`
 
+([TOC](#table-of-contents))
+
 ##### Script: SoulGem
 `Scriptname SoulGem extends MiscObject Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: MusicType
 `Scriptname MusicType extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Add (Native)
 `Function Add() native`
 
 Add this music type to the music system stack
 
+([TOC](#table-of-contents))
+
 ##### Function: Remove (Native)
 `Function Remove() native`
 
 Remove this music type from the music system stack
 
+([TOC](#table-of-contents))
+
 #### Script: Note
 `Scriptname Note Extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: ObjectMod
 `Scriptname ObjectMod extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: ObjectReference
 `Scriptname ObjectReference extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Property: X
 `float Property X`
 
 Property to obtain the current X position of the object
 
+([TOC](#table-of-contents))
+
 ###### Function: get
 `float Function get()`
+
+([TOC](#table-of-contents))
 
 ##### Property: Y
 `float Property Y`
 
 Property to obtain the current Y position of the object
 
+([TOC](#table-of-contents))
+
 ###### Function: get
 `float Function get()`
+
+([TOC](#table-of-contents))
 
 ##### Property: Z
 `float Property Z`
 
 Property to obtain the current Z position of the object
 
+([TOC](#table-of-contents))
+
 ###### Function: get
 `float Function get()`
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearPosition_Min
 `int property CONST_NearPosition_Min = 0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearPosition_Max
 `int property CONST_NearPosition_Max = 6 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearPosition_Random
 `int property CONST_NearPosition_Random = -2 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearPosition_DeadAhead
 `int property CONST_NearPosition_DeadAhead = -1 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearPosition_ForwardTight
 `int property CONST_NearPosition_ForwardTight = 0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearPosition_ForwardWide
 `int property CONST_NearPosition_ForwardWide = 1 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearPosition_Behind
 `int property CONST_NearPosition_Behind = 2 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearPosition_Above
 `int property CONST_NearPosition_Above = 3 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearPosition_Below
 `int property CONST_NearPosition_Below = 4 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearPosition_Left
 `int property CONST_NearPosition_Left = 5 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearPosition_Right
 `int property CONST_NearPosition_Right = 6 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearPosition_TightArc
 `float property CONST_NearPosition_TightArc = 0.1 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearPosition_WideArc
 `float property CONST_NearPosition_WideArc = 0.2 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_Min
 `int property CONST_NearDistance_Min = 0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Max
 `int property CONST_NearDistance_Max = 4 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_RandomFar
 `int property CONST_NearDistance_RandomFar = -3 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Random
 `int property CONST_NearDistance_Random = -2 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_VeryClose
 `int property CONST_NearDistance_VeryClose = -1 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Close
 `int property CONST_NearDistance_Close = 0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_Short
 `int property CONST_NearDistance_Short = 1 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Moderate
 `int property CONST_NearDistance_Moderate = 2 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_Long
 `int property CONST_NearDistance_Long = 3 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_VeryLong
 `int property CONST_NearDistance_VeryLong = 4 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_Close_Min
 `int property CONST_NearDistance_Close_Min = 200 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Close_Max
 `int property CONST_NearDistance_Close_Max = 400 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_Short_Min
 `int property CONST_NearDistance_Short_Min = 600 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Short_Max
 `int property CONST_NearDistance_Short_Max = 1000 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_Moderate_Min
 `int property CONST_NearDistance_Moderate_Min = 1200 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Moderate_Max
 `int property CONST_NearDistance_Moderate_Max = 2000 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_Long_Min
 `int property CONST_NearDistance_Long_Min = 2500 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_Long_Max
 `int property CONST_NearDistance_Long_Max = 5000 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearDistance_VeryLong_Min
 `int property CONST_NearDistance_VeryLong_Min = 6000 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearDistance_VeryLong_Max
 `int property CONST_NearDistance_VeryLong_Max = 10000 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_Min
 `int property CONST_NearFacing_Min = 0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_Max
 `int property CONST_NearFacing_Max = 7 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_TotallyRandom
 `int property CONST_NearFacing_TotallyRandom = -3 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_Random
 `int property CONST_NearFacing_Random = -2 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_Direct
 `int property CONST_NearFacing_Direct = -1 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_TowardSmall
 `int property CONST_NearFacing_TowardSmall = 0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_TowardLarge
 `int property CONST_NearFacing_TowardLarge = 1 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_AwaySmall
 `int property CONST_NearFacing_AwaySmall = 2 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_AwayLarge
 `int property CONST_NearFacing_AwayLarge = 3 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_LeftSideOn
 `int property CONST_NearFacing_LeftSideOn = 4 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_RightSideOn
 `int property CONST_NearFacing_RightSideOn = 5 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_BottomSideOn
 `int property CONST_NearFacing_BottomSideOn = 6 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_TopSideOn
 `int property CONST_NearFacing_TopSideOn = 7 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_HeadingCorrectionToDirectFacing
 `float property CONST_NearFacing_HeadingCorrectionToDirectFacing = 90.0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: CONST_NearFacing_TightAngle
 `float property CONST_NearFacing_TightAngle = 15.0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
+
+([TOC](#table-of-contents))
 
 ##### Property: CONST_NearFacing_WideAngle
 `float property CONST_NearFacing_WideAngle = 30.0 AutoReadOnly`
 
 Read-only value for the MoveNear convenience function
 
+([TOC](#table-of-contents))
+
 ##### Property: Motion_Fixed
 `int Property Motion_Fixed = 0 AutoReadOnly`
 
 Constant for SetMotionType
+
+([TOC](#table-of-contents))
 
 ##### Property: Motion_Dynamic
 `int Property Motion_Dynamic = 1 AutoReadOnly`
 
 Constant for SetMotionType
 
+([TOC](#table-of-contents))
+
 ##### Property: Motion_Keyframed
 `int Property Motion_Keyframed = 2 AutoReadOnly`
 
 Constant for SetMotionType
+
+([TOC](#table-of-contents))
 
 ##### Event: OnActivate
 `Event OnActivate(ObjectReference akActionRef)`
 
 Event received when this reference is activated
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCellAttach
 `Event OnCellAttach()`
 
 Event received when this object's parent cell is attached
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCellDetach
 `Event OnCellDetach()`
 
 Event received when this object's parent cell is detached
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCellLoad
 `Event OnCellLoad()`
 
 Event received when every object in this object's parent cell is loaded (TODO: Find restrictions)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnClose
 `Event OnClose(ObjectReference akActionRef)`
 
 Event received when this object is closed
 
+([TOC](#table-of-contents))
+
 ##### Event: OnContainerChanged
 `Event OnContainerChanged(ObjectReference akNewContainer, ObjectReference akOldContainer)`
 
 Event received when this object enters, exits, or changes containers
+
+([TOC](#table-of-contents))
 
 ##### Event: OnCrewAssigned
 `Event OnCrewAssigned(Actor akCrew, ObjectReference akAssignmentRef, ObjectReference akPreviousAssignmentRef)`
 
 Event received when a crew member is assigned.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnCrewDismissed
 `Event OnCrewDismissed(Actor akCrew, ObjectReference akPreviousAssignmentRef)`
 
 Event received when a crew member is dismissed.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnDestroyed
 `Event OnDestroyed(ObjectReference akDestroyer)`
 
 Event received when this reference is destroyed
 
+([TOC](#table-of-contents))
+
 ##### Event: OnDestructionStageChanged
 `Event OnDestructionStageChanged(int aiOldStage, int aiCurrentStage)`
 
 Event received when this reference's destruction stage has changed
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEnterFurniture
 `Event OnEnterFurniture(Actor akActionRef)`
 
 Event received when this furniture is entered.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEquipped
 `Event OnEquipped(Actor akActor)`
 
 Event received when this object is equipped by an actor
+
+([TOC](#table-of-contents))
 
 ##### Event: OnExitFurniture
 `Event OnExitFurniture(ObjectReference akActionRef)`
 
 Event received when this furniture is exited.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnGrab
 `Event OnGrab()`
 
 Event received when this object is grabbed by the player
+
+([TOC](#table-of-contents))
 
 ##### Event: OnItemAdded
 `Event OnItemAdded(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akSourceContainer, int aiTransferReason)`
 
 Event received when an item is removed from this object's inventory. If the item is a persistent reference, akItemReference will point at it - otherwise the parameter will be None. For valid Transfer Reasons please refer to the wiki.
 
+([TOC](#table-of-contents))
+
 ##### Event: OnItemRemoved
 `Event OnItemRemoved(Form akBaseItem, int aiItemCount, ObjectReference akItemReference, ObjectReference akDestContainer, int aiTransferReason)`
 
 Event received when an item is removed from this object's inventory. If the item is a persistent reference, akItemReference will point at it - otherwise the parameter will be None. For valid Transfer Reasons please refer to the wiki.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnLoad
 `Event OnLoad()`
 
 Event received when this object is completely loaded - will be fired every time this object is loaded
 
+([TOC](#table-of-contents))
+
 ##### Event: OnLockStateChanged
 `Event OnLockStateChanged()`
 
 Event received when the lock on this object changes
+
+([TOC](#table-of-contents))
 
 ##### Event: OnObjectRepaired
 `Event OnObjectRepaired(ObjectReference akReference)`
 
 Event received when an item has been repaired
 
+([TOC](#table-of-contents))
+
 ##### Event: OnObjectDestroyed
 `Event OnObjectDestroyed(ObjectReference akReference)`
 
 Event received when an item has been destroyed
+
+([TOC](#table-of-contents))
 
 ##### Event: OnOpen
 `Event OnOpen(ObjectReference akActionRef)`
 
 Event received when this object is opened
 
+([TOC](#table-of-contents))
+
 ##### Event: OnOutpostItemPowerOff
 `Event OnOutpostItemPowerOff(ObjectReference akPoweredItem)`
 
 Event received when an Outpost item loses power
+
+([TOC](#table-of-contents))
 
 ##### Event: OnOutpostItemPowerOn
 `Event OnOutpostItemPowerOn(ObjectReference akPoweredItem, ObjectReference akPowerGenerator)`
 
 Event received when an Outpost item receives power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPipboyRadioDetection
 `Event OnPipboyRadioDetection( bool abDetected )`
 
 Event that occurs when the Pipboy enters/leaves the outer-radius of this radio ref
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPlayerDialogueTarget
 `Event OnPlayerDialogueTarget( )`
 
 Event received when ref goes into dialogue with player
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPowerOn
 `Event OnPowerOn(ObjectReference akPowerGenerator)`
 
 Event received when a workshop item receives power
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPowerOff
 `Event OnPowerOff()`
 
 Event received when a workshop loses all power
 
+([TOC](#table-of-contents))
+
 ##### Event: OnRead
 `Event OnRead()`
 
 Event received when this object, if a book, is read
+
+([TOC](#table-of-contents))
 
 ##### Event: OnRelease
 `Event OnRelease()`
 
 Event received when this object is released by the player
 
+([TOC](#table-of-contents))
+
 ##### Event: OnReset
 `Event OnReset()`
 
 Event received when this reference is reset
+
+([TOC](#table-of-contents))
 
 ##### Event: OnSell
 `Event OnSell(Actor akSeller)`
 
 Event received when this reference is sold by an actor
 
+([TOC](#table-of-contents))
+
 ##### Event: OnSpellCast
 `Event OnSpellCast(Form akSpell)`
 
 Event received when a spell is cast by this object
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTranslationAlmostComplete
 `Event OnTranslationAlmostComplete()`
 
 Event received when translation is almost complete (from a call to TranslateTo, "almost" is determined by a gamesetting, default is 90% of the way)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTranslationComplete
 `Event OnTranslationComplete()`
 
 Event received when translation is complete (from a call to TranslateTo)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTranslationFailed
 `Event OnTranslationFailed()`
 
 Event received when translation is aborted (from a call to StopTranslateTo)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTrapHitStart
 `Event OnTrapHitStart(ObjectReference akTarget, float afXVel, float afYVel, float afZVel, float afXPos, float afYPos, float afZPos, int aeMaterial, bool abInitialHit, int aeMotionType)`
 
 Event received when this starts hitting a target
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTrapHitStop
 `Event OnTrapHitStop(ObjectReference akTarget)`
 
 Event received when this stops hitting a target
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTriggerEnter
 `Event OnTriggerEnter(ObjectReference akActionRef)`
 
 Event received when this trigger volume is entered
+
+([TOC](#table-of-contents))
 
 ##### Event: OnTriggerLeave
 `Event OnTriggerLeave(ObjectReference akActionRef)`
 
 Event received when this trigger volume is left
 
+([TOC](#table-of-contents))
+
 ##### Event: OnUnequipped
 `Event OnUnequipped(Actor akActor)`
 
 Event received when this object is unequipped by an actor
+
+([TOC](#table-of-contents))
 
 ##### Event: OnUnload
 `Event OnUnload()`
 
 Event received when this object is being unloaded - will be fired every time this object is unloaded
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopFlyCam
 `Event OnWorkshopFlyCam(bool aStart)`
 
 Event received when the player enters or leaves Workshop FlyCam
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopMode
 `Event OnWorkshopMode(bool aStart)`
 
 Event received when the player enters or leaves Workshop Mode
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopObjectGrabbed
 `Event OnWorkshopObjectGrabbed(ObjectReference akReference)`
 
 Event received when the player grabs an existing object reference for edit while in Workshop mode.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopObjectMoved
 `Event OnWorkshopObjectMoved(ObjectReference akReference)`
 
 Event received when an existing workshop item is moved in the world
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopObjectPlaced
 `Event OnWorkshopObjectPlaced(ObjectReference akReference)`
 
 Event received when a workshop item is placed in the world
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopObjectRemoved
 `Event OnWorkshopObjectRemoved(ObjectReference akReference)`
 
 Event received when a workshop item is removed ( from world and added back to workshop )
 
+([TOC](#table-of-contents))
+
 ##### Event: OnWorkshopOutputLink
 `Event OnWorkshopOutputLink(ObjectReference akSource, ObjectReference akTarget)`
 
 Event received when a new Output Link is created at a Workshop.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopNPCTransfer
 `Event OnWorkshopNPCTransfer(Location akNewWorkshop, Keyword akActionKW)`
 
 Event that occurs when a workshop NPC is directed to move to another settlement
 
+([TOC](#table-of-contents))
+
 ##### Event: OnTerminalMenuItemRun
 `Event OnTerminalMenuItemRun(int auiMenuItemID, TerminalMenu akTerminalBase, ObjectReference akTerminalRef)`
 
 Received if terminal object has menu item clicked
+
+([TOC](#table-of-contents))
 
 ##### Event: OnQuickContainerOpened
 `Event OnQuickContainerOpened()`
 
 Received if the quick container opens
 
+([TOC](#table-of-contents))
+
 ##### Event: OnBuilderMenuSelect
 `Event OnBuilderMenuSelect(ActorValue akActorValue)`
 
 Event received when the produced resource on an Workshop producer/builder has changed.
+
+([TOC](#table-of-contents))
 
 ##### Event: OnScanned
 `Event OnScanned()`
 
 Received when this object is scanned
 
+([TOC](#table-of-contents))
+
 ##### Event: OnMapMarkerDiscovered
 `Event OnMapMarkerDiscovered()`
 
 Received when this map marker is discovered
+
+([TOC](#table-of-contents))
 
 ##### Event: OnWorkshopCargoLinkChanged
 `Event OnWorkshopCargoLinkChanged(ObjectReference akOldTarget, ObjectReference akNewTarget)`
 
 Event that is triggered when the target for a cargo link on workshop item changes.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCurrentShipRef
 `SpaceshipReference Function GetCurrentShipRef()`
 
 Function to get the ObjectReference for the ship I am in
 
+([TOC](#table-of-contents))
+
 ##### Function: Unlock
 `Function Unlock(bool abAsOwner = false)`
 
 convenient way to call Lock(False) on a door
+
+([TOC](#table-of-contents))
 
 ##### Function: rampRumble
 `bool FUNCTION rampRumble(float power = 0.5, float duration = 0.25, float falloff = 1600.0)`
@@ -10389,35 +12800,49 @@ should always be called on the source of the rumble,
 
 as final intensity is relevant to player
 
+([TOC](#table-of-contents))
+
 ##### Function: IsNearPlayer
 `bool Function IsNearPlayer()`
 
 Function to know if I'm near the player (whether I can be safely enabled or disabled)
+
+([TOC](#table-of-contents))
 
 ##### Function: IsInInterior
 `bool Function IsInInterior()`
 
 Returns !IsInExterior()
 
+([TOC](#table-of-contents))
+
 ##### Function: MoveToIfUnloaded
 `bool function MoveToIfUnloaded(ObjectReference akTarget, float afXOffset = 0.0, float afYOffset = 0.0, float afZOffset = 0.0)`
 
 Calls MoveTo if the calling ObjectReference is currently unloaded. Doesn't do anything if it IS loaded. No waiting or while loops. Returns true if it does the moveto
+
+([TOC](#table-of-contents))
 
 ##### Function: HasRefType
 `bool Function HasRefType(LocationRefType akRefType)`
 
 Returns if this reference has the specified location ref type (for backwards compatibility with function rename
 
+([TOC](#table-of-contents))
+
 ##### Function: MoveToWhenUnloaded
 `function MoveToWhenUnloaded(ObjectReference akTarget, float afXOffset = 0.0, float afYOffset = 0.0, float afZOffset = 0.0)`
 
 DEPRECATED: DO NOT USE. Calls MoveTo if both the calling ObjectReference and the akTarget ObjectReference have current locations that are not loaded.
 
+([TOC](#table-of-contents))
+
 ##### Function: Activate (Native)
 `bool Function Activate(ObjectReference akActivator, bool abDefaultProcessingOnly = false) native`
 
 Have akActivator activate this reference. If abDefaultProcessingOnly is true then any block will be bypassed and no OnActivate event will be sent. The function returns true if default processing ran, and succeeded. If default processing has been blocked, will always return false.
+
+([TOC](#table-of-contents))
 
 ##### Function: AddDependentAnimatedObjectReference (Native)
 `bool Function AddDependentAnimatedObjectReference(ObjectReference akDependent) native`
@@ -10426,10 +12851,14 @@ Sets up a dependent animated object
 
 This function should be used only with a coder supervision. It is left undocumented because it can cause dangling pointers as well as very broken functionality for the dependent object if used improperly.
 
+([TOC](#table-of-contents))
+
 ##### Function: AddDynamicTerminalMenuItem (Native)
 `Function AddDynamicTerminalMenuItem(TerminalMenu akTemplateSource, int aiTemplateIndex, int aiItemID, Form[] akTagReplacementForms) native`
 
 Adds a dynamically created terminal menu item to a terminal ref.
+
+([TOC](#table-of-contents))
 
 ##### Function: AddAliasedItem
 `Function AddAliasedItem(Form akItemToAdd, Alias akAlias, int aiCount = 1, bool abSilent = true)`
@@ -10438,20 +12867,28 @@ Creates an item, fills an alias with that item, then adds it to this container.
 
 `aiCount` can be greater than 1 if we are adding to a RefCollection.
 
+([TOC](#table-of-contents))
+
 ##### Function: AddAliasedItemSingle
 `ObjectReference Function AddAliasedItemSingle(Form akItemToAdd, Alias akAlias, bool abSilent = true)`
 
 place a single item (initially disabled) at this reference, and fill an alias with that item
+
+([TOC](#table-of-contents))
 
 ##### Function: AddAliasedItemWithKeywords
 `Function AddAliasedItemWithKeywords(Form akItemToAdd, Alias akAlias, int aiCount = 1, bool abSilent = true, Keyword[] keywords = NONE)`
 
 place a number of items (initially disabled) at this reference, fill an alias with that item, and add the specified keywords to the items
 
+([TOC](#table-of-contents))
+
 ##### Function: AddAliasedItemWithKeywordsSingle
 `ObjectReference Function AddAliasedItemWithKeywordsSingle(Form akItemToAdd, Alias akAlias, bool abSilent = true, Keyword[] keywords = NONE)`
 
 place a single item (initially disabled) at this reference, fill an alias with that item, and add the specified keywords to the item
+
+([TOC](#table-of-contents))
 
 ##### Function: AddItem (Native)
 `Function AddItem(Form akItemToAdd, int aiCount = 1, bool abSilent = false) native`
@@ -10460,105 +12897,147 @@ Adds the specified base object or object reference to this object reference's co
 
 Note that you cannot add more then one copy of a reference to a container (a warning will be printed if you try)
 
+([TOC](#table-of-contents))
+
 ##### Function: AddKeyword (Native)
 `Function AddKeyword(Keyword apKeyword) native`
 
 Adds a keyword to this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: AddKeyIfNeeded (Native)
 `Function AddKeyIfNeeded(ObjectReference aLockedRef) native`
 
 Adds a gets the key for the given locked reference and adds it to this reference's inventory
 
+([TOC](#table-of-contents))
+
 ##### Function: AddSpell (Native)
 `bool Function AddSpell(Spell akSpell, bool abVerbose=true) native`
 
 Adds the specified spell to this reference - returns true on success
+
+([TOC](#table-of-contents))
 
 ##### Function: AddTextReplacementData (Native)
 `Function AddTextReplacementData(string asTokenLabel, Form akForm) native`
 
 Adds the given text replacement pair to this ref
 
+([TOC](#table-of-contents))
+
 ##### Function: AddTextReplacementValue (Native)
 `Function AddTextReplacementValue(string asTokenLabel, float aValue) native`
 
 Adds the given text replacement value to this ref
+
+([TOC](#table-of-contents))
 
 ##### Function: AddToMap (Native)
 `Function AddToMap(bool abAllowFastTravel = false) native`
 
 Adds this reference (which is a map marker) to the map, optionally making it available for fast travel
 
+([TOC](#table-of-contents))
+
 ##### Function: AddToMapScanned
 `Function AddToMapScanned(bool abAllowFastTravel = false)`
 
 Replacement function to also scan the map marker so it shows clearly on the compass
+
+([TOC](#table-of-contents))
 
 ##### Function: AddTransferLink (Native)
 `bool Function AddTransferLink(ObjectReference akTarget) native`
 
 Add a transfer link from this reference to another.
 
+([TOC](#table-of-contents))
+
 ##### Function: AssignCrew (Native)
 `Function AssignCrew(Actor aCrewMember) native`
 
 Assigns the specified actor as a member of the references crew
+
+([TOC](#table-of-contents))
 
 ##### Function: ApplyConveyorBelt (Native)
 `Function ApplyConveyorBelt( string aTarget, float aLinVelX, float aLinVelY, float aLinVelZ, bool abOn = true, bool abReverse = false ) native`
 
 Add conveyor belt to this reference
 
+([TOC](#table-of-contents))
+
 ##### Function: ApplyHavokImpulse (Native)
 `Function ApplyHavokImpulse(float afX, float afY, float afZ, float afMagnitude) native`
 
 Apply an impulse to this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: ApplyFanMotor (Native)
 `Function ApplyFanMotor( string aTarget, float aAxisX, float aAxisY, float aAxisZ, float aForce, bool abOn = true) native`
 
 Add fan motor to this reference
 
+([TOC](#table-of-contents))
+
 ##### Function: AreAllInTrigger (Native)
 `bool Function AreAllInTrigger(ObjectReference[] refsToCheck) native`
 
 Are all refs in refsToCheck in this trigger?
+
+([TOC](#table-of-contents))
 
 ##### Function: AreAnyInTrigger (Native)
 `bool Function AreAnyInTrigger(ObjectReference[] refsToCheck) native`
 
 Are any refs in refsToCheck in this trigger?
 
+([TOC](#table-of-contents))
+
 ##### Function: FanMotorOn (Native)
 `Function FanMotorOn( bool abOn = true) native`
 
 Set fan motor on.
+
+([TOC](#table-of-contents))
 
 ##### Function: IsFanMotorOn (Native)
 `bool Function IsFanMotorOn(  ) native`
 
 Check if fan motor on.
 
+([TOC](#table-of-contents))
+
 ##### Function: AttachMod (Native)
 `bool Function AttachMod(ObjectMod akMod, int aiAttachIndex = 0) native`
 
 Attach a mod to this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: AttachModToInventoryItem (Native)
 `bool Function AttachModToInventoryItem(Form akItem, ObjectMod akMod) native`
 
 Attach a mod to an inventory item in this reference's inventory
 
+([TOC](#table-of-contents))
+
 ##### Function: AttachTo (Native)
 `Function AttachTo(ObjectReference akParent) native`
 
 Attach this reference to the specified parent (only works on created refs)
 
+([TOC](#table-of-contents))
+
 ##### Function: BlockActivation (Native)
 `Function BlockActivation(bool abBlocked = true, bool abHideActivateText = false) native`
 
 Turns on and off blocking of normal activation - OnActivate events will still be sent
+
+([TOC](#table-of-contents))
 
 ##### Function: CalculateEncounterLevel (Native)
 `int Function CalculateEncounterLevel(int aiDifficulty = 4) native`
@@ -10575,35 +13054,49 @@ Calculate's this references encounter level based on the requested difficulty le
 
 4 - None
 
+([TOC](#table-of-contents))
+
 ##### Function: CanFastTravelToMarker (Native)
 `bool Function CanFastTravelToMarker() native`
 
 Can the map marker be fast traveled to?
+
+([TOC](#table-of-contents))
 
 ##### Function: CanProduceForWorkshop (Native)
 `bool Function CanProduceForWorkshop() native`
 
 Can the reference produce resources for a Workshop?
 
+([TOC](#table-of-contents))
+
 ##### Function: ClearDestruction (Native)
 `Function ClearDestruction() native`
 
 Clears all effects of destruction from this object
+
+([TOC](#table-of-contents))
 
 ##### Function: ClearDynamicTerminalMenuItems (Native)
 `Function ClearDynamicTerminalMenuItems() native`
 
 Clears dynamically created terminal menu items from a terminal ref.
 
+([TOC](#table-of-contents))
+
 ##### Function: ClearFromOldLocations (Native)
 `Function ClearFromOldLocations() native`
 
 Clears this object from data on all invalid locations
 
+([TOC](#table-of-contents))
+
 ##### Function: ConveyorBeltOn (Native)
 `Function ConveyorBeltOn( bool abOn = true ) native`
 
 Set conveyor belt on.
+
+([TOC](#table-of-contents))
 
 ##### Function: CountActorsLinkedToMe (Native)
 `int Function CountActorsLinkedToMe( Keyword apLinkKeyword = None, Keyword apExcludeKeyword = None ) native`
@@ -10616,12 +13109,16 @@ Can optionally specify another keyword (apExcludeKeyword); actors with a linkedr
 
 (NOTE: if you're also necessarily going to call GetActorsLinkedToMe, just do that and check its size, instead of calling this.)
 
+([TOC](#table-of-contents))
+
 ##### Function: CountLinkedRefChain (Native)
 `int Function CountLinkedRefChain(keyword apKeyword = None, int maxExpectedLinkedRefs = 100) native`
 
 This function  counts the number of linked refs that are in a linked Ref chain (ie object is linked to A, A is linked to B, etc. this then counts all the linked refs.)
 
 Aborts early if it detects a loop
+
+([TOC](#table-of-contents))
 
 ##### Function: CountRefsLinkedToMe (Native)
 `int Function CountRefsLinkedToMe( Keyword apLinkKeyword = None, Keyword apExcludeKeyword = None ) native`
@@ -10634,30 +13131,42 @@ Can optionally specify another keyword (apExcludeKeyword); refs with a linkedref
 
 (NOTE: if you're also necessarily going to call GetRefsLinkedToMe, just do that and check its size, instead of calling this.)
 
+([TOC](#table-of-contents))
+
 ##### Function: CreateDetectionEvent (Native)
 `Function CreateDetectionEvent(Actor akOwner, int aiSoundLevel = 0 ) native`
 
 Create a detection event at this reference, with the specified owner. Sound level is between 0 and 100
+
+([TOC](#table-of-contents))
 
 ##### Function: DamageObject (Native)
 `Function DamageObject(float afDamage) native`
 
 Damages this object and advances the destruction stage - does not return until the object is damaged
 
+([TOC](#table-of-contents))
+
 ##### Function: DamageValue (Native)
 `Function DamageValue(ActorValue akAV, float afDamage) native`
 
 Damages the given actor value
+
+([TOC](#table-of-contents))
 
 ##### Function: Delete (Native)
 `Function Delete() native`
 
 Deletes this object
 
+([TOC](#table-of-contents))
+
 ##### Function: Disable (Native)
 `Function Disable(bool abFadeOut = false) native`
 
 Disables this object - fading out if requested
+
+([TOC](#table-of-contents))
 
 ##### Function: DisableLinkChain (Native)
 `Function DisableLinkChain(Keyword apKeyword = None, bool abFadeOut = false) native`
@@ -10666,15 +13175,21 @@ Disables all of the references that are linked, in a chain, to this one. (But NO
 
 Does not wait for everything to disable before returning
 
+([TOC](#table-of-contents))
+
 ##### Function: DisableNoWait (Native)
 `Function DisableNoWait(bool abFadeOut = false) native`
 
 Disables this object - fading out if requested. Does NOT wait for the fade or disable to finish
 
+([TOC](#table-of-contents))
+
 ##### Function: DispelSpell (Native)
 `bool Function DispelSpell( Spell akSpell ) native`
 
 Dispel a spell from this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: Drop (Native)
 `Function Drop(bool abSilent = false) native`
@@ -10683,20 +13198,28 @@ Drops this reference from the container it is in. If silent, will not display a 
 
 player if it was in the player's inventory
 
+([TOC](#table-of-contents))
+
 ##### Function: DropFirstObject (Native)
 `ObjectReference Function DropFirstObject(bool abInitiallyDisabled = false) native`
 
 Drops the first object from this object's inventory
+
+([TOC](#table-of-contents))
 
 ##### Function: DropObject (Native)
 `ObjectReference Function DropObject(Form akObject, int aiCount = 1) native`
 
 Drops the specified object from this object's inventory (will not drop references)
 
+([TOC](#table-of-contents))
+
 ##### Function: Enable (Native)
 `bool Function Enable(bool abFadeIn = false) native`
 
 Enables this object - fading in if requested
+
+([TOC](#table-of-contents))
 
 ##### Function: EnableFastTravel (Native)
 `Function EnableFastTravel(bool abEnable = true) native`
@@ -10705,6 +13228,8 @@ Enables the ability to fast travel to this marker - or disables it. Note that if
 
 fast travel the player will see "You haven't discovered this location" as an error message
 
+([TOC](#table-of-contents))
+
 ##### Function: EnableLinkChain (Native)
 `Function EnableLinkChain(Keyword apKeyword = None, bool abFadeIn = false) native`
 
@@ -10712,10 +13237,14 @@ Enables all of the references that are linked, in a chain, to this one. (But NOT
 
 Does not wait for everything to enable before returning
 
+([TOC](#table-of-contents))
+
 ##### Function: EnableNoWait (Native)
 `bool Function EnableNoWait(bool abFadeIn = false) native`
 
 Enables this object - fading in if requested. Does NOT wait for the fade or enable to finish
+
+([TOC](#table-of-contents))
 
 ##### Function: FindAllReferencesOfType (Native)
 `ObjectReference[] Function FindAllReferencesOfType(Form akObjectOrList, float afRadius) native`
@@ -10724,6 +13253,8 @@ Finds all references to objects in the given list in the loaded area within the 
 
 ref and returns an array of them
 
+([TOC](#table-of-contents))
+
 ##### Function: FindAllReferencesWithKeyword (Native)
 `ObjectReference[] Function FindAllReferencesWithKeyword(Form akKeywordOrList, float afRadius) native`
 
@@ -10731,20 +13262,28 @@ Finds all references with the given keyword(s) in the loaded area within the giv
 
 ref and returns an array of them
 
+([TOC](#table-of-contents))
+
 ##### Function: ForceAddRagdollToWorld (Native)
 `Function ForceAddRagdollToWorld() native`
 
 Forcibly adds the ragdoll for a reference to the world
+
+([TOC](#table-of-contents))
 
 ##### Function: ForceRemoveRagdollFromWorld (Native)
 `Function ForceRemoveRagdollFromWorld() native`
 
 Forcibly removes the ragdoll for a reference to the world
 
+([TOC](#table-of-contents))
+
 ##### Function: GetActorBaseForResource (Native)
 `ActorBase Function GetActorBaseForResource(ActorValue akAV) native`
 
 Gets the ActorBase that matches the supplied ActorValue at the ObjectReference's owning Workshop or None if not found.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetActorOwner (Native)
 `ActorBase Function GetActorOwner() native`
@@ -10753,10 +13292,14 @@ Gets the ActorBase that owns this object (or None if not owned by an ActorBase)
 
 CAUTION: if owned by an Actor Ref, this will return the ActorBase of that Actor ref.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetActorRefOwner (Native)
 `Actor Function GetActorRefOwner() native`
 
 Gets the Actor (reference) that owns this object (or None if not owned by an Actor)
+
+([TOC](#table-of-contents))
 
 ##### Function: GetActorsLinkedToMe (Native)
 `Actor[] Function GetActorsLinkedToMe( Keyword apLinkKeyword = None, Keyword apExcludeKeyword = None ) native`
@@ -10767,155 +13310,217 @@ The actor must link to this ref with a keyworded linkedref using the keyword (ap
 
 Can optionally specify another keyword (apExcludeKeyword); actors with a linkedref using that keyword will be skipped when building the array.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetAllCrewMembers (Native)
 `Actor[] Function GetAllCrewMembers() native`
 
 gets all the crew members for this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAllRefsInTrigger (Native)
 `ObjectReference[] Function GetAllRefsInTrigger() native`
 
 Get an array of all references currently in the trigger
 
+([TOC](#table-of-contents))
+
 ##### Function: GetAngleX (Native)
 `float Function GetAngleX() native`
 
 Get the current X angle of this object
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAngleY (Native)
 `float Function GetAngleY() native`
 
 Get the current Y angle of this object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetAngleZ (Native)
 `float Function GetAngleZ() native`
 
 Get the current Z angle of this object
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAnimationVariableBool (Native)
 `bool Function GetAnimationVariableBool(string arVariableName) native`
 
 Get a variable from the reference's animation graph (if applicable). Bool version.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetAnimationVariableInt (Native)
 `int Function GetAnimationVariableInt(string arVariableName) native`
 
 Get a variable from the reference's animation graph (if applicable). Int version.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAnimationVariableFloat (Native)
 `float Function GetAnimationVariableFloat(string arVariableName) native`
 
 Get a variable from the reference's animation graph (if applicable). Float version.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetBaseObject (Native)
 `Form Function GetBaseObject() native`
 
 Returns the base object this reference represents
+
+([TOC](#table-of-contents))
 
 ##### Function: GetBaseValue (Native)
 `float Function GetBaseValue(ActorValue akAV) native`
 
 Gets the base value of the specified actor value - returns 0 and logs an error if the value is unknown
 
+([TOC](#table-of-contents))
+
 ##### Function: GetBiomeActors (Native)
 `ActorBase[] Function GetBiomeActors(float afMaxPercentageKnown = 1.0) native`
 
 Gets the array of actor bases placed by the biome with a scan percentage less than or equal to specified, between 0.0 and 1.0
+
+([TOC](#table-of-contents))
 
 ##### Function: GetBiomeFlora (Native)
 `Flora[] Function GetBiomeFlora(float afMaxPercentageKnown = 1.0) native`
 
 Gets the array of flora placed by the biome with a scan percentage less than or equal to specified
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCurrentDestructionStage (Native)
 `int Function GetCurrentDestructionStage() native`
 
 Returns the object's current destruction stage
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCurrentLocation (Native)
 `Location Function GetCurrentLocation() native`
 
 Returns this reference's current location
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCurrentPlanet (Native)
 `Planet Function GetCurrentPlanet() native`
 
 Returns this reference's current planet if any
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCurrentScene (Native)
 `Scene Function GetCurrentScene() native`
 
 Returns the scene this reference is currently in - if any
 
+([TOC](#table-of-contents))
+
 ##### Function: GetDayLength
 `float Function GetDayLength()`
 
 Get the day length for the current planet
+
+([TOC](#table-of-contents))
 
 ##### Function: GetDebugTextColor
 `int[] Function GetDebugTextColor() native debugOnly`
 
 Get the color of the debug text
 
+([TOC](#table-of-contents))
+
 ##### Function: GetDebugTextSize
 `int Function GetDebugTextSize() native debugOnly`
 
 Get the font size of the debug text
+
+([TOC](#table-of-contents))
 
 ##### Function: GetDebugTextString
 `string Function GetDebugTextString() native debugOnly`
 
 Get the text string of the debug text
 
+([TOC](#table-of-contents))
+
 ##### Function: GetDestructibleOutpostObjects (Native)
 `ObjectReference[] Function GetDestructibleOutpostObjects() native`
 
 Get the list of destructible objects for an Outpost Beacon reference.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetDistance (Native)
 `float Function GetDistance(ObjectReference akOther) native`
 
 Calculates the distance between this reference and another - both must either be in the same interior, or same worldspace
 
+([TOC](#table-of-contents))
+
 ##### Function: GetEditorLocation (Native)
 `Location Function GetEditorLocation() native`
 
 Returns this reference's editor location
+
+([TOC](#table-of-contents))
 
 ##### Function: GetFactionOwner (Native)
 `Faction Function GetFactionOwner() native`
 
 Gets the faction that owns this object (or None if not owned by a Faction)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetFloraForResource (Native)
 `Flora Function GetFloraForResource(ActorValue akAV) native`
 
 Gets the Flora that produces the supplied ActorValue at the ObjectReference's owning Workshop or None if not found.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetGravityScale (Native)
 `float Function GetGravityScale() native`
 
 Get the current gravity for this object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetHeadingAngle (Native)
 `float Function GetHeadingAngle(ObjectReference akOther) native`
 
 Gets the angle between this object's heading and the other object in degrees - in the range from -180 to 180
+
+([TOC](#table-of-contents))
 
 ##### Function: GetHeight (Native)
 `float Function GetHeight() native`
 
 Get the current height of the object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetHighestItemCountKeywords (Native)
 `int Function GetHighestItemCountKeywords(Formlist akKeywords, bool abMustMatchAll) native`
 
 Returns the count of the single most prevalent item in this object reference's inventory that has one or all given keywords on them.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetInventoryValue (Native)
 `int Function GetInventoryValue() native`
 
 Obtains the value of all objects in this reference's inventory
+
+([TOC](#table-of-contents))
 
 ##### Function: GetItemCount (Native)
 `int Function GetItemCount(Form akItem = None) native`
@@ -10924,10 +13529,14 @@ Returns how many of the specified item is in this object reference's inventory
 
 If None is passed, it counts every item in the inventory
 
+([TOC](#table-of-contents))
+
 ##### Function: GetItemCountKeywords (Native)
 `int Function GetItemCountKeywords(Formlist akKeywords, bool abMustMatchAll) native`
 
 Returns how many items have one or more given keywords on them, in this object reference's inventory.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetComponentCount (Native)
 `int Function GetComponentCount(Form akItem = None) native`
@@ -10936,35 +13545,49 @@ Returns how many of the specified components are in this object reference's inve
 
 If None is passed, it counts every component in the inventory
 
+([TOC](#table-of-contents))
+
 ##### Function: GetContainer (Native)
 `ObjectReference Function GetContainer() native`
 
 Returns the container this reference is in - if any
+
+([TOC](#table-of-contents))
 
 ##### Function: GetItemHealthPercent (Native)
 `float Function GetItemHealthPercent() native`
 
 Returns the smithed health of this object reference (1.0 == 100%)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetKey (Native)
 `Key Function GetKey() native`
 
 Returns the key base object that will unlock this object
+
+([TOC](#table-of-contents))
 
 ##### Function: GetLength (Native)
 `float Function GetLength() native`
 
 Get the current length of the object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetLinkedCell (Native)
 `Cell Function GetLinkedCell(Keyword akKeyword) native`
 
 Obtain the cell linked to us with the specified keyword (if any)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetLinkedRef (Native)
 `ObjectReference Function GetLinkedRef(Keyword apKeyword = NONE) native`
 
 Get our linked reference
+
+([TOC](#table-of-contents))
 
 ##### Function: GetLinkedRefChain (Native)
 `ObjectReference[] Function GetLinkedRefChain(keyword apKeyword = None, int iMaxExpectedLinkedRefs = 100) native`
@@ -10973,25 +13596,35 @@ Returns a chain of linked refs as an array,
 
 Aborts early if it detects a loop
 
+([TOC](#table-of-contents))
+
 ##### Function: GetLockLevel (Native)
 `int Function GetLockLevel() native`
 
 Get the level of the lock on this object
+
+([TOC](#table-of-contents))
 
 ##### Function: GetLocRefTypes (Native)
 `LocationRefType[] Function GetLocRefTypes() native`
 
 Get the location ref types for this object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetNthLinkedRef (Native)
 `ObjectReference Function GetNthLinkedRef(int aiLinkedRef, Keyword apKeyword = None) native`
 
 Returns the Nth linked ref from this reference (0 = self, 1 = GetLinkedRef, 2 = GetLinkedRef.GetLinkedRef, etc)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetMass (Native)
 `float Function GetMass() native`
 
 Get this object's mass
+
+([TOC](#table-of-contents))
 
 ##### Function: GetOpenState (Native)
 `int Function GetOpenState() native`
@@ -11008,30 +13641,42 @@ Gets the open state of this object. Which can be one of the following:
 
 4 - Closing
 
+([TOC](#table-of-contents))
+
 ##### Function: GetParentCell (Native)
 `Cell Function GetParentCell() native`
 
 Gets the cell this object is in
+
+([TOC](#table-of-contents))
 
 ##### Function: GetPercentageKnown (Native)
 `float Function GetPercentageKnown() native`
 
 Gets the scan percentage of the ref between 0.0 and 1.0
 
+([TOC](#table-of-contents))
+
 ##### Function: GetPositionX (Native)
 `float Function GetPositionX() native`
 
 Get the current X position of the object
+
+([TOC](#table-of-contents))
 
 ##### Function: GetPositionY (Native)
 `float Function GetPositionY() native`
 
 Get the current Y position of the object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetPositionZ (Native)
 `float Function GetPositionZ() native`
 
 Get the current Z position of the object
+
+([TOC](#table-of-contents))
 
 ##### Function: GetSpacePosition (Native)
 `float[] Function GetSpacePosition() native`
@@ -11041,6 +13686,8 @@ Get the Cell Space position of the object
 Values are returned in the array in the order:
 
 position.x, position.y, position.z
+
+([TOC](#table-of-contents))
 
 ##### Function: GetSpaceTransform (Native)
 `float[] Function GetSpaceTransform() native`
@@ -11057,35 +13704,49 @@ yAxis.x, yAxis.y, yAxis.z,
 
 zAxis.x, zAxis.y, zAxis.z
 
+([TOC](#table-of-contents))
+
 ##### Function: GetRadioFrequency (Native)
 `float Function GetRadioFrequency() native`
 
 Get the frequency of this radio receiver (if it is a receiver)
+
+([TOC](#table-of-contents))
 
 ##### Function: GetRadioVolume (Native)
 `float Function GetRadioVolume() native`
 
 Get the volume of this radio receiver (if it is a receiver)
 
+([TOC](#table-of-contents))
+
 ##### Function: GetResourceDamage (Native)
 `float Function GetResourceDamage(ActorValue akValue=None) native`
 
 Get the total damage, if any, of the given resource or of all nonzero resource actor values.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetSafePosition (Native)
 `float[] Function GetSafePosition(float aSearchRadius = -1.0, float aSafeRadius = -1.0 ) native`
 
 Gets an array of the x,y,z of a safeRadius radius location within searchRadius of the reference, returns empty array if it fails.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetWeight (Native)
 `float Function GetWeight() native`
 
 Get this object's weight
 
+([TOC](#table-of-contents))
+
 ##### Function: GetWeightInContainer (Native)
 `float Function GetWeightInContainer() native`
 
 Get the weight of all the objects in this container
+
+([TOC](#table-of-contents))
 
 ##### Function: GetRefsLinkedToMe (Native)
 `ObjectReference[] Function GetRefsLinkedToMe( Keyword apLinkKeyword = None, Keyword apExcludeKeyword = None ) native`
@@ -11096,70 +13757,98 @@ They must link to this ref with a keyworded linkedref using the keyword (apLinkK
 
 Can optionally specify another keyword (apExcludeKeyword); refs with a linkedref using that keyword will be skipped when building the array.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetWorkshopOwnedObjects (Native)
 `ObjectReference[] Function GetWorkshopOwnedObjects(Actor akActor) native`
 
 Get all of the workshop objects on this Workbench owned by the given Actor.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetWorkshopResourceDamage (Native)
 `float Function GetWorkshopResourceDamage(ActorValue akValue) native`
 
 Get the total damage, if any, of the given resource on the Workshop.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetWorkshopResourceObjects (Native)
 `ObjectReference[] Function GetWorkshopResourceObjects(ActorValue akAV = None, int aiOption = 0) native`
 
 Get all of the resource-producing objects owned by this Workbench. If akAV is provided, only collect objects producing the corresponding resource. If aiOption is provided, use 0 for all nonzero resources, 1 for only damaged resources, 2 for only undamaged resources.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetScale (Native)
 `float Function GetScale() native`
 
 Get the current scale of the object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetSpaceshipAutopilotAI (Native)
 `Actor Function GetSpaceshipAutopilotAI() native`
 
 Get the autopilot ai actor for this reference if it has one
+
+([TOC](#table-of-contents))
 
 ##### Function: GetTeleportCell (Native)
 `Cell Function GetTeleportCell() native`
 
 Get the target cell for this teleport ref
 
+([TOC](#table-of-contents))
+
 ##### Function: GetTransitionCell (Native)
 `Cell Function GetTransitionCell() native`
 
 Get the transition cell for this teleport ref
+
+([TOC](#table-of-contents))
 
 ##### Function: GetTransmitterDistance (Native)
 `float Function GetTransmitterDistance() native`
 
 Get the distance between this radio transmitter and the player
 
+([TOC](#table-of-contents))
+
 ##### Function: GetTriggerObjectCount (Native)
 `int Function GetTriggerObjectCount() native`
 
 Get the number of objects inside this trigger (throws warning if not a trigger)
+
+([TOC](#table-of-contents))
 
 ##### Function: GetValue (Native)
 `float Function GetValue(ActorValue akAV) native`
 
 Gets the specified actor value - returns 0 and logs an error if the value is unknown
 
+([TOC](#table-of-contents))
+
 ##### Function: GetValueInt
 `int Function GetValueInt(ActorValue akAV)`
 
 returns GetValue() cast as an int
+
+([TOC](#table-of-contents))
 
 ##### Function: GetValuePercentage (Native)
 `float Function GetValuePercentage(ActorValue akAV) native`
 
 Gets the specified actor value as a percentage of its max value - from 0 to 1
 
+([TOC](#table-of-contents))
+
 ##### Function: GetValueResources (Native)
 `Resource[] Function GetValueResources() native`
 
 Returns all resources that are linked to this object via actor values
+
+([TOC](#table-of-contents))
 
 ##### Function: GetValueEnumGlobal
 `GlobalVariable Function GetValueEnumGlobal(ActorValue akAV, GlobalVariable[] akEnumGlobals)`
@@ -11170,45 +13859,63 @@ Returns a GlobalVariable with a matching value to the specified actorvalue (if t
 
 `EnumGlobals`: an array of possibly matching GlobalVariables to return
 
+([TOC](#table-of-contents))
+
 ##### Function: GetVoiceType (Native)
 `VoiceType Function GetVoiceType() native`
 
 Gets the voice type for this reference. Will return None if not an actor or a talking activator
+
+([TOC](#table-of-contents))
 
 ##### Function: GetWidth (Native)
 `float Function GetWidth() native`
 
 Get the current width of the object
 
+([TOC](#table-of-contents))
+
 ##### Function: GetWorkshop (Native)
 `ObjectReference Function GetWorkshop() native`
 
 Get the Workshop this reference belongs to, if any.
+
+([TOC](#table-of-contents))
 
 ##### Function: GetWorldSpace (Native)
 `WorldSpace Function GetWorldSpace() native`
 
 Get this objects worldspace
 
+([TOC](#table-of-contents))
+
 ##### Function: GetSelfAsActor
 `actor Function GetSelfAsActor()`
 
 Returns self cast as an actor
+
+([TOC](#table-of-contents))
 
 ##### Function: GetSingleRefArray
 `ObjectReference[] Function GetSingleRefArray()`
 
 Returns a reference array with just this reference in it
 
+([TOC](#table-of-contents))
+
 ##### Function: HasActorRefOwner (Native)
 `bool Function HasActorRefOwner() native`
 
 Returns true if there was an Actor (reference) set to own this object (even if that actor was a temp and is now gone).
 
+([TOC](#table-of-contents))
+
 ##### Function: HasCrew (Native)
 `bool Function HasCrew() native`
 
 Checks to see if this reference has any crew members
+
+([TOC](#table-of-contents))
 
 ##### Function: HasDirectLOS (Native)
 `bool Function HasDirectLOS(ObjectReference akTarget, string asSourceNode = "", string asTargetNode = "") native`
@@ -11217,265 +13924,371 @@ Checks to see if there is a direct line-of-sight between us and the target, usin
 
 If the node strings are empty, the check will be done from the roots of the objects
 
+([TOC](#table-of-contents))
+
 ##### Function: HasEffectKeyword (Native)
 `bool Function HasEffectKeyword(Keyword akKeyword) native`
 
 Returns if this reference has an active effect coming from a magic effect with the specified keyword attached
+
+([TOC](#table-of-contents))
 
 ##### Function: HasKeyword (Native)
 `bool Function HasKeyword(Keyword apKeyword) native`
 
 Returns true if this reference has the specified keyword
 
+([TOC](#table-of-contents))
+
 ##### Function: HasKeywordInFormList (Native)
 `bool Function HasKeywordInFormList(FormList akKeywordList) native`
 
 Returns if this reference has any of the keywords in the list attached
+
+([TOC](#table-of-contents))
 
 ##### Function: HasLocRefType (Native)
 `bool Function HasLocRefType(LocationRefType akRefType) native`
 
 Returns if this reference has the specified location ref type
 
+([TOC](#table-of-contents))
+
 ##### Function: HasMagicEffect (Native)
 `bool Function HasMagicEffect(MagicEffect akMagicEffect) native`
 
 check if this reference is affected by the given effect.
+
+([TOC](#table-of-contents))
 
 ##### Function: HasNode (Native)
 `bool Function HasNode(string asNodeName) native`
 
 Returns whether the reference has the given node
 
+([TOC](#table-of-contents))
+
 ##### Function: HasOwner
 `bool Function HasOwner()`
 
 Returns true if this ref owned in any way
+
+([TOC](#table-of-contents))
 
 ##### Function: HasSharedPowerGrid (Native)
 `bool Function HasSharedPowerGrid(ObjectReference akCompare) native`
 
 Returns true if this reference is on the same power grid as the compare reference.
 
+([TOC](#table-of-contents))
+
 ##### Function: IgnoreFriendlyHits (Native)
 `Function IgnoreFriendlyHits(bool abIgnore = true) native`
 
 Flags this reference as ignoring (or not ignoring) friendly hits
+
+([TOC](#table-of-contents))
 
 ##### Function: InterruptCast (Native)
 `Function InterruptCast() native`
 
 Interrupts any spell-casting this object may be doing
 
+([TOC](#table-of-contents))
+
 ##### Function: IsActivationBlocked (Native)
 `bool Function IsActivationBlocked() native`
 
 Checks to see if activation is currently blocked on this object
+
+([TOC](#table-of-contents))
 
 ##### Function: Is3DLoaded (Native)
 `bool Function Is3DLoaded() native`
 
 Returns if the 3d for this object is loaded or not
 
+([TOC](#table-of-contents))
+
 ##### Function: IsConveyorBeltOn (Native)
 `bool Function IsConveyorBeltOn( ) native`
 
 Check if conveyor belt on.
+
+([TOC](#table-of-contents))
 
 ##### Function: IsCreated (Native)
 `bool Function IsCreated() native`
 
 Was this object created in-game?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsCrew
 `bool Function IsCrew(Actor akActor)`
 
 Returns true if specified actor is crew of this ship
+
+([TOC](#table-of-contents))
 
 ##### Function: IsDebugTextBillboard
 `bool Function IsDebugTextBillboard() native debugOnly`
 
 Get the billboard flag of the debug text
 
+([TOC](#table-of-contents))
+
 ##### Function: IsDeleted (Native)
 `bool Function IsDeleted() native`
 
 Is this object currently flagged for delete?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsDestroyed (Native)
 `bool Function IsDestroyed() native`
 
 Is this object destroyed?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsDisabled (Native)
 `bool Function IsDisabled() native`
 
 Is this object currently disabled?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsDoorInaccessible (Native)
 `bool Function IsDoorInaccessible() native`
 
 Is this object an inaccessible door
 
+([TOC](#table-of-contents))
+
 ##### Function: IsEnabled
 `bool Function IsEnabled()`
 
 Because Shane got tired of remembering which way to call this
+
+([TOC](#table-of-contents))
 
 ##### Function: IsFurnitureInUse (Native)
 `bool Function IsFurnitureInUse(bool abIgnoreReserved = false) native`
 
 Is any marker on this furniture in use?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsFurnitureMarkerInUse (Native)
 `bool Function IsFurnitureMarkerInUse(int aiMarker, bool abIgnoreReserved = false) native`
 
 Is a particular marker on this furniture in use?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsIgnoringFriendlyHits (Native)
 `bool Function IsIgnoringFriendlyHits() native`
 
 Is this object ignoring friendly hits?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsInDialogueWithPlayer (Native)
 `bool Function IsInDialogueWithPlayer() native`
 
 Is this actor or talking activator currently talking to the player?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsInTrigger (Native)
 `bool Function IsInTrigger(ObjectReference refToCheck) native`
 
 Is refToCheck in this trigger?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsInSpace (Native)
 `bool Function IsInSpace() native`
 
 Is this reference in space?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsLockBroken (Native)
 `bool Function IsLockBroken() native`
 
 Is the lock on this object broken?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsLocked (Native)
 `bool Function IsLocked() native`
 
 Is the lock on this object locked?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsMapMarkerVisible (Native)
 `bool Function IsMapMarkerVisible() native`
 
 Is the map marker visible?
 
+([TOC](#table-of-contents))
+
 ##### Function: IsOwnedBy (Native)
 `bool Function IsOwnedBy(Actor akOwner) native`
 
 Is this ref owned by the given actor?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsPowered (Native)
 `bool Function IsPowered() native`
 
 Returns if the workshop object is considered powered
 
+([TOC](#table-of-contents))
+
 ##### Function: IsQuestItem (Native)
 `bool Function IsQuestItem() native`
 
 Returns if this is a quest item or not
+
+([TOC](#table-of-contents))
 
 ##### Function: IsRadioOn (Native)
 `bool Function IsRadioOn() native`
 
 Returns if this radio receiver is on or not
 
+([TOC](#table-of-contents))
+
 ##### Function: IsScanned (Native)
 `bool Function IsScanned() native`
 
 Returns if this object has been scanned
+
+([TOC](#table-of-contents))
 
 ##### Function: IsRefInTransitionCell (Native)
 `bool Function IsRefInTransitionCell(ObjectReference akRef) native`
 
 Returns if the given ref is inside this teleport ref's transition cell
 
+([TOC](#table-of-contents))
+
 ##### Function: IsTeleportAreaLoaded (Native)
 `bool Function IsTeleportAreaLoaded() native`
 
 Returns if the given ref's teleport area is fully loaded or not
+
+([TOC](#table-of-contents))
 
 ##### Function: IsSpellTarget (Native)
 `bool Function IsSpellTarget(Form akMagicItemForm) native`
 
 Returns if this ref is a spell target of the given magic item form.
 
+([TOC](#table-of-contents))
+
 ##### Function: IsWithinBuildableArea (Native)
 `bool Function IsWithinBuildableArea(ObjectReference akRef) native`
 
 Returns if this reference is within the given Workshop activator's buildable area
+
+([TOC](#table-of-contents))
 
 ##### Function: KnockAreaEffect (Native)
 `Function KnockAreaEffect(float afMagnitude, float afRadius) native`
 
 Executes a knock effect to an area
 
+([TOC](#table-of-contents))
+
 ##### Function: Lock (Native)
 `Function Lock(bool abLock = true, bool abAsOwner = false, bool abTraverseLinkedLockables = true) native`
 
 Lock/unlock this object. If told to lock it, it will add a lock if it doesn't have one. If locked/unlocked as the owner on a door, the adjoining cell will be made public/private as appropriate. Can also optionally lock or unlock linked lockable reference
+
+([TOC](#table-of-contents))
 
 ##### Function: MakeAliasedRefFromInventory (Native)
 `ObjectReference Function MakeAliasedRefFromInventory(Form akObject, Alias akAlias) native`
 
 Take an object in this ref's inventory, make a ref to it, force it into an alias, then re-add it to inventory
 
+([TOC](#table-of-contents))
+
 ##### Function: MakeTransmitterRepeater (Native)
 `Function MakeTransmitterRepeater(ObjectReference akTransmitterToRepeat, float afInnerRadius, float afOuterRadius, bool abUnlimitedRange = false) native`
 
 Make this object a radio transmitter which will repeat all transmissions sent by akTransmitterToRepeat.
+
+([TOC](#table-of-contents))
 
 ##### Function: ModValue (Native)
 `Function ModValue(ActorValue akAV, float afAmount) native`
 
 Modifies the specified actor value
 
+([TOC](#table-of-contents))
+
 ##### Function: ModValueTo
 `Function ModValueTo(ActorValue akAV, float afValue)`
 
 Mod an actor value to a specified final value
+
+([TOC](#table-of-contents))
 
 ##### Function: MoveContainerContentToUnfilledContainers (Native)
 `Function MoveContainerContentToUnfilledContainers() native`
 
 Moves containers content down the line to unfilled containers
 
+([TOC](#table-of-contents))
+
 ##### Function: MoveTo (Native)
 `Function MoveTo(ObjectReference akTarget, float afXOffset = 0.0, float afYOffset = 0.0, float afZOffset = 0.0, bool abMatchRotation = true, bool abRotateOffset = false) native`
 
 Moves this object to the position of the specified object, with an offset, and optionally matching its rotation
+
+([TOC](#table-of-contents))
 
 ##### Function: MoveToMyEditorLocation (Native)
 `Function MoveToMyEditorLocation() native`
 
 Moves this object to its editor location
 
+([TOC](#table-of-contents))
+
 ##### Function: MoveToNearestNavmeshLocation (Native)
 `Function MoveToNearestNavmeshLocation() native`
 
 Moves this object to the nearest location on a Navmesh
+
+([TOC](#table-of-contents))
 
 ##### Function: MoveToNode (Native)
 `Function MoveToNode(ObjectReference akTarget, string asNodeName, string asMatchNodeName = "") native`
 
 Moves this object (or its specified node if asMatchNodeName is valid) to the position (and rotation) of the specified node on the specified object's 3D
 
+([TOC](#table-of-contents))
+
 ##### Function: OpenOneWayTransferMenu (Native)
 `Function OpenOneWayTransferMenu(bool aIsGiveOnly, FormList aFilterList=None) native`
 
 Opens this ref's inventory using a one-way transfer menu with optional filter list
 
+([TOC](#table-of-contents))
+
 ##### Function: PlaceAtMe (Native)
 `ObjectReference Function PlaceAtMe(Form akFormToPlace, int aiCount = 1, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true, float[] akOffsetValues = none, Alias akAliasToFill = None, bool abSnapOffsetToNavmesh = true) native`
 
 Create x copies of the passed in form (forcing them to persist if desired) and place them at our location, returning the last object created
+
+([TOC](#table-of-contents))
 
 ##### Function: PlaceShipAtMe (Native)
 `SpaceshipReference Function PlaceShipAtMe(Form akFormToPlace, int aiLevelMod = 4, bool abPlayFx = true, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true, float[] akOffsetValues = none, Alias akAliasToFill = None, Location akEncLoc = None, bool abSnapOffsetToNavmesh = true) native`
@@ -11484,10 +14297,14 @@ Create a copy of the passed in form and place it at our location, returning the 
 
 this must be a ship landing marker for ground placement
 
+([TOC](#table-of-contents))
+
 ##### Function: PlaceShipAtMeOffset
 `SpaceshipReference Function PlaceShipAtMeOffset(Form akFormToPlace, float xOffset = 0.0, float yOffset = 0.0, float zOffset = 0.0, int aiLevelMod = 4, bool abPlayFx = true, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true, Alias akAliasToFill = None, Location akEncLoc = None, bool abSnapOffsetToNavmesh = true)`
 
 This is a version of PlaceShipAtMe that accepts offset for where the ship is placed instead of an array
+
+([TOC](#table-of-contents))
 
 ##### Function: PlaceActorAtMe (Native)
 `Actor Function PlaceActorAtMe(ActorBase akActorToPlace, int aiLevelMod = 4, Location akEncLoc = None, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true, float[] akOffsetValues = none, bool abSnapOffsetToNavmesh = true) native`
@@ -11504,15 +14321,21 @@ Create an actor at this object's location. Level mod is one of the following:
 
 4 - None
 
+([TOC](#table-of-contents))
+
 ##### Function: PlaceDuplicateActorAtMe (Native)
 `Actor Function PlaceDuplicateActorAtMe(Actor akActorToDuplicate, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true, float[] akOffsetValues = none, Alias akAliasToFill = None, bool abSnapOffsetToNavmesh = true) native`
 
 Creates a duplicate of the specified actor at this reference's location, returning the created actor
 
+([TOC](#table-of-contents))
+
 ##### Function: PlaceAtNode (Native)
 `ObjectReference Function PlaceAtNode(string asNodeName, Form akFormToPlace, int aiCount = 1, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true, bool abAttach = false) native`
 
 Create x copies of the passed in form (forcing them to persist if desired) and place them at the location of the given node, returning the last object created
+
+([TOC](#table-of-contents))
 
 ##### Function: PlaceCellAtMe (Native)
 `Cell Function PlaceCellAtMe(Cell akCellToCopy, RefCollectionAlias akRefCollection = None, bool abForcePersist = false, bool abDeleteWhenAble = true, bool abInitiallyDisabled = false, float[] akOffsetValues = none) native`
@@ -11521,80 +14344,112 @@ Create a copy of the cell and place it at this reference's location - only works
 
 DPierce: This function will place cells at incorrect locations. See: GEN-388123
 
+([TOC](#table-of-contents))
+
 ##### Function: PlaceLockedRefKeyAtMe (Native)
 `ObjectReference Function PlaceLockedRefKeyAtMe(ObjectReference aLockedRef, int aiCount = 1, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true) native`
 
 Get the key for the given locked ref and place one of them at this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayAnimation (Native)
 `bool Function PlayAnimation(string asAnimation) native`
 
 Start the specified animation playing - returns true if it succeeds
 
+([TOC](#table-of-contents))
+
 ##### Function: PlayAnimationAndWait (Native)
 `bool Function PlayAnimationAndWait(string asAnimation, string asEventName) native`
 
 Start the specified animation playing and wait for the specified event - returns true if succeeds
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayGamebryoAnimation (Native)
 `bool Function PlayGamebryoAnimation(string asAnimation, bool abStartOver = false, float afEaseInTime = 0.0) native`
 
 Start the specified Gamebryo animation playing - returns true if it succeeds
 
+([TOC](#table-of-contents))
+
 ##### Function: PlayImpactEffect (Native)
 `bool Function PlayImpactEffect(ImpactDataSet akImpactEffect, string asNodeName = "", float afPickDirX = 0.0, float afPickDirY = 0.0, float afPickDirZ = -1.0, float afPickLength = 512.0, bool abApplyNodeRotation = false, bool abUseNodeLocalRotation = false) native`
 
 Play the specified impact effect - returns true if it succeeds
+
+([TOC](#table-of-contents))
 
 ##### Function: PlaySyncedAnimationSS (Native)
 `bool Function PlaySyncedAnimationSS(string asAnimation1, ObjectReference akObj2, string asAnimation2) native`
 
 Play two animations at once - one on this object, one on another object
 
+([TOC](#table-of-contents))
+
 ##### Function: PlaySyncedAnimationAndWaitSS (Native)
 `bool Function PlaySyncedAnimationAndWaitSS(string asAnimation1, string asEvent1, ObjectReference akObj2, string asAnimation2, string asEvent2) native`
 
 Play two animations at once - one on this object, one on another object - and wait for both
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayTerrainEffect (Native)
 `Function PlayTerrainEffect(string asEffectModelName, string asAttachBoneName) native`
 
 Play a terrain effect that is attached to the specified bone of this object.
 
+([TOC](#table-of-contents))
+
 ##### Function: PauseAudio (Native)
 `Function PauseAudio() native`
 
 Pause the audio file for a ref in a scene
+
+([TOC](#table-of-contents))
 
 ##### Function: PreloadExteriorCell (Native)
 `Function PreloadExteriorCell() native`
 
 Preload only the exterior cell containing this reference
 
+([TOC](#table-of-contents))
+
 ##### Function: PreloadTargetArea (Native)
 `Function PreloadTargetArea() native`
 
 Preload the target interior or exterior area for this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: ProcessTrapHit (Native)
 `Function ProcessTrapHit(ObjectReference akTrap, float afDamage, float afPushback, float afXVel, float afYVel, float afZVel, float afXPos, float afYPos, float afZPos, int aeMaterial, float afStagger) native`
 
 Tells this object to process a trap hitting it
 
+([TOC](#table-of-contents))
+
 ##### Function: PromoteToLegendary (Native)
 `Function PromoteToLegendary(int aiRank = 0, LegendaryItem akItemDefinition = None) native`
 
 Turns this object into a legendary item
+
+([TOC](#table-of-contents))
 
 ##### Function: PushActorAway (Native)
 `Function PushActorAway(Actor akActorToPush, float aiKnockbackForce) native`
 
 Pushes the passed-in actor away from this object, using the passed in knockback force to determine the speed
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveAllItems (Native)
 `Function RemoveAllItems(ObjectReference akTransferTo = None, bool abKeepOwnership = false, bool abRespectTargetCapacity = false) native`
 
 Removes all items from this container, transferring it to the other object if passed
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveResources (Native)
 `int Function RemoveResources(Resource akResource, int aiCount, bool abSilent = false) native`
@@ -11603,12 +14458,16 @@ Removes the specified count of resource from the container, scrapping items, and
 
 The function returns the number of resource actually removed from the container
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveItem (Native)
 `int Function RemoveItem(Form akItemToRemove, int aiCount = 1, bool abSilent = false, ObjectReference akOtherContainer = None) native`
 
 Removes the specified item from this object reference's inventory
 
 The function returns the actual number of items removed from the container
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveItemByComponent (Native)
 `int Function RemoveItemByComponent(Form akComponentToRemove, int aiCount = 1, bool abSilent = false, ObjectReference akOtherContainer = None) native`
@@ -11617,30 +14476,42 @@ Removes items from this object reference's inventory containing up to aiCount co
 
 The function returns the actual number of components removed from the container
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveKeyword (Native)
 `Function RemoveKeyword(Keyword apKeyword) native`
 
 Removes a keyword from this reference
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveAllMods (Native)
 `Function RemoveAllMods() native`
 
 Removes every single mod attached to this reference (warning, for some actors/items this will leave no rendering geometry at all!)
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveAllModsFromInventoryItem (Native)
 `Function RemoveAllModsFromInventoryItem(Form akItem) native`
 
 Removes every single mod attach to an item in this reference's inventory. Note that some items won't have any geometry if you do this (handmade guns)
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveMod (Native)
 `Function RemoveMod(ObjectMod akMod) native`
 
 Remove the requested mod from the reference
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveModFromInventoryItem (Native)
 `Function RemoveModFromInventoryItem(Form akItem, ObjectMod akMod) native`
 
 Remove the requested mod from an item in this reference's inventory
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveDependentAnimatedObjectReference (Native)
 `bool Function RemoveDependentAnimatedObjectReference( ObjectReference akDependent ) native`
@@ -11649,140 +14520,196 @@ Removes a previously added dependent object
 
 This function should be used only with a coder supervision.  It is left undocumented because it can cause dangling pointers as well as very broken functionality for the dependent object if used improperly.
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoveTransferLink (Native)
 `Function RemoveTransferLink(ObjectReference akTarget) native`
 
 Removes the transfer link from this reference and another, if any.
+
+([TOC](#table-of-contents))
 
 ##### Function: Repair (Native)
 `Function Repair() native`
 
 Repair this object.
 
+([TOC](#table-of-contents))
+
 ##### Function: Reset (Native)
 `Function Reset(ObjectReference akTarget = None) native`
 
 Resets this object, optional place the object at the new target
+
+([TOC](#table-of-contents))
 
 ##### Function: SetRequiresScanning (Native)
 `Function SetRequiresScanning(bool abRequiresScanning = true) native`
 
 Sets the visibility of this reference (which is a map marker) on the star map
 
+([TOC](#table-of-contents))
+
 ##### Function: ResetKeyword (Native)
 `Function ResetKeyword(Keyword apKeyword) native`
 
 Resets a keyword's add/remove status so the data comes from the base object and aliases
+
+([TOC](#table-of-contents))
 
 ##### Function: RestoreValue (Native)
 `Function RestoreValue(ActorValue akAV, float afAmount) native`
 
 Restores damage done to the actor value(up to 0 damage)
 
+([TOC](#table-of-contents))
+
 ##### Function: ResumeAudio (Native)
 `Function ResumeAudio( ) native`
 
 Resume the audio file for a ref in a scene
+
+([TOC](#table-of-contents))
 
 ##### Function: ReverseConveyorBelt (Native)
 `Function ReverseConveyorBelt( bool abReverse = true ) native`
 
 Set conveyor belt reverse state.
 
+([TOC](#table-of-contents))
+
 ##### Function: Say (Native)
 `Function Say(Topic akTopicToSay, Actor akActorToSpeakAs = None, bool abSpeakInPlayersHead = false, ObjectReference akTarget = None) native`
 
 Has this object "say" the specified topic, as if spoken by the specified actor (if one is provided), and potentially "speaking" in the player's head.
+
+([TOC](#table-of-contents))
 
 ##### Function: SayCustom (Native)
 `Function SayCustom(Keyword akKeywordToSay, Actor akActorToSpeakAs = None, bool abSpeakInPlayersHead = false, ObjectReference akTarget = None) native`
 
 Has this object "say" a keyworded topic, as if spoken by the specified actor (if one is provided), and potentially "speaking" in the player's head.
 
+([TOC](#table-of-contents))
+
 ##### Function: SendStealAlarm (Native)
 `Function SendStealAlarm(Actor akThief) native`
 
 Has this object behave as if the specified actor attempted to steal it
+
+([TOC](#table-of-contents))
 
 ##### Function: SetActivateTextOverride (Native)
 `Function SetActivateTextOverride(Message akText) native`
 
 Sets this object's activate text to be the full name of the given message
 
+([TOC](#table-of-contents))
+
 ##### Function: SetActorCause (Native)
 `Function SetActorCause(Actor akActor) native`
 
 Sets this object's actor cause to the specified actor
+
+([TOC](#table-of-contents))
 
 ##### Function: SetActorOwner (Native)
 `Function SetActorOwner(ActorBase akActorBase, bool abNoCrime = false) native`
 
 Sets this object's owner to the specified actor base - None means to remove ownership
 
+([TOC](#table-of-contents))
+
 ##### Function: SetActorRefOwner (Native)
 `Function SetActorRefOwner(Actor akActor, bool abNoCrime = false) native`
 
 Sets this object's owner to the specified actor ref - None means to remove ownership
+
+([TOC](#table-of-contents))
 
 ##### Function: SetAngle (Native)
 `Function SetAngle(float afXAngle, float afYAngle, float afZAngle) native`
 
 Set the orientation of the object (angles are in degrees)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetAnimationVariableBool (Native)
 `Function SetAnimationVariableBool(string arVariableName, bool abNewValue) native`
 
 Set a variable on the reference's animation graph (if applicable). Bool version.
+
+([TOC](#table-of-contents))
 
 ##### Function: SetAnimationVariableInt (Native)
 `Function SetAnimationVariableInt(string arVariableName, int aiNewValue) native`
 
 Set a variable on the reference's animation graph (if applicable). Int version.
 
+([TOC](#table-of-contents))
+
 ##### Function: SetAnimationVariableFloat (Native)
 `Function SetAnimationVariableFloat(string arVariableName, float afNewValue) native`
 
 Set a variable on the reference's animation graph (if applicable). Float version.
+
+([TOC](#table-of-contents))
 
 ##### Function: SetAttractionActive (Native)
 `Function SetAttractionActive(Keyword apKeyword, bool abActive = true) native`
 
 Sets whether this ref should send attraction-object story manager events for the specified keyword.
 
+([TOC](#table-of-contents))
+
 ##### Function: SetConveyorBeltVelocity (Native)
 `Function SetConveyorBeltVelocity( float afLinVelX, float afLinVelY, float afLinVelZ ) native`
 
 Set linear velocity for conveyor belt.
+
+([TOC](#table-of-contents))
 
 ##### Function: RotateCarouselDisplayCase (Native)
 `Function RotateCarouselDisplayCase( int aiDirection ) native`
 
 Rotate carousel display case.
 
+([TOC](#table-of-contents))
+
 ##### Function: SetDebugTextBillboard
 `Function SetDebugTextBillboard(bool abBillboard = true) native debugOnly`
 
 Set the billboard flag of the debug text
+
+([TOC](#table-of-contents))
 
 ##### Function: SetDebugTextColor
 `Function SetDebugTextColor(int aiRed, int aiGreen, int aiBlue, int aiAlpha = 255) native debugOnly`
 
 Set the color of the debug text (each int is clamped between 0 and 255)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetDebugTextSize
 `Function SetDebugTextSize(int aiFontSize) native debugOnly`
 
 Set the font size of the debug text
+
+([TOC](#table-of-contents))
 
 ##### Function: SetDebugTextString
 `Function SetDebugTextString(string asText) native debugOnly`
 
 Set the text string of the debug text
 
+([TOC](#table-of-contents))
+
 ##### Function: SetDestroyed (Native)
 `Function SetDestroyed(bool abDestroyed = true) native`
 
 Sets this object as destroyed or not
+
+([TOC](#table-of-contents))
 
 ##### Function: SetDirectAtTarget (Native)
 `Function SetDirectAtTarget(ObjectReference akTarget) native`
@@ -11791,70 +14718,98 @@ Sets the direct-at target for this reference (or clears it if None is passed)
 
 Note that the object must have an animation graph with a direct-at modifier on it for this to do anything
 
+([TOC](#table-of-contents))
+
 ##### Function: SetMarkerDiscovered (Native)
 `Function SetMarkerDiscovered() native`
 
 Sets a map marker as discovered
+
+([TOC](#table-of-contents))
 
 ##### Function: SetDoorInaccessible (Native)
 `Function SetDoorInaccessible(bool abInaccessible) native`
 
 Sets this door as inaccessible
 
+([TOC](#table-of-contents))
+
 ##### Function: SetFactionOwner (Native)
 `Function SetFactionOwner(Faction akFaction, bool abNoCrime = false) native`
 
 Sets this object's owner to the specified faction
+
+([TOC](#table-of-contents))
 
 ##### Function: SetHarvested (Native)
 `Function SetHarvested(bool abHarvested) native`
 
 Marks the object as Harvested or not Harvested (if it's Flora)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetLinkedRef (Native)
 `Function SetLinkedRef(ObjectReference akLinkedRef, Keyword apKeyword = NONE, bool abPromoteParentRefr = true) native`
 
 Set our linked reference
+
+([TOC](#table-of-contents))
 
 ##### Function: SetLockLevel (Native)
 `Function SetLockLevel(int aiLockLevel) native`
 
 Sets the lock level on this object. Will add an unlocked lock to it if it doesn't have one
 
+([TOC](#table-of-contents))
+
 ##### Function: SetLocRefType (Native)
 `Function SetLocRefType(Location akLoc, LocationRefType akRefType ) native`
 
 Sets the an in-game created reference to have the given loc ref type for the given location
+
+([TOC](#table-of-contents))
 
 ##### Function
 `Function SetMapMarkerCategory (int iCategory = 0) native`
 
 Sets the category of the map marker on the star map.
 
+([TOC](#table-of-contents))
+
 ##### Function: SetMapMarkerType (Native)
 `Function SetMapMarkerType(int iType = 0) native`
 
 Sets the type of the map marker on the star map
+
+([TOC](#table-of-contents))
 
 ##### Function: SetMapMarkerUnexploredName (Native)
 `Function SetMapMarkerUnexploredName(Message aName) native`
 
 Sets the unexplored name of the map marker on the star map.
 
+([TOC](#table-of-contents))
+
 ##### Function: SetMarkerAllowGravJump (Native)
 `Function SetMarkerAllowGravJump(bool aAllowGravJump = true) native`
 
 Sets the map marker on the star map to allow grav jumping, defaults to true.
+
+([TOC](#table-of-contents))
 
 ##### Function: SetMarkerUndiscoveredVisibility (Native)
 `Function SetMarkerUndiscoveredVisibility(int iVisibilityEnum = 0) native`
 
 Sets the undiscovered visibility on the star map
 
+([TOC](#table-of-contents))
+
 ##### Function: SetMarkerVisibleOnStarMap (Native)
 `Function SetMarkerVisibleOnStarMap(bool aVisible = true) native`
 
 Sets the visibility of this reference (which is a map marker) on the star map
+
+([TOC](#table-of-contents))
 
 ##### Function: SetMotionType (Native)
 `Function SetMotionType(int aeMotionType, bool abImmediatelySimulate = true) native`
@@ -11865,70 +14820,98 @@ Sets the motion type of the reference
 
 `abImmediatelySimulate`: If true, the object will immediately simulate (i.e. as if the player bumped into it)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetNoFavorAllowed (Native)
 `Function SetNoFavorAllowed(bool abNoFavor = true) native`
 
 Sets this object reference as one that teammates will refuse to do favors on
+
+([TOC](#table-of-contents))
 
 ##### Function: SetOpen (Native)
 `Function SetOpen(bool abOpen = true) native`
 
 Opens/closes this object
 
+([TOC](#table-of-contents))
+
 ##### Function: SetOverrideName (Native)
 `Function SetOverrideName(Message akText) native`
 
 Sets this object's name to the given message
+
+([TOC](#table-of-contents))
 
 ##### Function: SetPersistLoc (Native)
 `Function SetPersistLoc(Location akLoc) native`
 
 Sets the persist location on an in-game created reference
 
+([TOC](#table-of-contents))
+
 ##### Function: SetPlayerHasTaken (Native)
 `Function SetPlayerHasTaken(bool abTaken = true) native`
 
 Flags/unflags this reference as having been taken by the player
+
+([TOC](#table-of-contents))
 
 ##### Function: SetPosition (Native)
 `Function SetPosition(float afX, float afY, float afZ) native`
 
 Set the position of the object
 
+([TOC](#table-of-contents))
+
 ##### Function: SetRadioOn (Native)
 `Function SetRadioOn(bool abOn = true) native`
 
 Turns on/off this radio receiver
+
+([TOC](#table-of-contents))
 
 ##### Function: SetRadioFrequency (Native)
 `Function SetRadioFrequency(float afFrequency) native`
 
 Sets the frequency of this radio receiver
 
+([TOC](#table-of-contents))
+
 ##### Function: SetRadioVolume (Native)
 `Function SetRadioVolume(float afVolume) native`
 
 Sets the volume of this radio receiver
+
+([TOC](#table-of-contents))
 
 ##### Function: SetWorkshopState (Native)
 `bool Function SetWorkshopState(int aState) native`
 
 Attempts to set the state of the given Workshop
 
+([TOC](#table-of-contents))
+
 ##### Function: SetScale (Native)
 `Function SetScale(float afScale) native`
 
 Set the current scale of the object
+
+([TOC](#table-of-contents))
 
 ##### Function: SetScanned (Native)
 `Function SetScanned(bool abValue = true) native`
 
 Sets the objects scanned status if it is scannable
 
+([TOC](#table-of-contents))
+
 ##### Function: SetValue (Native)
 `Function SetValue(ActorValue akAV, float afValue) native`
 
 Sets the specified actor value
+
+([TOC](#table-of-contents))
 
 ##### Function: IncrementLoopingValue
 `int Function IncrementLoopingValue(ActorValue akAV, int aiMaxValue, int aiIncrementAmount = 1)`
@@ -11937,35 +14920,49 @@ Increments an actorvalue, and rolls it over to 0 if incremented value would exce
 
 sets and returns (GetValueInt(akAV) + aiIncrementAmount) % (aiMaxValue + 1)
 
+([TOC](#table-of-contents))
+
 ##### Function: ShowHangarMenu (Native)
 `Function ShowHangarMenu(int aiMode = 0, Actor akVendor = None, SpaceshipReference akMenuTarget = None, bool abOpenToAvailableTab = false) native`
 
 Opens the Hangar Menu for the current reference. Mode 0 = credits (vending), Mode 1 = resources (crafting)
+
+([TOC](#table-of-contents))
 
 ##### Function: ShowWorkshopBuilderMenu (Native)
 `Function ShowWorkshopBuilderMenu() native`
 
 Opens the Workshop Builder Menu for the current reference
 
+([TOC](#table-of-contents))
+
 ##### Function: ShowWorkshopTargetMenu (Native)
 `Function ShowWorkshopTargetMenu(bool abIncludeSameSystem = true, Keyword akSameSystemRequiredKeyword = None, bool abIncludeIntersystem = true, Keyword akIntersystemRequiredKeyword = None) native`
 
 Opens the Workshop Target Menu for the current reference
+
+([TOC](#table-of-contents))
 
 ##### Function: SplineTranslateTo (Native)
 `Function SplineTranslateTo(float afX, float afY, float afZ, float afXAngle, float afYAngle, float afZAngle, float afTangentMagnitude, float afSpeed, float afMaxRotationSpeed = 0.0) native`
 
 Makes the reference translate to the given position/orientation on a spline
 
+([TOC](#table-of-contents))
+
 ##### Function: SplineTranslateToRef
 `Function SplineTranslateToRef(ObjectReference arTarget, float afTangentMagnitude, float afSpeed, float afMaxRotationSpeed = 0.0)`
 
 Makes the reference translate to the target ref position/orient on a spline at the given speed
 
+([TOC](#table-of-contents))
+
 ##### Function: SplineTranslateToRefNode (Native)
 `Function SplineTranslateToRefNode(ObjectReference arTarget, string arNodeName, float afTangentMagnitude, float afSpeed, float afMaxRotationSpeed = 0.0) native`
 
 Makes the reference translate to the target node's ref/orient on a spline at the given speed
+
+([TOC](#table-of-contents))
 
 ##### Function: StartSequenceOnReferences (Global)
 `Function StartSequenceOnReferences(string aSequenceName, ObjectReference[] aRefs, bool aAttach) native global`
@@ -11973,6 +14970,8 @@ Makes the reference translate to the target node's ref/orient on a spline at the
 Starts a named effect sequence on the passed in references.
 
 Allows you to define if you should attach the effect sequence to the reference
+
+([TOC](#table-of-contents))
 
 ##### Function: StartSequence (Native)
 `Function StartSequence(string aSequenceName, bool aAttach, float afWeight = 1.0) native`
@@ -11983,30 +14982,42 @@ Allows you to define if you should attach the effect sequence to the reference
 
 Allows providing an optional weight to the sequence
 
+([TOC](#table-of-contents))
+
 ##### Function: StartWorkshop (Native)
 `Function StartWorkshop(bool abStart = true) native`
 
 Starts/Stops Workshop mode with the given workshop ref
+
+([TOC](#table-of-contents))
 
 ##### Function: StopAllSequencesOnReferences (Global)
 `Function StopAllSequencesOnReferences(ObjectReference[] aRefs) native global`
 
 Stops all sequences on the passed in references.
 
+([TOC](#table-of-contents))
+
 ##### Function: StopAllSequences (Native)
 `Function StopAllSequences() native`
 
 Stops all sequences on the self reference.
+
+([TOC](#table-of-contents))
 
 ##### Function: StopSequence (Native)
 `Function StopSequence(string aSequenceName) native`
 
 Stops the named sequence on the self reference.
 
+([TOC](#table-of-contents))
+
 ##### Function: StopTranslation (Native)
 `Function StopTranslation() native`
 
 Stops the reference from moving
+
+([TOC](#table-of-contents))
 
 ##### Function: TranslateTo (Native)
 `Function TranslateTo(float afX, float afY, float afZ, float afXAngle, float afYAngle, float afZAngle, float afSpeed, float afMaxRotationSpeed = 0.0) native`
@@ -12015,20 +15026,28 @@ Makes the reference translate to the given position/orientation
 
 Note: Rotation speed is entirely dependent on the length of the path and the movement speed that is, the rotation will happen such that the reference reaches the goal orientation at the end of the translation.
 
+([TOC](#table-of-contents))
+
 ##### Function: TranslateToRef
 `Function TranslateToRef(ObjectReference arTarget, float afSpeed, float afMaxRotationSpeed = 0.0)`
 
 Makes the reference translate to the target ref position/orient at the given speed
+
+([TOC](#table-of-contents))
 
 ##### Function: UnassignCrew (Native)
 `Function UnassignCrew(Actor aCrewMember) native`
 
 Unassigns the specified actor as a member of the references crew
 
+([TOC](#table-of-contents))
+
 ##### Function: WaitForAnimationEvent (Native)
 `bool Function WaitForAnimationEvent(string asEventName) native`
 
 Waits for the animation graph to send the specified event
+
+([TOC](#table-of-contents))
 
 ##### Function: WaitFor3DLoad (Native)
 `bool Function WaitFor3DLoad() native`
@@ -12037,10 +15056,14 @@ Waits for this object's 3d to load. Returns true if the 3D loaded, or false if i
 
 or something else is preventing it from loading its 3D
 
+([TOC](#table-of-contents))
+
 ##### Function: IsInLocation
 `bool Function IsInLocation(Location akLocation)`
 
 Convenience function to check if I'm in a location or any of its children
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToStartCombat
 `bool Function TryToStartCombat(ObjectReference akTarget, bool abPreferredTarget = false)`
@@ -12051,12 +15074,16 @@ returns FALSE if called on something else
 
 `abPreferredTarget` - OPTIONAL (Def=false) True to set the target as the actor's preferred target
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToStopCombat
 `bool Function TryToStopCombat()`
 
 Stops combat if called on a spaceship or an actor
 
 returns FALSE if called on something else
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToStopCombatAlarm
 `bool Function TryToStopCombatAlarm()`
@@ -12065,12 +15092,16 @@ Stops combat and alarms if called on a spaceship or an actor
 
 returns FALSE if called on something else
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToAddToFaction
 `bool Function TryToAddToFaction(Faction akFaction)`
 
 Adds this actor or spaceship to a faction at rank 0 if they aren't already in it
 
 returns FALSE if called on something else
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToRemoveFromFaction
 `bool Function TryToRemoveFromFaction(Faction akFaction)`
@@ -12079,6 +15110,8 @@ Removes this actor or spaceship from the specified faction
 
 returns FALSE if called on something else
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToRemoveFromAllFactions
 `bool Function TryToRemoveFromAllFactions()`
 
@@ -12086,12 +15119,16 @@ Removes this actor or spaceship from all factions
 
 returns FALSE if called on something else
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToEvaluatePackage
 `bool Function TryToEvaluatePackage()`
 
 Evaluates this actor or spaceship's package
 
 returns FALSE if called on something else
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToKill
 `bool Function TryToKill(ObjectReference akKiller)`
@@ -12102,12 +15139,16 @@ Evaluate if you're able to kill the `akKiller`
 
 Returns true if this was called on an actor or spaceship and was killed.
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToSetGhost
 `bool Function TryToSetGhost(bool bSetGhost = True)`
 
 Sets ghost flag on actor or spaceship
 
 returns FALSE if called on something else
+
+([TOC](#table-of-contents))
 
 ##### Function: TryToSetProtected
 `bool Function TryToSetProtected(bool bSetProtected = True)`
@@ -12116,6 +15157,8 @@ Sets protected flag on actor or spaceship
 
 returns FALSE if called on something else
 
+([TOC](#table-of-contents))
+
 ##### Function: TryToSetEssential
 `bool Function TryToSetEssential(bool bSetEssential = True)`
 
@@ -12123,10 +15166,14 @@ Sets essential flag on actor or spaceship
 
 returns FALSE if called on something else
 
+([TOC](#table-of-contents))
+
 ##### Function: PlaceShipNearMe
 `SpaceshipReference Function PlaceShipNearMe(Form akFormToPlace, int positionVal=0, int distanceVal=0, int facingVal=0, int aiLevelMod = 4, bool abPlayFx = true, bool abForcePersist = false, bool abInitiallyDisabled = false, bool abDeleteWhenAble = true, Alias akAliasToFill = None)`
 
 Convenience function that places a ship near a ref, calculating an offset position based on MoveNear's positionVal, distanceVal, and facingVal values.
+
+([TOC](#table-of-contents))
 
 ##### Function: MoveNear
 `Function MoveNear(ObjectReference akTarget, int positionVal=0, int distanceVal=0, int facingVal=0)`
@@ -12167,6 +15214,8 @@ facingVal, default=
 - 6 = Bottom facing you.
 - 7 = Top facing you.
 
+([TOC](#table-of-contents))
+
 ##### Script: Actor
 `Scriptname Actor extends ObjectReference Native Hidden`
 
@@ -12181,66 +15230,92 @@ Relationship functions use the following values:
 - -3 - Enemy
 - -4 - Archnemesis
 
+([TOC](#table-of-contents))
+
 ###### Property: PathingResult_Success
 `int Property PathingResult_Success = 0 AutoReadOnly`
 
 Constant for PathToReference return codes
+
+([TOC](#table-of-contents))
 
 ###### Property: PathingResult_Failure
 `int Property PathingResult_Failure = 1 AutoReadOnly`
 
 Constant for PathToReference return codes
 
+([TOC](#table-of-contents))
+
 ###### Property: PathingResult_Stopped
 `int Property PathingResult_Stopped = 2 AutoReadOnly`
 
 Constant for PathToReference return codes
+
+([TOC](#table-of-contents))
 
 ###### Property: PathingResult_Cleared
 `int Property PathingResult_Cleared = 3 AutoReadOnly`
 
 Constant for PathToReference return codes
 
+([TOC](#table-of-contents))
+
 ###### Property: PathingResult_Timeout
 `int Property PathingResult_Timeout = 4 AutoReadOnly`
 
 Constant for PathToReference return codes
+
+([TOC](#table-of-contents))
 
 ###### Property: CritStage_None
 `int Property CritStage_None = 0 AutoReadOnly`
 
 Read-only property to essentially make a fake enum for critical stages
 
+([TOC](#table-of-contents))
+
 ###### Property: CritStage_GooStart
 `int Property CritStage_GooStart = 1 AutoReadOnly`
 
 Read-only property to essentially make a fake enum for critical stages
+
+([TOC](#table-of-contents))
 
 ###### Property: CritStage_GooEnd
 `int Property CritStage_GooEnd = 2 AutoReadOnly`
 
 Read-only property to essentially make a fake enum for critical stages
 
+([TOC](#table-of-contents))
+
 ###### Property: CritStage_DisintegrateStart
 `int Property CritStage_DisintegrateStart = 3 AutoReadOnly`
 
 Read-only property to essentially make a fake enum for critical stages
+
+([TOC](#table-of-contents))
 
 ###### Property: CritStage_DisintegrateEnd
 `int Property CritStage_DisintegrateEnd = 4 AutoReadOnly`
 
 Read-only property to essentially make a fake enum for critical stages
 
+([TOC](#table-of-contents))
+
 ###### Property: CritStage_FreezeStart
 `int Property CritStage_FreezeStart = 5 AutoReadOnly`
 
 Read-only property to essentially make a fake enum for critical stages
+
+([TOC](#table-of-contents))
 
 ###### Property: CritStage_FreezeEnd
 `int Property CritStage_FreezeEnd = 6 AutoReadOnly`
 
 Read-only property to essentially make a fake enum for critical stages
 
+
+([TOC](#table-of-contents))
 
 ###### Function: ModFavorPoints
 `Function ModFavorPoints(int iFavorPoints = 1)`
@@ -12249,6 +15324,8 @@ DEPRECATED - use MakePlayerFriend() instead as replacement for ModFavorPoints
 
 if iFavorPoints > 0, will setRelationshipRank to 1 if 0, otherwise, won't do anything
 
+([TOC](#table-of-contents))
+
 ###### Function: ModFavorPointsWithGlobal
 `Function ModFavorPointsWithGlobal(GlobalVariable FavorPointsGlobal)`
 
@@ -12256,125 +15333,175 @@ DEPRECATED
 
 modifies the favor points of the actor by the amount stored in the specified global
 
+([TOC](#table-of-contents))
+
 ###### Function: MakePlayerFriend
 `Function MakePlayerFriend()`
 
 this function will make an actor a friend of the player if allowed
+
+([TOC](#table-of-contents))
 
 ###### Function: AddBountyCrime (Native)
 `Function AddBountyCrime(Form akBountyCrime) native`
 
 Adds a bounty crime to the actor
 
+([TOC](#table-of-contents))
+
 ###### Function: AddPassiveAffinity (Native)
 `Function AddPassiveAffinity(float afAmountToAdd) native`
 
 Adds Affinity to the actor
+
+([TOC](#table-of-contents))
 
 ###### Function: AddPerk (Native)
 `Function AddPerk(Perk akPerk, bool abNotify=false) native`
 
 Adds the specified perk to this actor
 
+([TOC](#table-of-contents))
+
 ###### Function: AllowBleedoutDialogue (Native)
 `Function AllowBleedoutDialogue(bool abCanTalk ) native`
 
 Sets this a essential actors ability to talk when in a bleedout state
+
+([TOC](#table-of-contents))
 
 ###### Function: AllowPCDialogue (Native)
 `Function AllowPCDialogue(bool abTalk) native`
 
 overrides the race flag on an actor and determines if he can talk to the player in dialogue menu
 
+([TOC](#table-of-contents))
+
 ###### Function: AttachAshPile (Native)
 `Function AttachAshPile(Form akAshPileBase = None) native`
 
 Attaches an "ash pile" to this actor, placing it at this actor's location and using the specified base object (or leveled item list) to represent the pile. If None is passed, it will use the default ash pile object
+
+([TOC](#table-of-contents))
 
 ###### Function: AttackOutpostObjects (Native)
 `int Function AttackOutpostObjects(ObjectReference akOutpostBeacon) native`
 
 Have the actor start combat with any destructible object associated with the specified outpost beacon. Returns the number of objects that the actor entered combat with
 
+([TOC](#table-of-contents))
+
 ###### Function: AttemptAnimationSetSwitch (Native)
 `Function AttemptAnimationSetSwitch() native`
 
 Attempt to change the set of animations loaded for this actor.
+
+([TOC](#table-of-contents))
 
 ###### Function: CanFlyHere (Native)
 `bool Function CanFlyHere() native`
 
 Can this actor fly here?
 
+([TOC](#table-of-contents))
+
 ###### Function: ChangeAnimArchetype (Native)
 `bool Function ChangeAnimArchetype(keyword apKeyword = none) native`
 
 Change this actor's anim archetype
+
+([TOC](#table-of-contents))
 
 ###### Function: ChangeAnimFlavor (Native)
 `bool Function ChangeAnimFlavor(keyword apKeyword = none) native`
 
 Change this actor's anim flavor
 
+([TOC](#table-of-contents))
+
 ###### Function: ChangeHeadPart (Native)
 `Function ChangeHeadPart(headpart apHeadPart, bool abRemovePart = false, bool abRemoveExtraParts = false) native`
 
 Change this actor's headpart
+
+([TOC](#table-of-contents))
 
 ###### Function: ClearArrested (Native)
 `Function ClearArrested() native`
 
 Clears this actor's arrested state
 
+([TOC](#table-of-contents))
+
 ###### Function: ClearExpressionOverride (Native)
 `Function ClearExpressionOverride() native`
 
 Clears any expression override on the actor
+
+([TOC](#table-of-contents))
 
 ###### Function: ClearExtraArrows (Native)
 `Function ClearExtraArrows() native`
 
 Clears this actor's extra arrows 3D
 
+([TOC](#table-of-contents))
+
 ###### Function: ClearForcedLandingMarker
 `Function ClearForcedLandingMarker()`
 
 Remove the obligation to use a particular marker when this actor has to land.
+
+([TOC](#table-of-contents))
 
 ###### Function: ClearLookAt (Native)
 `Function ClearLookAt() native`
 
 Clears this actor's look at target
 
+([TOC](#table-of-contents))
+
 ###### Function: Dismount (Native)
 `bool Function Dismount() native`
 
 Initiates a dismount.
+
+([TOC](#table-of-contents))
 
 ###### Function: DispelAllSpells (Native)
 `Function DispelAllSpells() native`
 
 Dispel all spells from this actor
 
+([TOC](#table-of-contents))
+
 ###### Function: DoCombatSpellApply (Native)
 `Function DoCombatSpellApply( Spell akSpell, ObjectReference akTarget ) native`
 
 Apply a spell to a target in combat
+
+([TOC](#table-of-contents))
 
 ###### Function: EnableAI (Native)
 `Function EnableAI(bool abEnable = true, bool abPauseVoice = false) native`
 
 Enables or disable's this actor's AI, pausing their voice mid-line if desired.
 
+([TOC](#table-of-contents))
+
 ###### Function: EndDeferredKill (Native)
 `Function EndDeferredKill() native`
 
 End the Deferred Kill state. This must only be called if StartDeferredKill was called first.
 
+([TOC](#table-of-contents))
+
 ###### Function: EquipItem (Native)
 `Function EquipItem(Form akItem, bool abPreventRemoval = false, bool abSilent = false) native`
 
 Forces this actor to equip the specified item, preventing removal if requested
+
+([TOC](#table-of-contents))
 
 ###### Function: EquipSpell (Native)
 `Function EquipSpell(Spell akSpell, int aiSource) native`
@@ -12384,55 +15511,77 @@ Forces this actor to equip the specified spell. The casting source can be:
 - 1 - Right hand
 - 2 - Other
 
+([TOC](#table-of-contents))
+
 ###### Function: EvaluatePackage (Native)
 `Function EvaluatePackage(bool abResetAI = false) native`
 
 Forces the AI to re-evaluate its package stack
+
+([TOC](#table-of-contents))
 
 ###### Function: GetBribeAmount (Native)
 `int Function GetBribeAmount() native`
 
 Obtains how much it would cost to bribe this actor
 
+([TOC](#table-of-contents))
+
 ###### Function: GetAllCombatTargets (Native)
 `Actor[] Function GetAllCombatTargets() native`
 
 Get all combat targets for this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: GetAllActorsInCombatWithMe (Native)
 `Actor[] Function GetAllActorsInCombatWithMe() native`
 
 Get all combat actors that have me listed as a combat target.
 
+([TOC](#table-of-contents))
+
 ###### Function: GetCrewAssignment (Native)
 `ObjectReference Function GetCrewAssignment() native`
 
 Get actors crew assignment.
+
+([TOC](#table-of-contents))
 
 ###### Function: GetCrimeFaction (Native)
 `Faction Function GetCrimeFaction() native`
 
 Get the faction this actor reports crimes to
 
+([TOC](#table-of-contents))
+
 ###### Function: GetCombatState (Native)
 `int Function GetCombatState() native`
 
 Gets this actor's current combat state
+
+([TOC](#table-of-contents))
 
 ###### Function: GetCombatTarget (Native)
 `Actor Function GetCombatTarget() native`
 
 Gets this actor's current combat target
 
+([TOC](#table-of-contents))
+
 ###### Function: GetCurrentPackage (Native)
 `Package Function GetCurrentPackage() native`
 
 Gets this actor's current AI package
 
+([TOC](#table-of-contents))
+
 ###### Function: GetDialogueTarget (Native)
 `Actor Function GetDialogueTarget() native`
 
 Gets this actor's current dialogue target
+
+([TOC](#table-of-contents))
 
 ###### Function: GetEquippedItemType (Native)
 `int Function GetEquippedItemType(int aiEquipIndex) native`
@@ -12457,6 +15606,8 @@ Return values are:
 - 25 - Shield
 - 26 - Torch
 
+([TOC](#table-of-contents))
+
 ###### Function: GetEquippedWeapon (Native)
 `Weapon Function GetEquippedWeapon(int aiEquipIndex = 0) native`
 
@@ -12464,10 +15615,14 @@ Gets this actor's currently equipped weapon for the specified equip index
 
 Defaults to the actor's first equip index
 
+([TOC](#table-of-contents))
+
 ###### Function: GetEquippedShield (Native)
 `Armor Function GetEquippedShield() native`
 
 Gets this actor's currently equipped shield
+
+([TOC](#table-of-contents))
 
 ###### Function: GetEquippedSpell (Native)
 `Spell Function GetEquippedSpell(int aiSource) native`
@@ -12478,10 +15633,14 @@ Gets the spell currently equipped in the specified source
 - 2 - Other
 - 3 - Instant
 
+([TOC](#table-of-contents))
+
 ###### Function: GetFactionRank (Native)
 `int Function GetFactionRank(Faction akFaction) native`
 
 Obtains this actor's rank with the specified faction - returns -1 if the actor is not a member
+
+([TOC](#table-of-contents))
 
 ###### Function: GetFactionReaction (Native)
 `int Function GetFactionReaction(Actor akOther) native`
@@ -12491,6 +15650,8 @@ Obtains this actor's faction-based reaction to the other actor
 - 1 - Enemy
 - 2 - Ally
 - 3 - Friend
+
+([TOC](#table-of-contents))
 
 ###### Function: GetFlyingState (Native)
 `int Function GetFlyingState() native`
@@ -12502,80 +15663,112 @@ Obtains this actor's current flight state
 - 3 - Hovering
 - 4 - Landing
 
+([TOC](#table-of-contents))
+
 ###### Function: GetFurnitureUsing (Native)
 `ObjectReference Function GetFurnitureUsing() native`
 
 Get the ref this actor is currently interacting with
+
+([TOC](#table-of-contents))
 
 ###### Function: GetForcedLandingMarker (Native)
 `ObjectReference Function GetForcedLandingMarker() native`
 
 Get the ref at which this actor is obliged to land, if one is set (or none, if not).
 
+([TOC](#table-of-contents))
+
 ###### Function: GetGoldAmount (Native)
 `int Function GetGoldAmount() native`
 
 Retrieves the amount of gold this actor has
+
+([TOC](#table-of-contents))
 
 ###### Function: GetGroupFaction (Native)
 `Faction Function GetGroupFaction() native`
 
 Get the group faction for this actor if he has one for group behavior
 
+([TOC](#table-of-contents))
+
 ###### Function: GetHighestRelationshipRank (Native)
 `int Function GetHighestRelationshipRank() native`
 
 Gets this actor's highest relationship rank - returns 0 if they have no relationships
+
+([TOC](#table-of-contents))
 
 ###### Function: GetKiller (Native)
 `Actor Function GetKiller() native`
 
 Returns this actor's killer - or None if this actor is still alive
 
+([TOC](#table-of-contents))
+
 ###### Function: GetLevel (Native)
 `int Function GetLevel() native`
 
 Returns this actor's current level.
+
+([TOC](#table-of-contents))
 
 ###### Function: GetLightLevel (Native)
 `float Function GetLightLevel() native`
 
 Returns this actor's current light level.
 
+([TOC](#table-of-contents))
+
 ###### Function: GetLowestRelationshipRank (Native)
 `int Function GetLowestRelationshipRank() native`
 
 Gets this actor's highest relationship rank - returns 0 if they have no relationships
+
+([TOC](#table-of-contents))
 
 ###### Function: GetLeveledActorBase (Native)
 `ActorBase Function GetLeveledActorBase() native`
 
 Obtains a leveled actor's "fake" base (the one generated by the game when the actor is leveled. This differs from GetBaseObject which will return the editor base object)
 
+([TOC](#table-of-contents))
+
 ###### Function: GetMatchingPlanetActorBase (Native)
 `ActorBase Function GetMatchingPlanetActorBase() native`
 
 Gets the ActorBase from the actor's biome data list, if the actor is of a creature type placed by the biome
+
+([TOC](#table-of-contents))
 
 ###### Function: GetNoBleedoutRecovery (Native)
 `bool Function GetNoBleedoutRecovery() native`
 
 Queries whether this actor has no bleedout recovery flag set.
 
+([TOC](#table-of-contents))
+
 ###### Function: GetPlayerControls (Native)
 `bool Function GetPlayerControls() native`
 
 Queries whether this actor receives player input
+
+([TOC](#table-of-contents))
 
 ###### Function: GetRace (Native)
 `Race Function GetRace() native`
 
 Returns this actor's race
 
+([TOC](#table-of-contents))
+
 ###### Function: GetRelationshipRank (Native)
 `int Function GetRelationshipRank(Actor akOther) native`
 
 Obtains the relationship rank between this actor and another
+
+([TOC](#table-of-contents))
 
 ###### Function: GetSitState (Native)
 `int Function GetSitState() native`
@@ -12587,6 +15780,8 @@ Obtains this actor's sit state, which is one of the following:
 - 3 - Sitting
 - 4 - Sitting, wants to stand
 
+([TOC](#table-of-contents))
+
 ###### Function: GetSleepState (Native)
 `int Function GetSleepState() native`
 
@@ -12596,90 +15791,126 @@ Obtains this actor's sleep state, which is one of the following:
 - 3 - Sleeping
 - 4 - Sleeping, wants to wake
 
+([TOC](#table-of-contents))
+
 ###### Function: GetSpaceship (Native)
 `SpaceshipReference Function GetSpaceship() native`
 
 Obtains the spaceship this actor is piloting, if any
+
+([TOC](#table-of-contents))
 
 ###### Function: HasAssociation (Native)
 `bool Function HasAssociation(AssociationType akAssociation, Actor akOther = None) native`
 
 Checks to see if this actor has the specified association with the other actor - or anyone (if no actor is passed)
 
+([TOC](#table-of-contents))
+
 ###### Function: HasFamilyRelationship (Native)
 `bool Function HasFamilyRelationship(Actor akOther = None) native`
 
 Checks to see if this actor has a family relationship with the other actor - or anyone (if no actor is passed)
+
+([TOC](#table-of-contents))
 
 ###### Function: HasDetectionLOS (Native)
 `bool Function HasDetectionLOS(ObjectReference akOther) native`
 
 Sees if this actor has detection-based line-of-sight to another object. Only the player can check LOS to a non-actor
 
+([TOC](#table-of-contents))
+
 ###### Function: HasMagicEffect (Native)
 `bool Function HasMagicEffect(MagicEffect akEffect) native`
 
 Checks to see if this actor is currently being affected by the given Magic Effect
+
+([TOC](#table-of-contents))
 
 ###### Function: HasMagicEffectWithKeyword (Native)
 `bool Function HasMagicEffectWithKeyword(Keyword akKeyword) native`
 
 Checks to see if this actor is currently being affected by a Magic Effect with the given Keyword
 
+([TOC](#table-of-contents))
+
 ###### Function: HasParentRelationship (Native)
 `bool Function HasParentRelationship(Actor akOther) native`
 
 Checks to see if this actor has a parent relationship with the other actor
+
+([TOC](#table-of-contents))
 
 ###### Function: HasPerk (Native)
 `bool Function HasPerk(Perk akPerk) native`
 
 Checks to see if this actor has the given Perk
 
+([TOC](#table-of-contents))
+
 ###### Function: HasSpell (Native)
 `bool Function HasSpell(Form akForm) native`
 
 Checks to see if this actor has the given Spell
+
+([TOC](#table-of-contents))
 
 ###### Function: IsAIEnabled (Native)
 `bool Function IsAIEnabled() native`
 
 Returns whether this actor's AI is enabled.
 
+([TOC](#table-of-contents))
+
 ###### Function: IsAlarmed (Native)
 `bool Function IsAlarmed() native`
 
 Returns if this actor is alarmed or not
+
+([TOC](#table-of-contents))
 
 ###### Function: IsAlerted (Native)
 `bool Function IsAlerted() native`
 
 Returns if this actor is alerted or not
 
+([TOC](#table-of-contents))
+
 ###### Function: IsAllowedToFly (Native)
 `bool Function IsAllowedToFly() native`
 
 Is this actor allowed to fly?
+
+([TOC](#table-of-contents))
 
 ###### Function: IsArrested (Native)
 `bool Function IsArrested() native`
 
 Is this actor currently arrested?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsArrestingTarget (Native)
 `bool Function IsArrestingTarget() native`
 
 Is this actor currently arresting his target? (Must be a guard and alarmed)
+
+([TOC](#table-of-contents))
 
 ###### Function: IsBeingRidden (Native)
 `bool Function IsBeingRidden() native`
 
 Is the actor being ridden?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsBeingRiddenBy (Native)
 `bool Function IsBeingRiddenBy(Actor akActor) native`
 
 check if akActor is riding this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: IsBleedingOut (Native)
 `int Function IsBleedingOut() native`
@@ -12689,125 +15920,175 @@ Is this actor currently bleeding out?
 - 1 = Bleeding out, will recover
 - 2 = Bleeding out, will not recover
 
+([TOC](#table-of-contents))
+
 ###### Function: IsBribed (Native)
 `bool Function IsBribed() native`
 
 Queries whether this actor has player bribe flag set.
+
+([TOC](#table-of-contents))
 
 ###### Function: IsChild (Native)
 `bool Function IsChild() native`
 
 Is this actor a child?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsCommandedActor (Native)
 `bool Function IsCommandedActor() native`
 
 Is this actor a commanded by another?
+
+([TOC](#table-of-contents))
 
 ###### Function: IsDead (Native)
 `bool Function IsDead() native`
 
 Returns if this actor is dead or not
 
+([TOC](#table-of-contents))
+
 ###### Function: IsDetectedBy (Native)
 `bool Function IsDetectedBy(Actor akOther) native`
 
 Returns if this actor is detected by the other one
+
+([TOC](#table-of-contents))
 
 ###### Function: IsDoingFavor (Native)
 `bool Function IsDoingFavor() native`
 
 Is this actor doing a favor for the player?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsEquipped (Native)
 `bool Function IsEquipped(Form akItem) native`
 
 Returns if the specified object is equipped on this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: IsEssential (Native)
 `bool Function IsEssential() native`
 
 Is this actor essential?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsFlying (Native)
 `bool Function IsFlying() native`
 
 Returns if this actor is flying or not
+
+([TOC](#table-of-contents))
 
 ###### Function: IsGuard (Native)
 `bool Function IsGuard() native`
 
 Returns if this actor is a guard or not
 
+([TOC](#table-of-contents))
+
 ###### Function: IsGhost (Native)
 `bool Function IsGhost() native`
 
 Is this actor flagged as a ghost?
+
+([TOC](#table-of-contents))
 
 ###### Function: IsHostileToActor (Native)
 `bool Function IsHostileToActor(Actor akActor) native`
 
 Is this actor hostile to another actor?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsInCombat (Native)
 `bool Function IsInCombat() native`
 
 Returns if this actor is currently in combat
+
+([TOC](#table-of-contents))
 
 ###### Function: IsInFaction (Native)
 `bool Function IsInFaction(Faction akFaction) native`
 
 Checks to see if this actor is a member of the specified faction
 
+([TOC](#table-of-contents))
+
 ###### Function: IsInIronSights (Native)
 `bool Function IsInIronSights() native`
 
 Returns whether this actor is currently in iron sights.
+
+([TOC](#table-of-contents))
 
 ###### Function: IsInKillMove (Native)
 `bool Function IsInKillMove() native`
 
 Returns if this actor is in a kill move or not
 
+([TOC](#table-of-contents))
+
 ###### Function: IsInScene (Native)
 `bool Function IsInScene() native`
 
 Queries whether this actor is in a scene.
+
+([TOC](#table-of-contents))
 
 ###### Function: IsIntimidated (Native)
 `bool Function IsIntimidated() native`
 
 Queries whether this actor has player intimidated flag set.
 
+([TOC](#table-of-contents))
+
 ###### Function: IsOnMount (Native)
 `bool Function IsOnMount() native`
 
 Is the actor on a mount?
+
+([TOC](#table-of-contents))
 
 ###### Function: IsOverEncumbered (Native)
 `bool Function IsOverEncumbered() native`
 
 Is the actor over-encumbered?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsOwner
 `bool Function IsOwner(ObjectReference akObject)`
 
 does the actor own the specified reference (in any way)
+
+([TOC](#table-of-contents))
 
 ###### Function: IsPlayersLastRiddenHorse (Native)
 `bool Function IsPlayersLastRiddenHorse() native`
 
 Checks to see if this actor the last ridden horse of the player
 
+([TOC](#table-of-contents))
+
 ###### Function: IsPlayerTeammate (Native)
 `bool Function IsPlayerTeammate() native`
 
 Is this actor currently a teammate of the player?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsRunning (Native)
 `bool Function IsRunning() native`
 
 Is this actor currently running?
+
+([TOC](#table-of-contents))
 
 ###### Function: IsSeatOccupied (Native)
 `bool Function IsSeatOccupied(keyword apKeyword) native`
@@ -12816,70 +16097,98 @@ Is the seat that corresponds to the passed in keyword currently occupied?
 
 note: if this is not a mount with multiple seats or apKeyword is not a valid seat, this function will return false
 
+([TOC](#table-of-contents))
+
 ###### Function: IsSneaking (Native)
 `bool Function IsSneaking() native`
 
 Is this actor currently sneaking?
+
+([TOC](#table-of-contents))
 
 ###### Function: IsSprinting (Native)
 `bool Function IsSprinting() native`
 
 Is this actor currently sprinting?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsTalking (Native)
 `bool Function IsTalking() native`
 
 Is this actor talking
+
+([TOC](#table-of-contents))
 
 ###### Function: IsTrespassing (Native)
 `bool Function IsTrespassing() native`
 
 Is this actor trespassing?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsUnconscious (Native)
 `bool Function IsUnconscious() native`
 
 Is this actor unconscious?
+
+([TOC](#table-of-contents))
 
 ###### Function: IsWeaponDrawn (Native)
 `bool Function IsWeaponDrawn() native`
 
 Does this actor have his weapon and/or magic drawn?
 
+([TOC](#table-of-contents))
+
 ###### Function: Kill (Native)
 `Function Kill(Actor akKiller = None) native`
 
 Kills this actor with the killer being the guilty party
+
+([TOC](#table-of-contents))
 
 ###### Function: KillEssential
 `Function KillEssential(Actor akKiller = None)`
 
 Kills this actor even if essential
 
+([TOC](#table-of-contents))
+
 ###### Function: KillSilent (Native)
 `Function KillSilent(Actor akKiller = None) native`
 
 Kills this actor without a kill event with the killer being the guilty party
+
+([TOC](#table-of-contents))
 
 ###### Function: ApplyUnityCharacterData (Native)
 `Function ApplyUnityCharacterData() native`
 
 Apply Unity Character Data to Actor
 
+([TOC](#table-of-contents))
+
 ###### Function: CopyAppearance (Native)
 `Function CopyAppearance(Actor akSourceToCopyFrom) native`
 
 Copy character customization appearance data from a given actor
+
+([TOC](#table-of-contents))
 
 ###### Function: MarkItemAsFavorite (Native)
 `Function MarkItemAsFavorite(Form akItem, int aiSlot=-1) native`
 
 Mark the given item as a favorite.
 
+([TOC](#table-of-contents))
+
 ###### Function: ModFactionRank (Native)
 `Function ModFactionRank(Faction akFaction, int aiMod) native`
 
 Modifies this actor's rank in the faction
+
+([TOC](#table-of-contents))
 
 ###### Function: MoveToFurniture
 `bool Function MoveToFurniture(ObjectReference akTargetFurniture)`
@@ -12890,15 +16199,21 @@ returns the value of SnapIntoInteraction()
 
 Note: might not work in unloaded area
 
+([TOC](#table-of-contents))
+
 ###### Function: MoveToPackageLocation (Native)
 `Function MoveToPackageLocation() native`
 
 Pop this actor to the initial location for a package. Mainly for use on disabled actors, since they would normally start at their editor locations.
 
+([TOC](#table-of-contents))
+
 ###### Function: OpenInventory (Native)
 `Function OpenInventory(bool abForceOpen = false, Form akFilter = None, bool abIncludeOnlyFromFilter = true) native`
 
 Opens this actor's inventory, as if you were pick-pocketing them. Only works on teammates, or anyone if forced.
+
+([TOC](#table-of-contents))
 
 ###### Function: PathToReference (Native)
 `int Function PathToReference(ObjectReference aTarget, float afNormalizedSpeed, float afNormalizedRotationSpeed, float afTargetRadius=-1.0, bool abHardRadius=false) native`
@@ -12913,80 +16228,112 @@ Return values (see above):
 - 2 - Stopped
 - 3 - Cleared
 
+([TOC](#table-of-contents))
+
 ###### Function: PlayIdle (Native)
 `bool Function PlayIdle(Idle akIdle) native`
 
 Send an idle to the actor to load in and play.
+
+([TOC](#table-of-contents))
 
 ###### Function: PlayIdleAction (Native)
 `bool Function PlayIdleAction(Action aAction, ObjectReference aTarget = None) native`
 
 Attempts to run action on actor.
 
+([TOC](#table-of-contents))
+
 ###### Function: PlayIdleWithTarget (Native)
 `bool Function PlayIdleWithTarget(Idle akIdle, ObjectReference akTarget) native`
 
 Send an idle to the actor to play, overriding its target with the specified reference
+
+([TOC](#table-of-contents))
 
 ###### Function: PlaySubGraphAnimation (Native)
 `Function PlaySubGraphAnimation(string asEventName) native`
 
 Send an event to the subgraphs of an actor.
 
+([TOC](#table-of-contents))
+
 ###### Function: RemoveFromFaction (Native)
 `Function RemoveFromFaction(Faction akFaction) native`
 
 Removes this actor from the specified faction
+
+([TOC](#table-of-contents))
 
 ###### Function: RemoveFromAllFactions (Native)
 `Function RemoveFromAllFactions() native`
 
 Removes this actor from all factions
 
+([TOC](#table-of-contents))
+
 ###### Function: RemovePerk (Native)
 `Function RemovePerk(Perk akPerk) native`
 
 Removes the specified perk from this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: RemoveSpell (Native)
 `bool Function RemoveSpell(Spell akSpell) native`
 
 Removes the specified spell from this actor - returns true on success
 
+([TOC](#table-of-contents))
+
 ###### Function: ResetHealthAndLimbs (Native)
 `Function ResetHealthAndLimbs() native`
 
 Resets this actor's health and limb state
+
+([TOC](#table-of-contents))
 
 ###### Function: Resurrect (Native)
 `Function Resurrect() native`
 
 Resurrects this actor
 
+([TOC](#table-of-contents))
+
 ###### Function: SendAssaultAlarm (Native)
 `Function SendAssaultAlarm() native`
 
 Has this actor behave as if assaulted
+
+([TOC](#table-of-contents))
 
 ###### Function: SendSmugglingAlarm (Native)
 `Function SendSmugglingAlarm(Actor akCriminal) native`
 
 Has this actor behave as if they caught another actor smuggling
 
+([TOC](#table-of-contents))
+
 ###### Function: SendTrespassAlarm (Native)
 `Function SendTrespassAlarm(Actor akCriminal) native`
 
 Has this actor behave as if they caught the target trespassing
+
+([TOC](#table-of-contents))
 
 ###### Function: SetAlert (Native)
 `Function SetAlert(bool abAlerted = true) native`
 
 Sets the actor in an alerted state
 
+([TOC](#table-of-contents))
+
 ###### Function: SetAllowFlying (Native)
 `Function SetAllowFlying(bool abAllowed = true, bool abAllowCrash = true, bool abAllowSearch = false) native`
 
 Sets whether this actor is allowed to fly or not - if not, will land the actor
+
+([TOC](#table-of-contents))
 
 ###### Function: SetAlpha (Native)
 `Function SetAlpha(float afTargetAlpha, bool abFade = false) native`
@@ -12995,40 +16342,56 @@ Sets this actor's alpha - with an optional fade to that alpha
 
 The alpha will be clamped between 0 and 1
 
+([TOC](#table-of-contents))
+
 ###### Function: SetAttackActorOnSight (Native)
 `Function SetAttackActorOnSight(bool abAttackOnSight = true) native`
 
 Sets this actor to be attacked by all other actors on sight
+
+([TOC](#table-of-contents))
 
 ###### Function: SetAvoidPlayer (Native)
 `Function SetAvoidPlayer(bool abAvoid = true) native`
 
 Tells pathing to avoid the player (which it already does by default) or not (for use in scenes where the player is meant to be an incorporeal observer).
 
+([TOC](#table-of-contents))
+
 ###### Function: SetCommandState (Native)
 `Function SetCommandState(bool abStartCommandMode ) native`
 
 Sets/Unsets the actor in command mode so that we can order them around.  SetCanDoCommand() needs to have already been called on the actor.
+
+([TOC](#table-of-contents))
 
 ###### Function: SetBribed (Native)
 `Function SetBribed(bool abBribe = true) native`
 
 Flags/unflags this actor as bribed by the player
 
+([TOC](#table-of-contents))
+
 ###### Function: SetCanDoCommand (Native)
 `Function SetCanDoCommand(bool abCanCommand= true) native`
 
 Flags/unflags this actor as can be commanded by the player
+
+([TOC](#table-of-contents))
 
 ###### Function: SetCombatStyle (Native)
 `Function SetCombatStyle(CombatStyle akCombatStyle) native`
 
 Sets the combatstyle for this actor
 
+([TOC](#table-of-contents))
+
 ###### Function: SetCrimeFaction (Native)
 `Function SetCrimeFaction(Faction akFaction) native`
 
 Sets the faction this actor reports crimes to
+
+([TOC](#table-of-contents))
 
 ###### Function: SetCriticalStage (Native)
 `Function SetCriticalStage(int aiStage) native`
@@ -13042,6 +16405,8 @@ Sets this actor's critical stage, which is one of the following (properties also
 - 5 - Freeze start
 - 6 - Freeze end
 
+([TOC](#table-of-contents))
+
 ###### Function: SetDoingFavor (Native)
 `Function SetDoingFavor(bool abDoingFavor = true, bool abWorkShopMode=false) native`
 
@@ -13049,20 +16414,28 @@ Flag this actor as currently doing a favor for the player
 
 Indicate if the actor is in workshop or normal command mode
 
+([TOC](#table-of-contents))
+
 ###### Function: ChangeAnimFaceArchetype (Native)
 `Function ChangeAnimFaceArchetype(keyword apKeyword = none) native`
 
 Change this actor's anim face archetype
+
+([TOC](#table-of-contents))
 
 ###### Function: SetEssential (Native)
 `Function SetEssential(bool abEssential) native`
 
 overrides the Essential status of the actor
 
+([TOC](#table-of-contents))
+
 ###### Function: SetFactionRank (Native)
 `Function SetFactionRank(Faction akFaction, int aiRank) native`
 
 Sets this actor's rank with the specified faction
+
+([TOC](#table-of-contents))
 
 ###### Function: SetForcedLandingMarker (Native)
 `Function SetForcedLandingMarker( ObjectReference aMarker ) native`
@@ -13073,75 +16446,105 @@ params:
 
 `aMarker`:  The ObjectReference to set as this actor's landing marker
 
+([TOC](#table-of-contents))
+
 ###### Function: SetGhost (Native)
 `Function SetGhost(bool abIsGhost = true) native`
 
 Flags/unflags this actor as a ghost
+
+([TOC](#table-of-contents))
 
 ###### Function: SetGroupFaction (Native)
 `Function SetGroupFaction(Faction akFaction) native`
 
 Sets the faction that this actor will use for group behavior
 
+([TOC](#table-of-contents))
+
 ###### Function: SetHasCharGenSkeleton (Native)
 `Function SetHasCharGenSkeleton(bool abCharGen = true) native`
 
 Flags/unflags this actor as requiring a char gen skeleton
+
+([TOC](#table-of-contents))
 
 ###### Function: AddToFaction
 `Function AddToFaction(Faction akFaction)`
 
 Adds this actor to a faction at rank 0 if they aren't already in it
 
+([TOC](#table-of-contents))
+
 ###### Function: SetHeadTracking (Native)
 `Function SetHeadTracking(bool abEnable = true) native`
 
 Turns on/off headtracking on this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: SetIntimidated (Native)
 `Function SetIntimidated(bool abIntimidate = true) native`
 
 Flags/unflags this actor as intimidated by the player
 
+([TOC](#table-of-contents))
+
 ###### Function: SetLookAt (Native)
 `Function SetLookAt(ObjectReference akTarget, bool abPathingLookAt = false) native`
 
 Sets this actor's head tracking target, optionally forcing it as their pathing look-at target
+
+([TOC](#table-of-contents))
 
 ###### Function: SetNoBleedoutRecovery (Native)
 `Function SetNoBleedoutRecovery(bool abAllowed) native`
 
 Set the no bleedout recovery flag on this actor
 
+([TOC](#table-of-contents))
+
 ###### Function: SetNotShowOnStealthMeter (Native)
 `Function SetNotShowOnStealthMeter(bool abNotShow) native`
 
 Sets this actor to not effect the detection level on the stealth meter if he is not hostile to the player
+
+([TOC](#table-of-contents))
 
 ###### Function: SetOutfit (Native)
 `Function SetOutfit( Outfit akOutfit, bool abSleepOutfit = false ) native`
 
 Sets the actors outfit and makes him wear it
 
+([TOC](#table-of-contents))
+
 ###### Function: SetOverrideVoiceType (Native)
 `Function SetOverrideVoiceType( VoiceType akVoiceType ) native`
 
 Sets the actor's override voice type
+
+([TOC](#table-of-contents))
 
 ###### Function: SetOverrideVoiceTypeRandom
 `voicetype Function SetOverrideVoiceTypeRandom(Formlist akVoiceList)`
 
 calls SetOverrideVoiceType with a randomly choice from a formlist of voicetypes and returns the chosen voicetype
 
+([TOC](#table-of-contents))
+
 ###### Function: SetPlayerControls (Native)
 `Function SetPlayerControls(bool abControls) native`
 
 Set/reset whether player input being sent to the actor
 
+([TOC](#table-of-contents))
+
 ###### Function: SetPlayerResistingArrest (Native)
 `Function SetPlayerResistingArrest() native`
 
 Sets the player as resisting arrest from this actor's faction
+
+([TOC](#table-of-contents))
 
 ###### Function: SetPlayerTeammate (Native)
 `Function SetPlayerTeammate(bool abTeammate = true, bool abCanDoFavor=true, bool abGivePlayerXP=false) native`
@@ -13152,10 +16555,14 @@ Sets or clears this actor as a teammate of the player
 
 `abGivePlayerXP` - OPTIONAL default is false the teammate will give the player XP for kills and unlocks
 
+([TOC](#table-of-contents))
+
 ###### Function: SetProtected (Native)
 `Function SetProtected(bool abProtected) native`
 
 overrides the Protected status of the actor
+
+([TOC](#table-of-contents))
 
 ###### Function: SetRace (Native)
 `Function SetRace( Race akRace = None ) native`
@@ -13164,25 +16571,35 @@ Sets the actors race
 
 `akRace` - OPTIONAL (Def=None) New race for this actor. Default, no race, to switch back to the original race.
 
+([TOC](#table-of-contents))
+
 ###### Function: SetRelationshipRank (Native)
 `Function SetRelationshipRank(Actor akOther, int aiRank) native`
 
 Sets the relationship rank between this actor and another (See GetRelationshipRank for the ranks)
+
+([TOC](#table-of-contents))
 
 ###### Function: SetRestrained (Native)
 `bool Function SetRestrained(bool abRestrained = true) native`
 
 Sets this actor as restrained or not - returns false if the state wasn't changed
 
+([TOC](#table-of-contents))
+
 ###### Function: SetSubGraphFloatVariable (Native)
 `Function SetSubGraphFloatVariable(string asVariableName, float afValue) native`
 
 Set a variable on all of an actor's subgraphs
 
+([TOC](#table-of-contents))
+
 ###### Function: SetUnconscious (Native)
 `bool Function SetUnconscious(bool abUnconscious = true) native`
 
 Sets this actor as unconscious or not - returns false if the state wasn't changed
+
+([TOC](#table-of-contents))
 
 ###### Function: SetVehicle (Native)
 `Function SetVehicle( Actor akVehicle ) native`
@@ -13191,6 +16608,8 @@ Attach the actor to a horse or other vehicle.
 
 `akVehicle` is the vehicle ref. To detach the actor from its current vehicle, set `akVehicle` to None (or to the Actor itself).
 
+([TOC](#table-of-contents))
+
 ###### Function: SetWantSprinting (Native)
 `Function SetWantSprinting( bool abWantSprint ) native`
 
@@ -13198,20 +16617,28 @@ Set that the actor would like to sprint when possible (or turn that off).
 
 `abWantSprint` is if we want to sprint currently, false otherwise
 
+([TOC](#table-of-contents))
+
 ###### Function: SheatheWeapon (Native)
 `Function SheatheWeapon() native`
 
 Makes this actor sheathe his weapon
+
+([TOC](#table-of-contents))
 
 ###### Function: ShowBarterMenu (Native)
 `Function ShowBarterMenu() native`
 
 Opens the Barter menu
 
+([TOC](#table-of-contents))
+
 ###### Function: ShowCrewAssign (Native)
 `Function ShowCrewAssign(bool abAssign=true) native`
 
 Opens the crew assignment menu
+
+([TOC](#table-of-contents))
 
 ###### Function: StartCombat (Native)
 `bool Function StartCombat(ObjectReference akTarget, bool abPreferredTarget = false) native`
@@ -13220,60 +16647,84 @@ Starts combat with the target reference - returns true if combat was started
 
 `abPreferredTarget` - OPTIONAL (Def=false) True to set the target as the actor's preferred target
 
+([TOC](#table-of-contents))
+
 ###### Function: StartDeferredKill (Native)
 `Function StartDeferredKill() native`
 
 Start the Deferred Kill state. Be sure to call EndDeferredKill or the actor will be invulnerable.
+
+([TOC](#table-of-contents))
 
 ###### Function: StartVampireFeed (Native)
 `Function StartVampireFeed(Actor akTarget) native`
 
 Starts vampire feed with the target
 
+([TOC](#table-of-contents))
+
 ###### Function: StartFrenzyAttack (Native)
 `Function StartFrenzyAttack(float aChance = 0.1, float aInterval = 0.5) native`
 
 Starts a frenzey attack target selector.
+
+([TOC](#table-of-contents))
 
 ###### Function: StopCombat (Native)
 `Function StopCombat() native`
 
 Removes this actor from combat
 
+([TOC](#table-of-contents))
+
 ###### Function: StopCombatAlarm (Native)
 `Function StopCombatAlarm() native`
 
 Stops all combat and alarms against this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: SwitchToPowerArmor (Native)
 `Function SwitchToPowerArmor(ObjectReference aArmorFurniture) native`
 
 Instantly pop an actor into aArmorFurniture without any animation or repositioning
 
+([TOC](#table-of-contents))
+
 ###### Function: SnapIntoInteraction (Native)
 `bool Function SnapIntoInteraction(ObjectReference akTarget) native`
 
 (near) Instantly snaps an actor into a furniture or onto a mount
+
+([TOC](#table-of-contents))
 
 ###### Function: TrapSoul (Native)
 `bool Function TrapSoul(Actor akTarget) native`
 
 Returns whether the actor can trap the soul of the given actor.
 
+([TOC](#table-of-contents))
+
 ###### Function: UnequipAll (Native)
 `Function UnequipAll() native`
 
 Unequips the all items from this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: UnequipItem (Native)
 `Function UnequipItem(Form akItem, bool abPreventEquip = false, bool abSilent = false) native`
 
 Unequips the specified item from this actor
 
+([TOC](#table-of-contents))
+
 ###### Function: UnequipItemSlot (Native)
 `Function UnequipItemSlot(int aiSlot) native`
 
 Unequips the all items in this slot for the actor
+
+([TOC](#table-of-contents))
 
 ###### Function: UnequipSpell (Native)
 `Function UnequipSpell(Spell akSpell, int aiSource) native`
@@ -13283,30 +16734,42 @@ Forces this actor to unequip the specified spell. The casting source can be:
 - 1 - Right hand
 - 2 - Other
 
+([TOC](#table-of-contents))
+
 ###### Function: UnLockOwnedDoorsInCell (Native)
 `Function UnLockOwnedDoorsInCell() native`
 
 This actor will unlock all the doors that he qualifies for ownership in his current parentcell
+
+([TOC](#table-of-contents))
 
 ###### Function: WillIntimidateSucceed (Native)
 `bool Function WillIntimidateSucceed() native`
 
 Returns whether intimidate will succeed against this actor or not
 
+([TOC](#table-of-contents))
+
 ###### Function: WornCoversBipedSlot (Native)
 `bool Function WornCoversBipedSlot(int aiSlot) native`
 
 Returns whether anything the actor is wearing covers this biped slot
+
+([TOC](#table-of-contents))
 
 ###### Function: WornHasKeyword (Native)
 `bool Function WornHasKeyword(Keyword akKeyword) native`
 
 Returns whether anything the actor is wearing has the specified keyword
 
+([TOC](#table-of-contents))
+
 ###### Function: WouldBeStealing (Native)
 `bool Function WouldBeStealing(ObjectReference akObject) native`
 
 Returns if actor is stealing taking a ref
+
+([TOC](#table-of-contents))
 
 ###### Function: WouldRefuseCommand (Native)
 `int Function WouldRefuseCommand(ObjectReference akObject) native`
@@ -13319,35 +16782,49 @@ Obtains the ability to do a command on ref for player
 
 Returns if actor can do command on ref for player
 
+([TOC](#table-of-contents))
+
 ###### Function: StartSneaking (Native)
 `Function StartSneaking() native`
 
 Makes this actor start sneaking
+
+([TOC](#table-of-contents))
 
 ###### Function: DrawWeapon (Native)
 `Function DrawWeapon() native`
 
 Makes this actor draw his weapon
 
+([TOC](#table-of-contents))
+
 ###### Function: DogPlaceInMouth (Native)
 `Function DogPlaceInMouth( Form akItem ) native`
 
 Add this object to the dog's mouth
+
+([TOC](#table-of-contents))
 
 ###### Function: DogDropItems (Native)
 `Function DogDropItems( ) native`
 
 Drop the dog's items in the world
 
+([TOC](#table-of-contents))
+
 ###### Event: OnActorActivatedRef
 `Event OnActorActivatedRef(ObjectReference akActivatedRef)`
 
 Event received when this actor activates a ref
 
+([TOC](#table-of-contents))
+
 ###### Event: OnAffinityEvent
 `Event OnAffinityEvent(AffinityEvent akAffinityEvent, ActorValue akActorValue, GlobalVariable akReactionValue, ObjectReference akTarget)`
 
 Event received when affinity event is run
+
+([TOC](#table-of-contents))
 
 ###### Event: OnCombatStateChanged
 `Event OnCombatStateChanged(ObjectReference akTarget, int aeCombatState)`
@@ -13359,15 +16836,21 @@ State is as follows:
 - 1 - in combat
 - 2 - searching
 
+([TOC](#table-of-contents))
+
 ###### Event: OnCombatListAdded
 `Event OnCombatListAdded(Actor akTarget)`
 
 Event that is triggered when this actor adds another actor to its combat list.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnCombatListRemoved
 `Event OnCombatListRemoved(Actor akTarget)`
 
 Event that is triggered when this actor removes another actor from its combat list.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnCommandModeCompleteCommand
 `Event OnCommandModeCompleteCommand(int aeCommandType, ObjectReference akTarget)`
@@ -13389,15 +16872,21 @@ Type is as follows:
 - 11 - Ride
 - 12 - Enter
 
+([TOC](#table-of-contents))
+
 ###### Event: OnCommandModeEnter
 `Event OnCommandModeEnter()`
 
 Event received when the player begins commanding this actor.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnCommandModeExit
 `Event OnCommandModeExit()`
 
 Event received when the player ends commanding this actor.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnCommandModeGiveCommand
 `Event OnCommandModeGiveCommand(int aeCommandType, ObjectReference akTarget)`
@@ -13419,20 +16908,28 @@ Type is as follows:
 - 11 - Ride
 - 12 - Enter
 
+([TOC](#table-of-contents))
+
 ###### Event: OnCompanionDismiss
 `Event OnCompanionDismiss()`
 
 Received when player dismisses teammate companion
+
+([TOC](#table-of-contents))
 
 ###### Event: OnConsciousnessStateChanged
 `Event OnConsciousnessStateChanged( bool abUnconscious )`
 
 Event that is triggered when this actor's consciousness state changes
 
+([TOC](#table-of-contents))
+
 ###### Event: OnCripple
 `Event OnCripple(ActorValue akActorValue, bool abCrippled)`
 
 Recieved immeadiately after a limb has become crippled or uncrippled.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnDeferredKill
 `Event OnDeferredKill(Actor akKiller)`
@@ -13441,10 +16938,14 @@ Event that is triggered when this actor gets a deferred kill added
 
 (they were in deferred kill mode and got "killed")
 
+([TOC](#table-of-contents))
+
 ###### Event: OnDeath
 `Event OnDeath(ObjectReference akKiller)`
 
 Event that is triggered when this actor finishes dying
+
+([TOC](#table-of-contents))
 
 ###### Event: OnDifficultyChanged
 `Event OnDifficultyChanged(int aOldDifficulty, int aNewDifficulty)`
@@ -13459,65 +16960,91 @@ Type is as follows:
 - 4 - Very Hard
 - 5 - Survival
 
+([TOC](#table-of-contents))
+
 ###### Event: OnDying
 `Event OnDying(ObjectReference akKiller)`
 
 Event that is triggered when this actor begins to die
+
+([TOC](#table-of-contents))
 
 ###### Event: OnUnconscious
 `Event OnUnconscious(ObjectReference akAttacker)`
 
 Event that is triggered when an actor has been "killed" with EM weapons (the actor is still alive)
 
+([TOC](#table-of-contents))
+
 ###### Event: OnEnterBleedout
 `Event OnEnterBleedout()`
 
 Event received when an actor enters bleedout.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnEnterOutpostBeaconMode
 `Event OnEnterOutpostBeaconMode()`
 
 Event received when the player enters Outpost Beacon placement mode.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnEnterShipInterior
 `Event OnEnterShipInterior(ObjectReference akShip)`
 
 Event received when an actor enters a ship interior cell
+
+([TOC](#table-of-contents))
 
 ###### Event: OnEnterSneaking
 `Event OnEnterSneaking()`
 
 Event received when an actor enters sneaking.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnEscortWaitStart
 `Event OnEscortWaitStart()`
 
 Event received when this actor is in an Escort procedure and begins waiting for the escorted actor to catch up.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnEscortWaitStop
 `Event OnEscortWaitStop()`
 
 Event received when this actor is in an Escort procedure and stops waiting because the escorted actor has caught up.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnExitShipInterior
 `Event OnExitShipInterior(ObjectReference akShip)`
 
 Event received when an actor exits a ship interior cell
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerFollowerWarp
 `Event OnPlayerFollowerWarp(ObjectReference akFollower)`
 
 Event received when a player follower is warped
 
+([TOC](#table-of-contents))
+
 ###### Event: OnGetUp
 `Event OnGetUp(ObjectReference akFurniture)`
 
 Event that is triggered when this actor leaves the furniture
 
+([TOC](#table-of-contents))
+
 ###### Event: OnHomeShipSet
 `Event OnHomeShipSet(SpaceshipReference akShip, SpaceshipReference akPrevious)`
 
 Event that is triggered when the actors home ship is set.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerFailedPlotRoute
 `Event OnPlayerFailedPlotRoute(int aeFailedPlotReason)`
@@ -13530,65 +17057,91 @@ Type is as follows:
 - 2 - Out of Range
 - 3 - Unexplored System
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerModifiedShip
 `Event OnPlayerModifiedShip(SpaceshipReference akShip)`
 
 Event that is triggered when an actor modifies a ship
+
+([TOC](#table-of-contents))
 
 ###### Event: OnItemEquipped
 `Event OnItemEquipped(Form akBaseObject, ObjectReference akReference)`
 
 Event received when this actor equips something - akReference may be None if object is not persistent
 
+([TOC](#table-of-contents))
+
 ###### Event: OnItemUnequipped
 `Event OnItemUnequipped(Form akBaseObject, ObjectReference akReference)`
 
 Event received when this actor unequips something - akReference may be None if object is not persistent
+
+([TOC](#table-of-contents))
 
 ###### Event: OnKill
 `Event OnKill(ObjectReference akVictim)`
 
 Event that is triggered when this actor kills another
 
+([TOC](#table-of-contents))
+
 ###### Event: OnLocationChange
 `Event OnLocationChange(Location akOldLoc, Location akNewLoc)`
 
 Event that is triggered when this actor changes from one location to another
+
+([TOC](#table-of-contents))
 
 ###### Event: OnRecoverFromBleedout
 `Event OnRecoverFromBleedout()`
 
 Event received when an actor exits bleedout.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPackageChange
 `Event OnPackageChange(Package akOldPackage)`
 
 Event received when this actor's package changes
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPackageEnd
 `Event OnPackageEnd(Package akOldPackage)`
 
 Event received when this actor's package ends
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPackageStart
 `Event OnPackageStart(Package akNewPackage)`
 
 Event received when this actor starts a new package
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPartialCripple
 `Event OnPartialCripple(ActorValue akActorValue, bool abCrippled)`
 
 Received immediately after the limb of a robot (or other actor whose race allows sub-segment damage) has become (or ceased to be) partially crippled.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPickLock
 `Event OnPickLock(ObjectReference akLockedRef, bool abCrime, bool abSucceeded, TerminalMenu akLockedTerminalMenu, int aiTerminalMenuItem)`
 
 Event received when an actor picks a lock
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPickpocketFailed
 `Event OnPickpocketFailed()`
 
 Received when the player fails to pickpocket this actor
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerItemAdded
 `Event OnPlayerItemAdded(Form akBaseObject, ObjectReference akOwner, ObjectReference akSourceContainer, int aeAcquireType)`
@@ -13604,150 +17157,210 @@ Received when the player gains an item in their inventory
 - 5: Container
 - 6: Dead body
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerCompleteResearch
 `Event OnPlayerCompleteResearch(ObjectReference akBench, Location akLocation, ResearchProject akProject)`
 
 Received when player completes research
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerCraftItem
 `Event OnPlayerCraftItem(ObjectReference akBench, Location akLocation, Form akCreatedItem)`
 
 Received when player crafts an item
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerCreateRobot
 `Event OnPlayerCreateRobot(Actor akNewRobot)`
 
 Received when player creates a new robot
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerEnterVertibird
 `Event OnPlayerEnterVertibird(ObjectReference akVertibird)`
 
 Received when player enters vertibird
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerFallLongDistance
 `Event OnPlayerFallLongDistance(float afDamage)`
 
 Received when player takes fall damage
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerFireWeapon
 `Event OnPlayerFireWeapon(Form akBaseObject)`
 
 Received when player fires a weapon out of combat and based on timer
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerHealTeammate
 `Event OnPlayerHealTeammate(Actor akTeammate)`
 
 Received when player heals his teammate
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerLoadGame
 `Event OnPlayerLoadGame()`
 
 Received immediately after the player has loaded a save game. A good time to check for additional content.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerLoiteringBegin
 `Event OnPlayerLoiteringBegin()`
 
 Received when player starts loitering
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerLoiteringEnd
 `Event OnPlayerLoiteringEnd()`
 
 Received when player stops loitering
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerModArmorWeapon
 `Event OnPlayerModArmorWeapon(Form akBaseObject, ObjectMod akModBaseObject)`
 
 Received when player mods a weapon or armor in the menu.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerModRobot
 `Event OnPlayerModRobot(Actor akRobot, ObjectMod akModBaseObject)`
 
 Received when the player mods a robot
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerSwimming
 `Event OnPlayerSwimming()`
 
 Received when player starts swimming
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerUseWorkBench
 `Event OnPlayerUseWorkBench(ObjectReference akWorkBench)`
 
 Received when player uses a workbench
 
+([TOC](#table-of-contents))
+
 ###### Event: OnRaceSwitchComplete
 `Event OnRaceSwitchComplete()`
 
 Event received when this actor finishes changing its race
+
+([TOC](#table-of-contents))
 
 ###### Event: OnSit
 `Event OnSit(ObjectReference akFurniture)`
 
 Event that is triggered when this actor sits in the furniture
 
+([TOC](#table-of-contents))
+
 ###### Event: OnSpeechChallengeAvailable
 `Event OnSpeechChallengeAvailable(ObjectReference akSpeaker)`
 
 Received when player gets a speech challenge in dialogue
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerPlanetSurveyComplete
 `Event OnPlayerPlanetSurveyComplete(Planet akPlanet)`
 
 Received when player completely surveyed a planet
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerScannedObject
 `Event OnPlayerScannedObject(ObjectReference akScannedRef)`
 
 Received by the player when they scan an object
+
+([TOC](#table-of-contents))
 
 ###### Event: OnOutpostPlaced
 `Event OnOutpostPlaced(ObjectReference akOutpostBeacon)`
 
 Received when player placed an outpost beacon
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerArrested
 `Event OnPlayerArrested(ObjectReference akGuard, Location akLocation, int aeCrimeType )`
 
 Event that is triggered when the player is arrested.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerAssaultActor
 `Event OnPlayerAssaultActor(ObjectReference akVictim, Location akLocation, bool aeCrime )`
 
 Event that is triggered when the player assaults someone.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerCrimeGold
 `Event OnPlayerCrimeGold(ObjectReference akVictim, Form akFaction, int aeCrimeGold, int aeCrimeType )`
 
 Event that is triggered when the player gets crimegold .
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerJail
 `Event OnPlayerJail(ObjectReference akGuard, Form akFaction,  Location akLocation,int aeCrimeGold)`
 
 Event that is triggered when the player goes to jail.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerPayFine
 `Event OnPlayerPayFine(ObjectReference akGuard, Form akFaction, int aeCrimeGold)`
 
 Event that is triggered when the player pays fine.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerMurderActor
 `Event OnPlayerMurderActor(ObjectReference akVictim, Location akLocation, bool aeCrime )`
 
 Event that is triggered when the player murders someone.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerTrespass
 `Event OnPlayerTrespass(ObjectReference akVictim, Location akLocation,bool aeCrime)`
 
 Event that is triggered when the player trespassing.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnPlayerBuyShip
 `Event OnPlayerBuyShip(SpaceshipReference akShip)`
 
 Event that is triggered when the player buys a ship
 
+([TOC](#table-of-contents))
+
 ###### Event: OnPlayerSellShip
 `Event OnPlayerSellShip(SpaceshipReference akShip)`
 
 Event that is triggered when the player sells a ship
+
+([TOC](#table-of-contents))
 
 ###### Function: ForceMovementDirection
 `Function ForceMovementDirection(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0) native debugOnly`
@@ -13757,6 +17370,8 @@ Event that is triggered when the player sells a ship
 Forces the movement direction on the actor
 
 `afXAngle`, `afYAngle` and `afZAngle` are in degrees
+
+([TOC](#table-of-contents))
 
 ###### Function: ForceMovementSpeed
 `Function ForceMovementSpeed(float afSpeedMult) native debugOnly`
@@ -13770,6 +17385,8 @@ Forces the movement speed on the actor
 - 1 -> 2 Scales between Walk speed and Run Speed
 - 2 and above is a multiplier of the run speed (less 1.0 since Run is 2.0)
 
+([TOC](#table-of-contents))
+
 ###### Function: ForceMovementRotationSpeed
 `Function ForceMovementRotationSpeed(float afXMult = 0.0, float afYMult = 0.0, float afZMult = 0.0) native debugOnly`
 
@@ -13782,6 +17399,8 @@ Each component of the rotation speed is a multiplier following these rules:
 - 1 -> 2 Scales between Walk speed and Run Speed
 - 2 and above is a multiplier of the run speed (less 1.0 since Run is 2.0)
 
+([TOC](#table-of-contents))
+
 ###### Function: ForceMovementDirectionRamp
 `Function ForceMovementDirectionRamp(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0, float afRampTime = 0.1) native debugOnly`
 
@@ -13792,6 +17411,8 @@ Ramps the movement direction on the actor to the passed in value over the passed
 `afXAngle`, `afYAngle`, and `afZAngle` are in degrees
 
 `afRampTime` is in seconds
+
+([TOC](#table-of-contents))
 
 ###### Function: ForceMovementSpeedRamp
 `Function ForceMovementSpeedRamp(float afSpeedMult, float afRampTime = 0.1) native debugOnly`
@@ -13807,6 +17428,8 @@ Ramps the movement speed on the actor to the passed in value over the passed in 
 
 `afRampTime` is in seconds
 
+([TOC](#table-of-contents))
+
 ###### Function: ForceMovementRotationSpeedRamp
 `Function ForceMovementRotationSpeedRamp(float afXMult = 0.0, float afYMult = 0.0, float afZMult = 0.0, float afRampTime = 0.1) native debugOnly`
 
@@ -13821,6 +17444,8 @@ Each component of the rotation speed is a multiplier following these rules:
 
 `afRampTime` is in seconds
 
+([TOC](#table-of-contents))
+
 ###### Function: ForceTargetDirection
 `Function ForceTargetDirection(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0) native debugOnly`
 
@@ -13829,6 +17454,8 @@ Each component of the rotation speed is a multiplier following these rules:
 Sets the target movement direction on the actor
 
 afXAngle, afYAngle and afZAngle are in degrees
+
+([TOC](#table-of-contents))
 
 ###### Function: ForceTargetSpeed
 `Function ForceTargetSpeed(float afSpeed) native debugOnly`
@@ -13842,6 +17469,8 @@ Sets the target movement speed on the actor
 - 1 -> 2 Scales between Walk speed and Run Speed
 - 2 and above is a multiplier of the run speed (less 1.0 since Run is 2.0)
 
+([TOC](#table-of-contents))
+
 ###### Function: ForceTargetAngle
 `Function ForceTargetAngle(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0) native debugOnly`
 
@@ -13851,12 +17480,16 @@ Sets the target facing angle on the actor
 
 afXAngle, afYAngle and afZAngle are in degrees
 
+([TOC](#table-of-contents))
+
 ###### Function: ClearForcedMovement
 `Function ClearForcedMovement() native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
 
 Clears any forced movement on the actor and return it to its standard state
+
+([TOC](#table-of-contents))
 
 ###### Function: CanMoveVertical
 `bool Function CanMoveVertical() native debugOnly`
@@ -13865,12 +17498,16 @@ Clears any forced movement on the actor and return it to its standard state
 
 Check to see if the actor can move vertically.
 
+([TOC](#table-of-contents))
+
 ###### Function: CanStrafe
 `bool Function CanStrafe() native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
 
 Check to see if the actor can strafe side to side.
+
+([TOC](#table-of-contents))
 
 ###### Function: GetActorInDialogueWithRobot
 `Actor Function GetActorInDialogueWithRobot() native debugOnly`
@@ -13879,8 +17516,12 @@ Check to see if the actor can strafe side to side.
 
 Check all possible dialogue targets for the actor the robot is speaking with, including the current scene's last target/speaker. Used by RobotQuestRunner for debugging purposes.
 
+([TOC](#table-of-contents))
+
 ##### Script: SpaceshipReference
 `Scriptname SpaceshipReference extends ObjectReference Native Hidden`
+
+([TOC](#table-of-contents))
 
 ###### Event: OnCombatStateChanged
 `Event OnCombatStateChanged(ObjectReference akTarget, int aeCombatState)`
@@ -13892,140 +17533,196 @@ State is as follows:
 - 1 - in combat
 - 2 - searching
 
+([TOC](#table-of-contents))
+
 ###### Event: OnSpaceshipCombatListAdded
 `Event OnSpaceshipCombatListAdded(SpaceshipReference akTarget)`
 
 Event that is triggered when this ship's pilot adds another ship's pilot to its combat list.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnSpaceshipCombatListRemoved
 `Event OnSpaceshipCombatListRemoved(SpaceshipReference akTarget)`
 
 Event that is triggered when this ship's pilot removes another ship's pilot from its combat list.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnEnterBleedout
 `Event OnEnterBleedout()`
 
 Event received when a ship enters the essential down state.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnEscortWaitStart
 `Event OnEscortWaitStart()`
 
 Event received when this spaceship is in an Escort procedure and begins waiting for the escorted spaceship to catch up.
 
+([TOC](#table-of-contents))
+
 ###### Event: OnEscortWaitStop
 `Event OnEscortWaitStop()`
 
 Event received when this spaceship is in an Escort procedure and stops waiting because the escorted spaceship has caught up.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnLocationChange
 `Event OnLocationChange(Location akOldLoc, Location akNewLoc)`
 
 Event that is triggered when this spaceship changes from one location to another
 
+([TOC](#table-of-contents))
+
 ###### Event: OnRecoverFromBleedout
 `Event OnRecoverFromBleedout()`
 
 Event received when a ship exits the essential down state.
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipDock
 `Event OnShipDock(bool abComplete, SpaceshipReference akDocking, SpaceshipReference akParent)`
 
 Event received when a ship initiates and completes docking with a parent
 
+([TOC](#table-of-contents))
+
 ###### Event: OnShipFarTravel
 `Event OnShipFarTravel(Location aDepartureLocation, Location aArrivalLocation, int aState)`
 
 Event received when a ship begins or ends far travel - State { Departure = 0, Arrival = 1 }
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipGravJump
 `Event OnShipGravJump(Location aDestination, int aState)`
 
 Event received when a ship grav jump event occurs - State { Initiated = 0, AnimStarted = 1, Completed = 2, Failed = 3 }
 
+([TOC](#table-of-contents))
+
 ###### Event: OnShipLanding
 `Event OnShipLanding(bool abComplete)`
 
 Event received when a ship initiates or completes landing
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipRampDown
 `Event OnShipRampDown()`
 
 Event received when a ship's landing ramp has lowered all the way and connected to the surrounding navmesh
 
+([TOC](#table-of-contents))
+
 ###### Event: OnShipRefueled
 `Event OnShipRefueled(int aFuelAdded)`
 
 Event that is triggered when fuel has been added to this spaceship
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipScan
 `Event OnShipScan(Location aPlanet, ObjectReference[] aMarkersArray)`
 
 Event that is triggered when the player scans a planet with this spaceship
 
+([TOC](#table-of-contents))
+
 ###### Event: OnShipSystemPowerChange
 `Event OnShipSystemPowerChange(ActorValue akSystem, bool abAddPower, bool abDamagedRelated)`
 
 Event received when a ship system adds or removes power
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipSystemDamaged
 `Event OnShipSystemDamaged(ActorValue akSystem, int aBlocksLost, bool aElectromagneticDamage, bool aFullyDamaged)`
 
 Event that is triggered when one of this spaceship's systems loses a power block due to damage
 
+([TOC](#table-of-contents))
+
 ###### Event: OnShipSystemRepaired
 `Event OnShipSystemRepaired(ActorValue akSystem, int aBlocksGained, bool aElectromagneticDamage)`
 
 Event that is triggered when one of this spaceship's systems gains a power block due to being repaired
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipTakeOff
 `Event OnShipTakeOff(bool abComplete)`
 
 Event received when a ship initiates or completes takeoff
 
+([TOC](#table-of-contents))
+
 ###### Event: OnDeath
 `Event OnDeath(ObjectReference akKiller)`
 
 Event that is triggered when a spaceship dies
+
+([TOC](#table-of-contents))
 
 ###### Event: OnDying
 `Event OnDying(ObjectReference akKiller)`
 
 Event that is triggered when a spaceship is dying
 
+([TOC](#table-of-contents))
+
 ###### Event: OnKill
 `Event OnKill(ObjectReference akVictim)`
 
 Event that is triggered when a spaceship kills another spaceship
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipUndock
 `Event OnShipUndock(bool abComplete, SpaceshipReference akUndocking, SpaceshipReference akParent)`
 
 Event received when a ship initiates or completes undocking with a parent
 
+([TOC](#table-of-contents))
+
 ###### Event: OnShipBought
 `Event OnShipBought()`
 
 Event this is triggered when a ship is bought
+
+([TOC](#table-of-contents))
 
 ###### Event: OnShipSold
 `Event OnShipSold()`
 
 Event this is triggered when a ship is sold
 
+([TOC](#table-of-contents))
+
 ###### Function: AddPerk (Native)
 `Function AddPerk(Perk akPerk, bool abNotify=false) native`
 
 Adds the specified perk to this actor
+
+([TOC](#table-of-contents))
 
 ###### Function: AddToFaction
 `Function AddToFaction(Faction akFaction)`
 
 Adds this spaceship to a faction at rank 0 if they aren't already in it
 
+([TOC](#table-of-contents))
+
 ###### Function: CanLandAtMarker (Native)
 `bool Function CanLandAtMarker(ObjectReference akLandingMarker) native`
 
 Tests if the spaceship is allowed to land at the given marker based on the maximum allowed ship size.
+
+([TOC](#table-of-contents))
 
 ###### Function: CheckContrabandStatus (Native)
 `int Function CheckContrabandStatus(bool abCheckWholeShip = true) native`
@@ -14035,25 +17732,35 @@ Retrieves the ships contraband status. (Only checks ships cargo if abCheckWholeS
 - 0 - At shielded inventory limit
 - 1 - Above shielded inventory limit
 
+([TOC](#table-of-contents))
+
 ###### Function: DisableWithGravJump (Native)
 `Function DisableWithGravJump() native`
 
 disable this spaceship with grav jump FX
+
+([TOC](#table-of-contents))
 
 ###### Function: DisableWithGravJumpNoWait (Native)
 `Function DisableWithGravJumpNoWait() native`
 
 disable this spaceship with grav jump FX. Does NOT wait for the FX to finish
 
+([TOC](#table-of-contents))
+
 ###### Function: DisableWithTakeOffOrLanding (Native)
 `Function DisableWithTakeOffOrLanding() native`
 
 disable this spaceship after playing a takeoff or landing animation (whichever is appropriate)
 
+([TOC](#table-of-contents))
+
 ###### Function: DisableWithTakeOffOrLandingNoWait (Native)
 `Function DisableWithTakeOffOrLandingNoWait() native`
 
 disable this spaceship after playing a takeoff or landing animation (whichever is appropriate). Does NOT wait for the animation to complete
+
+([TOC](#table-of-contents))
 
 ###### Function: EnablePartRepair (Native)
 `Function EnablePartRepair(ActorValue aSystemHealth, bool abEnable = true) native`
@@ -14064,75 +17771,105 @@ If no part is specified, all the parts will be affected
 
 pass true to enable repairing the part(s), false to disable it
 
+([TOC](#table-of-contents))
+
 ###### Function: EvaluatePackage (Native)
 `Function EvaluatePackage(bool abResetAI = false) native`
 
 evaluate this spaceships packages.
+
+([TOC](#table-of-contents))
 
 ###### Function: EnableAI (Native)
 `Function EnableAI(bool abEnable = true, bool abPauseVoice = false) native`
 
 enable or disable the AI for this ship
 
+([TOC](#table-of-contents))
+
 ###### Function: EnableWithGravJump (Native)
 `bool Function EnableWithGravJump() native`
 
 enable this spaceship with grav jump FX
+
+([TOC](#table-of-contents))
 
 ###### Function: EnableWithGravJumpNoWait (Native)
 `bool Function EnableWithGravJumpNoWait() native`
 
 enable this spaceship with grav jump FX - does not wait for 3d to load
 
+([TOC](#table-of-contents))
+
 ###### Function: EnableWithLanding (Native)
 `bool Function EnableWithLanding() native`
 
 enable this spaceship and land it at its currently linked landing marker
+
+([TOC](#table-of-contents))
 
 ###### Function: EnableWithLandingNoWait (Native)
 `bool Function EnableWithLandingNoWait() native`
 
 enable this spaceship and land it at its currently linked landing marker. Does not wait for the animation to complete or the 3d to load
 
+([TOC](#table-of-contents))
+
 ###### Function: GetAllCombatTargets (Native)
 `SpaceshipReference[] Function GetAllCombatTargets() native`
 
 gets all the combat targets for this spaceship
+
+([TOC](#table-of-contents))
 
 ###### Function: GetCombatTarget (Native)
 `SpaceshipReference Function GetCombatTarget() native`
 
 gets the current combat target
 
+([TOC](#table-of-contents))
+
 ###### Function: GetContrabandWeight (Native)
 `float Function GetContrabandWeight(bool abCheckWholeShip = true) native`
 
 Retrieves the ships contraband weight. (Only checks ships cargo if abCheckWholeShip is false)
+
+([TOC](#table-of-contents))
 
 ###### Function: GetCrimeFaction (Native)
 `Faction Function GetCrimeFaction() native`
 
 Get the faction this ship reports crimes to
 
+([TOC](#table-of-contents))
+
 ###### Function: GetCurrentPackage (Native)
 `Package Function GetCurrentPackage() native`
 
 Gets this spaceships's current AI package
+
+([TOC](#table-of-contents))
 
 ###### Function: GetExteriorLoadDoors (Native)
 `ObjectReference[] Function GetExteriorLoadDoors() native`
 
 Gets all exterior references for this spaceship which are load doors
 
+([TOC](#table-of-contents))
+
 ###### Function: GetExteriorRefs (Native)
 `ObjectReference[] Function GetExteriorRefs(keyword apKeyword) native`
 
 Gets this spaceship's exterior references filtered by the given keyword
 
+([TOC](#table-of-contents))
+
 ###### Function: GetFactionRank (Native)
 `int Function GetFactionRank(Faction akFaction) native`
 
 Obtains this spaceship's rank with the specified faction - returns -1 if the spaceship is not a member
+
+([TOC](#table-of-contents))
 
 ###### Function: GetActorFactionReaction (Native)
 `int Function GetActorFactionReaction(Actor akOtherActor) native`
@@ -14143,10 +17880,14 @@ returns the faction reaction to the other actor
 - 2 - Ally
 - 3 - Friend
 
+([TOC](#table-of-contents))
+
 ###### Function: GetDockedShips (Native)
 `SpaceshipReference[] Function GetDockedShips() native`
 
 Retrieve all the spaceships currently docked with this spaceship
+
+([TOC](#table-of-contents))
 
 ###### Function: GetFactionReaction (Native)
 `int Function GetFactionReaction(SpaceshipReference akOther) native`
@@ -14157,35 +17898,49 @@ returns the faction reaction to the other spaceship
 - 2 - Ally
 - 3 - Friend
 
+([TOC](#table-of-contents))
+
 ###### Function: GetFirstDockedShip (Native)
 `SpaceshipReference Function GetFirstDockedShip() native`
 
 Retrieve the first spaceship docked with this spaceship, if any
+
+([TOC](#table-of-contents))
 
 ###### Function: GetKiller (Native)
 `ObjectReference Function GetKiller() native`
 
 get this ship's killer
 
+([TOC](#table-of-contents))
+
 ###### Function: GetLandingRamps (Native)
 `ObjectReference[] Function GetLandingRamps() native`
 
 Gets all exterior references for this spaceship which are ramps
+
+([TOC](#table-of-contents))
 
 ###### Function: GetLevel (Native)
 `int Function GetLevel() native`
 
 get the level of this spaceship
 
+([TOC](#table-of-contents))
+
 ###### Function: GetLeveledSpaceshipBase (Native)
 `SpaceshipBase Function GetLeveledSpaceshipBase() native`
 
 get the base object of this spaceship, either the created one for a leveled ship or the editor saved one for a non leveled ship.
 
+([TOC](#table-of-contents))
+
 ###### Function: GetNoBleedoutRecovery (Native)
 `bool Function GetNoBleedoutRecovery() native`
 
 get the no bleedout recovery status for this ship
+
+([TOC](#table-of-contents))
 
 ###### Function: GetPartCount (Native)
 `int Function GetPartCount(int aiShipPartID) native`
@@ -14194,6 +17949,8 @@ Gets the number of parts of a specific type
 
 valid aiShipPartIDs 0 - Weapons, 1 - Engine, 2 - Shields, 3 - Gravdrive, 4 - Generator
 
+([TOC](#table-of-contents))
+
 ###### Function: GetPartPower (Native)
 `int Function GetPartPower(int aiShipPartID, int aiShipPartIndex) native`
 
@@ -14201,70 +17958,98 @@ Gets the amount of power allocated to a given part
 
 valid aiShipPartIDs 0 - Weapons, 1 - Engine, 2 - Shields, 3 - Gravdrive, 4 - Generator
 
+([TOC](#table-of-contents))
+
 ###### Function: GetShipMaxCargoWeight (Native)
 `float Function GetShipMaxCargoWeight() native`
 
 Gets the spaceships maximum weight capacity by summing normal and shielded cargo capacity.
+
+([TOC](#table-of-contents))
 
 ###### Function: GetWeaponGroupBaseObject (Native)
 `Weapon Function GetWeaponGroupBaseObject(ActorValue aWeaponGroupSystemHealth) native`
 
 Returns the weapon associated with a weapon group part
 
+([TOC](#table-of-contents))
+
 ###### Function: HasPerk (Native)
 `bool Function HasPerk(Perk akPerk) native`
 
 Checks to see if this speaceship has the given Perk
+
+([TOC](#table-of-contents))
 
 ###### Function: InstantDock (Native)
 `bool Function InstantDock(ObjectReference akTarget) native`
 
 Instantly docks the spaceship with a target which can be another ship or a docking port
 
+([TOC](#table-of-contents))
+
 ###### Function: InstantUndock (Native)
 `Function InstantUndock() native`
 
 Instantly undocks a spaceship
+
+([TOC](#table-of-contents))
 
 ###### Function: IsAIEnabled (Native)
 `bool Function IsAIEnabled() native`
 
 Returns whether this spaceship's AI is enabled.
 
+([TOC](#table-of-contents))
+
 ###### Function: IsAlarmed (Native)
 `bool Function IsAlarmed() native`
 
 Returns if this spaceship is alarmed or not
+
+([TOC](#table-of-contents))
 
 ###### Function: IsAlerted (Native)
 `bool Function IsAlerted() native`
 
 Returns if this spaceship is alerted or not
 
+([TOC](#table-of-contents))
+
 ###### Function: IsDead (Native)
 `bool Function IsDead() native`
 
 check if this spaceship is dead
+
+([TOC](#table-of-contents))
 
 ###### Function: IsDetectedBy (Native)
 `bool Function IsDetectedBy(SpaceshipReference akOther) native`
 
 Returns if this spaceship is detected by the other one
 
+([TOC](#table-of-contents))
+
 ###### Function: IsDocked (Native)
 `bool Function IsDocked() native`
 
 Get whether this spaceship is currently docked
+
+([TOC](#table-of-contents))
 
 ###### Function: IsDockedWith (Native)
 `bool Function IsDockedWith(SpaceshipReference akTarget) native`
 
 Get whether this spaceship is currently docked with a given target
 
+([TOC](#table-of-contents))
+
 ###### Function: IsDockedAsChild (Native)
 `bool Function IsDockedAsChild() native`
 
 Get whether this spaceship is docked as a child
+
+([TOC](#table-of-contents))
 
 ###### Function: IsEssential (Native)
 `bool Function IsEssential(bool abIncludeActors = true) native`
@@ -14273,35 +18058,49 @@ get if this spaceship is considered essential
 
 Included actors are anyone in the ship's interior or exterior
 
+([TOC](#table-of-contents))
+
 ###### Function: IsGhost (Native)
 `bool Function IsGhost() native`
 
 check if the ship is set to be a ghost
+
+([TOC](#table-of-contents))
 
 ###### Function: IsHostileToSpaceship (Native)
 `bool Function IsHostileToSpaceship(SpaceshipReference akSpaceship) native`
 
 Is this spaceship hostile to another spaceship?
 
+([TOC](#table-of-contents))
+
 ###### Function: IsInCombat (Native)
 `bool Function IsInCombat() native`
 
 check if the ship is in combat.
+
+([TOC](#table-of-contents))
 
 ###### Function: IsInFaction (Native)
 `bool Function IsInFaction(Faction akFaction) native`
 
 Checks to see if this spaceship is a member of the specified faction
 
+([TOC](#table-of-contents))
+
 ###### Function: IsInScene (Native)
 `bool Function IsInScene() native`
 
 check if this spaceship is in a scene
 
+([TOC](#table-of-contents))
+
 ###### Function: IsLanded (Native)
 `bool Function IsLanded() native`
 
 check if this spaceship is landed
+
+([TOC](#table-of-contents))
 
 ###### Function: IsProtected (Native)
 `bool Function IsProtected(bool abIncludeActors = true) native`
@@ -14310,40 +18109,56 @@ get if this spaceship is considered protected
 
 Included actors are anyone in the ship's interior or exterior
 
+([TOC](#table-of-contents))
+
 ###### Function: IsRampDown (Native)
 `bool Function IsRampDown() native`
 
 check if this spaceship's ramp is connected to the surrounding navmesh yet
+
+([TOC](#table-of-contents))
 
 ###### Function: Kill (Native)
 `Function Kill(SpaceshipReference akKiller = none) native`
 
 kill this ship with akKiller as the source of the kill
 
+([TOC](#table-of-contents))
+
 ###### Function: KillEssential (Native)
 `Function KillEssential(SpaceshipReference akKiller = none) native`
 
 kill this ship with akKiller as the source of the kill even if the ship or any on board actors are essential.
+
+([TOC](#table-of-contents))
 
 ###### Function: KillSilent (Native)
 `Function KillSilent(SpaceshipReference akKiller = none) native`
 
 kill this ship with akKiller as the source of the kill but do not generate story events
 
+([TOC](#table-of-contents))
+
 ###### Function: ModFactionRank (Native)
 `Function ModFactionRank(Faction akFaction, int aiAmount) native`
 
 modifies the faction rank by the given amount
+
+([TOC](#table-of-contents))
 
 ###### Function: MoveToPackageLocation (Native)
 `Function MoveToPackageLocation( ) native`
 
 Pop this spaceship to the initial location for a package.
 
+([TOC](#table-of-contents))
+
 ###### Function: OpenInventory (Native)
 `Function OpenInventory() native`
 
 Opens this ship's inventory.
+
+([TOC](#table-of-contents))
 
 ###### Function: LockPowerAllocation (Native)
 `Function LockPowerAllocation(int aiShipPartID, int aiShipPartIndex, bool abLock = true) native`
@@ -14355,6 +18170,8 @@ valid aiShipPartIDs 0 - Weapons, 1 - Engine, 2 - Shields, 3 - Gravdrive, 4 - Gen
 pass -1 to aiShipPartIndex to lock/unlock the power of all the parts of the specified type
 
 This will also keep the AI from repairing a damaged part
+
+([TOC](#table-of-contents))
 
 ###### Function: PathToReference (Native)
 `int Function PathToReference(ObjectReference aTarget, float afNormalizedSpeed, float afNormalizedRotationSpeed, float afTargetRadius=-1.0, bool abHardRadius=false) native`
@@ -14372,85 +18189,119 @@ Return values (see Actor for PathingResult properties):
 - 3 - Cleared
 - 4 - Timeout
 
+([TOC](#table-of-contents))
+
 ###### Function: RemoveFromAllFactions (Native)
 `Function RemoveFromAllFactions() native`
 
 remove the ship from the all factions
+
+([TOC](#table-of-contents))
 
 ###### Function: RemoveFromFaction (Native)
 `Function RemoveFromFaction(Faction akFaction) native`
 
 remove the ship from the given faction
 
+([TOC](#table-of-contents))
+
 ###### Function: RemovePerk (Native)
 `Function RemovePerk(Perk akPerk) native`
 
 Removes the specified perk from this spaceship
+
+([TOC](#table-of-contents))
 
 ###### Function: SendAssaultAlarm (Native)
 `Function SendAssaultAlarm() native`
 
 Has this spaceship behave as if assaulted
 
+([TOC](#table-of-contents))
+
 ###### Function: SendPiracyAlarm (Native)
 `Function SendPiracyAlarm() native`
 
 Have the ship behave as if pirated
+
+([TOC](#table-of-contents))
 
 ###### Function: SendSmugglingAlarm (Native)
 `Function SendSmugglingAlarm(bool abCheckWholeShip = true) native`
 
 Have this spaceship behave as if they detected the player smuggling
 
+([TOC](#table-of-contents))
+
 ###### Function: SetAlert (Native)
 `Function SetAlert(bool abAlerted = true) native`
 
 Sets the spaceship in an alerted state
+
+([TOC](#table-of-contents))
 
 ###### Function: SetAttackShipOnSight (Native)
 `Function SetAttackShipOnSight(bool abAttackOnSight = true) native`
 
 Sets this ship to be attacked by all other ships on sight
 
+([TOC](#table-of-contents))
+
 ###### Function: SetAvoidPlayer (Native)
 `Function SetAvoidPlayer(bool abAvoid = true) native`
 
 Tells pathing to avoid the player (which it already does by default) or not (for use in scenes where the player is meant to be an incorporeal observer).
+
+([TOC](#table-of-contents))
 
 ###### Function: SetCombatStyle (Native)
 `Function SetCombatStyle(CombatStyle akCombatStyle) native`
 
 Sets the combatstyle for this spaceship
 
+([TOC](#table-of-contents))
+
 ###### Function: SetCrimeFaction (Native)
 `Function SetCrimeFaction(Faction akFaction) native`
 
 Sets the faction this spaceship reports crimes to
+
+([TOC](#table-of-contents))
 
 ###### Function: SetEssential (Native)
 `Function SetEssential(bool abEssential) native`
 
 set if this spaceship is considered essential
 
+([TOC](#table-of-contents))
+
 ###### Function: SetFactionRank (Native)
 `Function SetFactionRank(Faction akFaction, int aiRank) native`
 
 Sets this spaceship's rank with the specified faction
+
+([TOC](#table-of-contents))
 
 ###### Function: SetGhost (Native)
 `Function SetGhost(bool abIsGhost = true) native`
 
 sets if this spaceship is a ghost
 
+([TOC](#table-of-contents))
+
 ###### Function: SetNoBleedoutRecovery (Native)
 `Function SetNoBleedoutRecovery(bool abBleedoutRecoveryNotAllowed = true) native`
 
 set the no bleedout recovery status for this ship; pass true to prevent recovery
 
+([TOC](#table-of-contents))
+
 ###### Function: SetNotShowOnStealthMeter (Native)
 `Function SetNotShowOnStealthMeter(bool abNotShow = true) native`
 
 Sets this spaceship to not effect the detection level on the stealth meter if they are not hostile to the player
+
+([TOC](#table-of-contents))
 
 ###### Function: SetPartPower (Native)
 `Function SetPartPower(int aiShipPartID, int aiShipPartIndex, int aiPower) native`
@@ -14461,194 +18312,278 @@ valid aiShipPartIDs 0 - Weapons, 1 - Engine, 2 - Shields, 3 - Gravdrive, 4 - Gen
 
 specify -1 for the aiShipPartIndex to set the power of all the parts of the specified type (such as weapons)
 
+([TOC](#table-of-contents))
+
 ###### Function: SetPlayerResistingArrest (Native)
 `Function SetPlayerResistingArrest() native`
 
 Sets the player as resisting arrest from this spaceships's faction
+
+([TOC](#table-of-contents))
 
 ###### Function: SetProtected (Native)
 `Function SetProtected(bool abProtected) native`
 
 set if this spaceship is considered protected
 
+([TOC](#table-of-contents))
+
 ###### Function: ShowBarterMenu (Native)
 `Function ShowBarterMenu() native`
 
 Opens the Barter menu
+
+([TOC](#table-of-contents))
 
 ###### Function: StartCombat (Native)
 `Function StartCombat(SpaceshipReference akTarget, bool abPreferTarget = false) native`
 
 start combat with the given target
 
+([TOC](#table-of-contents))
+
 ###### Function: StopCombat (Native)
 `Function StopCombat() native`
 
 stops combat for this spaceship
+
+([TOC](#table-of-contents))
 
 ###### Function: StopCombatAlarm (Native)
 `Function StopCombatAlarm() native`
 
 Stops all combat and alarms against this spaceship
 
+([TOC](#table-of-contents))
+
 ###### Function: TakeOff (Native)
 `Function TakeOff() native`
 
 Force this spaceship to takeoff immediately (if it isn't in space)
+
+([TOC](#table-of-contents))
 
 ###### Function: SetForwardVelocity (Native)
 `Function SetForwardVelocity(float aVelocity) native`
 
 Set the forward velocity of the ship as a percentage of max speed(0-1)
 
+([TOC](#table-of-contents))
+
 ###### Function: SetUnconscious (Native)
 `Function SetUnconscious(bool aUnconscious) native`
 
 Set the autopilot of the ship unonscious or conscious
+
+([TOC](#table-of-contents))
 
 ###### Function: SetIgnoreFriendlyHits (Native)
 `Function SetIgnoreFriendlyHits(bool aIgnoreFriendlyHits) native`
 
 Set the ship to ignore friendly hits
 
+([TOC](#table-of-contents))
+
 ###### Function: GetGravJumpRange (Native)
 `float Function GetGravJumpRange() native`
 
 Gets the spaceships current max grav jump range in light years
+
+([TOC](#table-of-contents))
 
 ###### Function: GetReactorClassKeyword (Native)
 `Keyword Function GetReactorClassKeyword() native`
 
 Get this ship's reactor class keyword
 
+([TOC](#table-of-contents))
+
 ###### Function: IsExteriorLoadDoorInaccessible
 `bool Function IsExteriorLoadDoorInaccessible()`
 
 Is the ship's exterior load door inaccessible? (Checks the state of the first door found, if there are multiple.)
+
+([TOC](#table-of-contents))
 
 ###### Function: SetExteriorLoadDoorInaccessible
 `Function SetExteriorLoadDoorInaccessible(bool abInaccessible = true)`
 
 Sets the ship's exterior load door(s) inaccessible.
 
+([TOC](#table-of-contents))
+
 ###### Function: IsLandingDeckClear
 `bool Function IsLandingDeckClear()`
 
 Are there any actors on the ship's exterior landing deck? (That is, any actors in the trigger encompassing the landing deck and ramp?) (Checks the state of the first deck found, if there are multiple.)
 
+([TOC](#table-of-contents))
+
 #### Script: Outfit
 `Scriptname Outfit extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Package
 `Scriptname Package extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetOwningQuest (Native)
 `Quest Function GetOwningQuest() native`
 
 Returns the quest that owns this package
 
+([TOC](#table-of-contents))
+
 ##### Function: GetTemplate (Native)
 `Package Function GetTemplate() native`
 
 Obtains the package that is the parent template of this one (if any)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStart
 `Event OnStart(Actor akActor)`
 
 Event called when the package first starts (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEnd
 `Event OnEnd(Actor akActor)`
 
 Event called when the package ends (in parallel with the fragment)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnChange
 `Event OnChange(Actor akActor)`
 
 Event called when the package changes (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 #### Script: PackIn
 `Scriptname PackIn extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Perk
 `Scriptname Perk extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEntryRun
 `Event OnEntryRun(int auiEntryID, ObjectReference akTarget, Actor akOwner)`
 
 Event called when a perk entry is run, with the specified target and perk owner (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 #### Script: Planet
 `Scriptname Planet extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAtmosphereType (Native)
 `Keyword Function GetAtmosphereType() native`
 
 Get the atmosphere type keyword for this planet
 
+([TOC](#table-of-contents))
+
 ##### Function: GetDayLength (Native)
 `float Function GetDayLength() native`
 
 Get the day length in hours for this planet
+
+([TOC](#table-of-contents))
 
 ##### Function: GetGravity (Native)
 `float Function GetGravity() native`
 
 Get the gravity multiplier for this planet
 
+([TOC](#table-of-contents))
+
 ##### Function: GetKeywordTypeList (Native)
 `Keyword[] Function GetKeywordTypeList(int aType) native`
 
 Get all of the keywords of the given type on this planet
+
+([TOC](#table-of-contents))
 
 ##### Function: GetPressure (Native)
 `float Function GetPressure() native`
 
 Get the pressure value for this planet
 
+([TOC](#table-of-contents))
+
 ##### Function: GetSurveyPercent (Native)
 `float Function GetSurveyPercent() native`
 
 Get the survey percent for this planet
+
+([TOC](#table-of-contents))
 
 ##### Function: GetTemperature (Native)
 `float Function GetTemperature() native`
 
 Get the temperature value for this planet
 
+([TOC](#table-of-contents))
+
 ##### Function: GetType (Native)
 `Keyword Function GetType() native`
 
 Get the planet type keyword for this planet
+
+([TOC](#table-of-contents))
 
 ##### Function: IsTraitKnown (Native)
 `bool Function IsTraitKnown(Keyword aKeyword) native`
 
 Check if a planet trait is known
 
+([TOC](#table-of-contents))
+
 ##### Function: SetTraitKnown (Native)
 `Function SetTraitKnown(Keyword aKeyword, bool abKnown = true) native`
 
 Set a planet trait as known by the player
+
+([TOC](#table-of-contents))
 
 ##### Function: GetLocation (Native)
 `Location Function GetLocation() native`
 
 Get the location for this planet
 
+([TOC](#table-of-contents))
+
 #### Script: Potion
 `Scriptname Potion extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: IsHostile (Native)
 `bool Function IsHostile() native`
 
 Is this potion classified as hostile?
 
+([TOC](#table-of-contents))
+
 #### Script: Projectile
 `Scriptname Projectile extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Quest
 `Scriptname Quest extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Struct: QuestStage
 `struct QuestStage`
@@ -14660,15 +18595,21 @@ Members:
 `Quest QuestToSet`
 `int StageToSet`
 
+([TOC](#table-of-contents))
+
 ##### Event: OnMissionAccepted
 `Event OnMissionAccepted()`
 
 Event received when a mission-type quest is accepted via the mission board
 
+([TOC](#table-of-contents))
+
 ##### Event: OnQuestInit
 `Event OnQuestInit()`
 
 Event received when the quest is initialized, aliases are filled, and it is about to run the startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnQuestShutdown
 `Event OnQuestShutdown()`
@@ -14677,15 +18618,21 @@ Event received when the quest has been shut down
 
 Note that the aliases will be empty by the time this event is received
 
+([TOC](#table-of-contents))
+
 ##### Event: OnQuestStarted
 `Event OnQuestStarted()`
 
 Event received when the quest has been started
 
+([TOC](#table-of-contents))
+
 ##### Event: OnQuestRejected
 `Event OnQuestRejected()`
 
 Event received when the quest is rejected
+
+([TOC](#table-of-contents))
 
 ##### Event: OnQuestTimerStart
 `Event OnQuestTimerStart(int aiReason)`
@@ -14694,12 +18641,16 @@ Event received when the quest timer has started
 
 aiReason values are 0=timer expired, 1=stage triggered, 2=script
 
+([TOC](#table-of-contents))
+
 ##### Event: OnQuestTimerEnd
 `Event OnQuestTimerEnd(int aiReason)`
 
 Event received when the quest timer has ended
 
 aiReason values are 0=timer expired, 1=stage triggered, 2=script
+
+([TOC](#table-of-contents))
 
 ##### Event: OnQuestTimerPause
 `Event OnQuestTimerPause(int aiReason)`
@@ -14708,12 +18659,16 @@ Event received when the quest timer has been paused
 
 aiReason values are 0=timer expired, 1=stage triggered, 2=script
 
+([TOC](#table-of-contents))
+
 ##### Event: OnQuestTimerResume
 `Event OnQuestTimerResume(int aiReason)`
 
 Event received when the quest timer has resumed
 
 aiReason values are 0=timer expired, 1=stage triggered, 2=script
+
+([TOC](#table-of-contents))
 
 ##### Event: OnQuestTimerMod
 `Event OnQuestTimerMod(int aiReason)`
@@ -14722,130 +18677,182 @@ Event received when the quest timer has be modded
 
 aiReason values are 0=timer expired, 1=stage triggered, 2=script
 
+([TOC](#table-of-contents))
+
 ##### Event: OnReset
 `Event OnReset()`
 
 Event received when the quest owning this alias is reset
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStageSet
 `Event OnStageSet(int auiStageID, int auiItemID)`
 
 Event received when a quest stage is set (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnSpeechChallengeCompletion
 `Event OnSpeechChallengeCompletion(SpeechChallengeObject akSpeechChallenge, bool abSuccess)`
 
 Event called when a speech challenge is completed (won or lost).
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryActivateActor
 `Event OnStoryActivateActor(Location akLocation, ObjectReference akActor)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryActorAttach
 `Event OnStoryActorAttach(ObjectReference akActor, Location akLocation)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryAddToPlayer
 `Event OnStoryAddToPlayer(ObjectReference akOwner, ObjectReference akContainer, Location akLocation, Form akItemBase, int aiAcquireType, int aiValue)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryArrest
 `Event OnStoryArrest(ObjectReference akArrestingGuard, ObjectReference akCriminal, Location akLocation, int aiCrime)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryAssaultActor
 `Event OnStoryAssaultActor(ObjectReference akVictim, ObjectReference akAttacker, Location akLocation, bool abCrime)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryAttractionObject
 `Event OnStoryAttractionObject(ObjectReference akActor, ObjectReference akObject, Location akLocation, bool abCommanded)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryBribeNPC
 `Event OnStoryBribeNPC(ObjectReference akActor, int aiAmount)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryCastMagic
 `Event OnStoryCastMagic(ObjectReference akCastingActor, ObjectReference akSpellTarget, Location akLocation, Form akSpell)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryChangeLocation
 `Event OnStoryChangeLocation(ObjectReference akActor, Location akOldLocation, Location akNewLocation)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryExploredLocation
 `Event OnStoryExploredLocation(Location akOldLocation)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryCraftItem
 `Event OnStoryCraftItem(ObjectReference akBench, Location akLocation, Form akCreatedItem)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryCrimeGold
 `Event OnStoryCrimeGold(ObjectReference akVictim, ObjectReference akCriminal, Form akFaction, int aiGoldAmount, int aiCrime)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryCure
 `Event OnStoryCure(Form akInfection)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryDialogue
 `Event OnStoryDialogue(Location akLocation)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryDiscoverDeadBody
 `Event OnStoryDiscoverDeadBody(ObjectReference akActor, ObjectReference akDeadActor, Location akLocation)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryEscapeJail
 `Event OnStoryEscapeJail(Location akLocation, Form akCrimeGroup)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryFlatterNPC
 `Event OnStoryFlatterNPC(ObjectReference akActor)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryHackTerminal
 `Event OnStoryHackTerminal(ObjectReference akComputer, bool abSucceeded)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryHello
 `Event OnStoryHello(Location akLocation, ObjectReference akActor1, ObjectReference akActor2)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryIncreaseLevel
 `Event OnStoryIncreaseLevel(int aiNewLevel)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryInfection
 `Event OnStoryInfection(ObjectReference akTransmittingActor, Form akInfection)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryIntimidateNPC
 `Event OnStoryIntimidateNPC(ObjectReference akActor)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryIronSights
 `Event OnStoryIronSights(ObjectReference akActor, Form akWeapon)`
@@ -14853,95 +18860,133 @@ Story manager event - fired in parallel with the quest startup stage
 Story manager event - fired in parallel with the quest startup stage
 
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryJail
 `Event OnStoryJail(ObjectReference akGuard, Form akCrimeGroup, Location akLocation, int aiCrimeGold)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryKillActor
 `Event OnStoryKillActor(ObjectReference akVictim, ObjectReference akKiller, Location akLocation, int aiCrimeStatus, int aiRelationshipRank)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryLocationLoaded
 `Event OnStoryLocationLoaded(Location akLocation)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryMineExplosion
 `Event OnStoryMineExplosion(ObjectReference akVictim, ObjectReference akAttacker)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryNewVoicePower
 `Event OnStoryNewVoicePower(ObjectReference akActor, Form akVoicePower)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryPayFine
 `Event OnStoryPayFine(ObjectReference akCriminal, ObjectReference akGuard, Form akCrimeGroup, int aiCrimeGold)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryPickLock
 `Event OnStoryPickLock(ObjectReference akActor, ObjectReference akLock, bool abCrime)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryPickPocket
 `Event OnStoryPickPocket(ObjectReference akVictim, bool abSuccess)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryPiracyActor
 `Event OnStoryPiracyActor(ObjectReference akVictim, ObjectReference akAttacker, Location akLocation, bool abCrime)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryPlayerGetsFavor
 `Event OnStoryPlayerGetsFavor(ObjectReference akActor)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryRelationshipChange
 `Event OnStoryRelationshipChange(ObjectReference akActor1, ObjectReference akActor2, int aiOldRelationship, int aiNewRelationship)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryRemoveFromPlayer
 `Event OnStoryRemoveFromPlayer(ObjectReference akOwner, ObjectReference akItem, Location akLocation, Form akItemBase, int aiRemoveType, int aiValue)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryScript
 `Event OnStoryScript(Keyword akKeyword, Location akLocation, ObjectReference akRef1, ObjectReference akRef2, int aiValue1, int aiValue2)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryServedTime
 `Event OnStoryServedTime(Location akLocation, Form akCrimeGroup, int aiCrimeGold, int aiDaysJail)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryShipDock
 `Event OnStoryShipDock(ObjectReference akDockingShip, ObjectReference akDockTargetShip, bool abDocking)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Event: OnStoryShipLanding
 `Event OnStoryShipLanding(ObjectReference akLandingShip, ObjectReference akLandingMarker)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStorySpeechChallengeCompletion
 `Event OnStorySpeechChallengeCompletion(SpeechChallengeObject akChallenge, bool abSuccess)`
 
 Story manager event - fired in parallel with the quest startup stage
 
+([TOC](#table-of-contents))
+
 ##### Event: OnStoryTrespass
 `Event OnStoryTrespass(ObjectReference akVictim, ObjectReference akTrespasser, Location akLocation, bool abCrime)`
 
 Story manager event - fired in parallel with the quest startup stage
+
+([TOC](#table-of-contents))
 
 ##### Function: ModObjectiveGlobal
 `bool Function ModObjectiveGlobal(float afModValue, GlobalVariable aModGlobal, int aiObjectiveID = -1, float afTargetValue = -1.0, bool abCountingUp = true, bool abCompleteObjective = true, bool abRedisplayObjective = true, bool abAllowRollbackObjective = false)`
@@ -14962,25 +19007,35 @@ optional parameters:
 
 `abAllowRollbackObjective` = by default, function assumes you do not want to rollback a completed objective; make this TRUE to reopen an already completed objective if `aModGlobal` goes below/above target value
 
+([TOC](#table-of-contents))
+
 ##### Function: SetAllStages
 `function SetAllStages(int lastStage)`
 
 sets all stages up to lastStage
+
+([TOC](#table-of-contents))
 
 ##### Function: SetQuestStage (Global)
 `function SetQuestStage(QuestStage questStageToSet) global`
 
 set the specified quest to the specified stage
 
+([TOC](#table-of-contents))
+
 ##### Function: GetQuestStageDone (Global)
 `bool function GetQuestStageDone(QuestStage questStageToCheck) global`
 
 get whether the specified stage from the specified quest is done
 
+([TOC](#table-of-contents))
+
 ##### Function: SetObjectiveSkipped
 `Function SetObjectiveSkipped(int aiObjectiveID)`
 
 handle objectives that might have been skipped over. For now, hide them
+
+([TOC](#table-of-contents))
 
 ##### Function: SetObjectiveActive
 `Function SetObjectiveActive(int aiObjective,  bool abForceRedisplay = true)`
@@ -14991,115 +19046,161 @@ uncompletes, unfails and displays the objective
 
 `bool abForceRedisplay`: should the objective be re-displayed (if already)? (default: true)
 
+([TOC](#table-of-contents))
+
 ##### Function: CompleteAllObjectives (Native)
 `Function CompleteAllObjectives() native`
 
 Flags all objectives as complete
+
+([TOC](#table-of-contents))
 
 ##### Function: CompleteQuest (Native)
 `Function CompleteQuest() native`
 
 Flags this quest as completed
 
+([TOC](#table-of-contents))
+
 ##### Function: FailAllObjectives (Native)
 `Function FailAllObjectives() native`
 
 Flags all objectives as failed
+
+([TOC](#table-of-contents))
 
 ##### Function: GetAlias (Native)
 `Alias Function GetAlias(int aiAliasID) native`
 
 Obtains the specified alias on the quest
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCurrentStageID (Native)
 `int Function GetCurrentStageID() native`
 
 Obtains the id of the highest completed stage on this quest
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCurrentStageTargets (Native)
 `ObjectReference[] Function GetCurrentStageTargets() native`
 
 Returns the array of object reference targets pertinent to the current quest stage
 
+([TOC](#table-of-contents))
+
 ##### Function: GetStage
 `int Function GetStage()`
 
 Alias for GetCurrentStageID - obtains the highest completed stage on this quest
+
+([TOC](#table-of-contents))
 
 ##### Function: GetQuestTimeRemaining (Native)
 `float Function GetQuestTimeRemaining() native`
 
 gets the remaining time for the quest timer if any
 
+([TOC](#table-of-contents))
+
 ##### Function: GetStageDone
 `bool Function GetStageDone(int aiStage)`
 
 Alias for IsStageDone - checks to see whether the given stage is done or not
+
+([TOC](#table-of-contents))
 
 ##### Function: HasObjective (Native)
 `bool Function HasObjective(int aiObjective) native`
 
 Checks to see if the specified objective exists on the quest
 
+([TOC](#table-of-contents))
+
 ##### Function: IsActive (Native)
 `bool Function IsActive() native`
 
 Is this quest "active" (tracked by the player)?
+
+([TOC](#table-of-contents))
 
 ##### Function: IsCompleted (Native)
 `bool Function IsCompleted() native`
 
 Checks to see if the quest is completed
 
+([TOC](#table-of-contents))
+
 ##### Function: IsObjectiveCompleted (Native)
 `bool Function IsObjectiveCompleted(int aiObjective) native`
 
 Checks to see if the specified objective is completed
+
+([TOC](#table-of-contents))
 
 ##### Function: IsObjectiveDisplayed (Native)
 `bool Function IsObjectiveDisplayed(int aiObjective) native`
 
 Checks to see if the specified objective is displayed
 
+([TOC](#table-of-contents))
+
 ##### Function: IsObjectiveFailed (Native)
 `bool Function IsObjectiveFailed(int aiObjective) native`
 
 Checks to see if the specified objective is failed
+
+([TOC](#table-of-contents))
 
 ##### Function: SetObjectiveDisplayedAtTop (Native)
 `Function SetObjectiveDisplayedAtTop(int aiObjective) native`
 
 Sets the specified objective to be displayed at the top of the player's objective list
 
+([TOC](#table-of-contents))
+
 ##### Function: IsQuestTimerPaused (Native)
 `bool Function IsQuestTimerPaused() native`
 
 Checks if the quest timer is paused; returns true if paused otherwise false which means the timer is running
+
+([TOC](#table-of-contents))
 
 ##### Function: IsRunning (Native)
 `bool Function IsRunning() native`
 
 Checks to see if the quest is running
 
+([TOC](#table-of-contents))
+
 ##### Function: IsStageDone (Native)
 `bool Function IsStageDone(int aiStage) native`
 
 Obtains whether the specified stage is done or not
+
+([TOC](#table-of-contents))
 
 ##### Function: IsStarting (Native)
 `bool Function IsStarting() native`
 
 Checks to see if the quest is enabled but not running yet
 
+([TOC](#table-of-contents))
+
 ##### Function: IsStopping (Native)
 `bool Function IsStopping() native`
 
 Checks to see if the quest is not enabled anymore but still shutting down
 
+([TOC](#table-of-contents))
+
 ##### Function: IsStopped (Native)
 `bool Function IsStopped() native`
 
 Checks to see if the quest is no longer enabled or running
+
+([TOC](#table-of-contents))
 
 ##### Function: ModQuestTimer (Native)
 `Function ModQuestTimer(float afModValue) native`
@@ -15108,25 +19209,35 @@ Modifies a quest timer
 
 The timer is modified by the given afModValue can be negative or positive but not 0
 
+([TOC](#table-of-contents))
+
 ##### Function: PauseQuestTimer (Native)
 `Function PauseQuestTimer(bool abPause = true) native`
 
 Pauses the quest timer if abPause is true, resumes it if false. If the timer was already in the requested state nothing happens.
+
+([TOC](#table-of-contents))
 
 ##### Function: RemoveRequestedPCMQuestLocations (Native)
 `Function RemoveRequestedPCMQuestLocations() native`
 
 Removes PCM locations requested by this quest.
 
+([TOC](#table-of-contents))
+
 ##### Function: Reset (Native)
 `Function Reset() native`
 
 Resets the quest
 
+([TOC](#table-of-contents))
+
 ##### Function: SetActive (Native)
 `Function SetActive(bool abActive = true) native`
 
 Flags this quest as "active" (tracked by the player)
+
+([TOC](#table-of-contents))
 
 ##### Function: SetCurrentStageID (Native)
 `bool Function SetCurrentStageID(int aiStageID) native`
@@ -15135,25 +19246,35 @@ Set the quest to the requested stage ID - returns true if stage exists and was s
 
 This function is latent and will wait for the quest to start up before returning (if it needed to be started)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetObjectiveCompleted (Native)
 `Function SetObjectiveCompleted(int aiObjective, bool abCompleted = true) native`
 
 Sets the specified objective to completed or not
+
+([TOC](#table-of-contents))
 
 ##### Function: SetObjectiveDisplayed (Native)
 `Function SetObjectiveDisplayed(int aiObjective, bool abDisplayed = true, bool abForce = false) native`
 
 Sets the specified objective to displayed or hidden - if abForce is true, will display the objective even if it has already been displayed
 
+([TOC](#table-of-contents))
+
 ##### Function: SetObjectiveFailed (Native)
 `Function SetObjectiveFailed(int aiObjective, bool abFailed = true) native`
 
 Sets the specified objective to failed or not
 
+([TOC](#table-of-contents))
+
 ##### Function: SetObjectiveFailedIfNotCompleted
 `Function SetObjectiveFailedIfNotCompleted(int aiObjective)`
 
 fails the objective if it's not completed
+
+([TOC](#table-of-contents))
 
 ##### Function: SetStage
 `bool Function SetStage(int aiStage)`
@@ -15162,10 +19283,14 @@ Alias of SetCurrentStageID - Set the quest to the requested stage
 
 This function is latent and will wait for the quest to start up before returning (if it needed to be started)
 
+([TOC](#table-of-contents))
+
 ##### Function: SetStageNoWait (Native)
 `Function SetStageNoWait(int aiStage) native`
 
 Sets the quest to the requested stage. Will NOT wait for the quest to start up, or for fragments to run. As such, it cannot return whether the stage was set or not, unlike SetStage or SetCurrentStageID
+
+([TOC](#table-of-contents))
 
 ##### Function: Start (Native)
 `bool Function Start() native`
@@ -15174,12 +19299,16 @@ Starts the quest - returns whether the quest was able to be started or not
 
 This function is latent and will wait for the quest to start up before returning
 
+([TOC](#table-of-contents))
+
 ##### Function: StartNoWait (Native)
 `bool Function StartNoWait() native`
 
 Starts the quest - returns whether the quest was able to be started or not
 
 This function does not wait for aliases to fill or fragments to run and returns immediately
+
+([TOC](#table-of-contents))
 
 ##### Function: StartQuestTimer (Native)
 `Function StartQuestTimer(float afTimeInHours = -1.0) native`
@@ -15188,10 +19317,14 @@ Starts this quests timer with the given time or the time saved on the quest itse
 
 Will reset the timer with the new time if the timer was running.
 
+([TOC](#table-of-contents))
+
 ##### Function: Stop (Native)
 `Function Stop() native`
 
 Stops the quest
+
+([TOC](#table-of-contents))
 
 ##### Function: StopQuestTimer (Native)
 `Function StopQuestTimer() native`
@@ -15200,298 +19333,434 @@ stop the running quest timer
 
 Will trigger OnQuestTimerEnd
 
+([TOC](#table-of-contents))
+
 ##### Function: UpdateCurrentInstanceGlobal (Native)
 `bool Function UpdateCurrentInstanceGlobal( GlobalVariable aUpdateGlobal ) native`
 
 Updates current instance's value for the given global
 
+([TOC](#table-of-contents))
+
 #### Script: Race
 `Scriptname Race extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: ResearchProject
 `Scriptname ResearchProject extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Complete (Native)
 `Function Complete() native`
 
 Set the status of the Research Project to completed.
 
+([TOC](#table-of-contents))
+
 #### Script: Resource
 `Scriptname Resource extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCreatedObject (Native)
 `Form Function GetCreatedObject() native`
 
 Returns the Created Object of the ResourceItem (Constructible) of this Resource
 
+([TOC](#table-of-contents))
+
 #### Script: Scene
 `Scriptname Scene extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Event: OnAction
 `Event OnAction(int auiActionID, ReferenceAlias akAlias)`
 
 Event received when a scene action is executed on an alias (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnBegin
 `Event OnBegin()`
 
 Event received when this scene starts up (in parallel with the fragment)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnEnd
 `Event OnEnd()`
 
 Event received when this scene ends (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnPhaseBegin
 `Event OnPhaseBegin(int auiPhaseIndex)`
 
 Event received when a phase starts (in parallel with the fragment)
+
+([TOC](#table-of-contents))
 
 ##### Event: OnPhaseEnd
 `Event OnPhaseEnd(int auiPhaseIndex)`
 
 Event received when a phase ends (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 ##### Function: ForceStart (Native)
 `Function ForceStart() native`
 
 Forces a scene to start and kills the current scenes running on any ref in that scene
+
+([TOC](#table-of-contents))
 
 ##### Function: Start (Native)
 `Function Start() native`
 
 Starts this scene
 
+([TOC](#table-of-contents))
+
 ##### Function: Stop (Native)
 `Function Stop() native`
 
 Stops the scene
+
+([TOC](#table-of-contents))
 
 ##### Function: IsPlaying (Native)
 `bool Function IsPlaying() native`
 
 Is this scene currently playing?
 
+([TOC](#table-of-contents))
+
 ##### Function: GetOwningQuest (Native)
 `Quest Function GetOwningQuest() native`
 
 Returns the quest that owns this scene
+
+([TOC](#table-of-contents))
 
 ##### Function: IsActionComplete (Native)
 `bool Function IsActionComplete(int aiActionID) native`
 
 Returns whether the specified action is complete or not
 
+([TOC](#table-of-contents))
+
 ##### Function: Pause (Native)
 `Function Pause(bool abPause) native`
 
 Pauses or unpauses the scene
 
+([TOC](#table-of-contents))
+
 #### Script: Scroll
 `Scriptname Scroll extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Cast (Native)
 `Function Cast(ObjectReference akSource, ObjectReference akTarget=NONE) native`
 
 Cast this scroll from an ObjectReference, optionally toward another.
 
+([TOC](#table-of-contents))
+
 #### Script: ShaderParticleGeometry
 `Scriptname ShaderParticleGeometry extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Apply (Native)
 `Function Apply(float afFadeInTime = 0.0) Native`
 
 Applies this effect, optionally fading it in (0 means pop-in)
 
+([TOC](#table-of-contents))
+
 ##### Function: Remove (Native)
 `Function Remove(Float afFadeOutTime = 0.0) Native`
 
 Removes this effect, optionally fading it out (0 means pop-out)
 
+([TOC](#table-of-contents))
+
 #### Script: Shout
 `Scriptname Shout extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: SpaceshipBase
 `Scriptname SpaceshipBase Extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: IsUnique (Native)
 `bool Function IsUnique() native`
 
 Is this base unique?
 
+([TOC](#table-of-contents))
+
 #### Script: SpeechChallengeObject
 `Scriptname SpeechChallengeObject extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Spell
 `Scriptname Spell extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Cast (Native)
 `Function Cast(ObjectReference akSource, ObjectReference akTarget=NONE) native`
 
 Cast this spell from an ObjectReference, optionally toward another.
 
+([TOC](#table-of-contents))
+
 ##### Function: RemoteCast (Native)
 `Function RemoteCast(ObjectReference akSource, Actor akBlameActor, ObjectReference akTarget=NONE) native`
 
 Cast this spell from an ObjectReference, optionally toward another, and blame it on a particular actor.
+
+([TOC](#table-of-contents))
 
 ##### Function: IsHostile (Native)
 `bool Function IsHostile() native`
 
 Is this spell classified as hostile?
 
+([TOC](#table-of-contents))
+
 #### Script: Static
 `Scriptname Static Extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Script: MovableStatic
 `Scriptname MovableStatic Extends Static Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: Terminal
 `Scriptname Terminal extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: TerminalMenu
 `Scriptname TerminalMenu extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: OnTerminalMenuItemRun
 `Event OnTerminalMenuItemRun(int auiMenuItemID, TerminalMenu akTerminalBase, ObjectReference akTerminalRef)`
 
 Event called when a terminal menu item is run, with the specified target and terminal owner (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 ##### Function: OnTerminalMenuEnter
 `Event OnTerminalMenuEnter(TerminalMenu akTerminalBase, ObjectReference akTerminalRef)`
 
 Event called when this terminal menu is entered, with the specified target
+
+([TOC](#table-of-contents))
 
 ##### Function: AddDynamicMenuItem (Native)
 `Function AddDynamicMenuItem(ObjectReference aTerminalRef, int aiTemplateIndex, int aiItemID, Form[] akTagReplacementForms) native`
 
 Adds a dynamic menu item to the TerminalMenu of the specified reference
 
+([TOC](#table-of-contents))
+
 ##### Function: AddDynamicBodyTextItem (Native)
 `Function AddDynamicBodyTextItem(ObjectReference aTerminalRef, int aiTemplateIndex, int aiItemID, Form[] akTagReplacementForms) native`
 
 Adds a dynamic body text item to the TerminalMenu of the specified reference
+
+([TOC](#table-of-contents))
 
 ##### Function: ClearDynamicMenuItems (Native)
 `Function ClearDynamicMenuItems(ObjectReference aTerminalRef) native`
 
 Clears all dynamic menu items from the specified reference
 
+([TOC](#table-of-contents))
+
 ##### Function: ClearDynamicBodyTextItems (Native)
 `Function ClearDynamicBodyTextItems(ObjectReference aTerminalRef) native`
 
 Clears all dynamic body text items from the specified reference
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCurrentTerminalObjectRef (Global)
 `ObjectReference Function GetCurrentTerminalObjectRef() native global`
 
 Get the current terminal reference being used by the player
 
+([TOC](#table-of-contents))
+
 #### Script: TextureSet
 `Scriptname TextureSet extends Form Hidden Native`
 
+([TOC](#table-of-contents))
+
 #### Script: Topic
 `Scriptname Topic extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Add (Native)
 `Function Add() native`
 
 Adds this topic to the list the player knows about
 
+([TOC](#table-of-contents))
+
 #### Script: TopicInfo
 `Scriptname TopicInfo extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Event: OnBegin
 `Event OnBegin(ObjectReference akSpeakerRef, bool abHasBeenSaid)`
 
 Event called when this topic info begins (in parallel with the fragment)
 
+([TOC](#table-of-contents))
+
 ##### Event: OnEnd
 `Event OnEnd(ObjectReference akSpeakerRef, bool abHasBeenSaid)`
 
 Event called when this topic info ends (in parallel with the fragment)
+
+([TOC](#table-of-contents))
 
 ##### Function: GetOwningQuest (Native)
 `Quest Function GetOwningQuest() native`
 
 Returns the quest that owns this topic info
 
+([TOC](#table-of-contents))
+
 ##### Function: HasBeenSaid (Native)
 `bool  Function HasBeenSaid() native`
 
 Returns if the topic info has been said to the player
 
+([TOC](#table-of-contents))
+
 #### Script: VisualEffect
 `Scriptname VisualEffect extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Play (Native)
 `Function Play(ObjectReference akObject, float afTime = -1.0, ObjectReference akFacingObject = None) native`
 
 Plays this visual effect on the specified object, for a certain length of time (negative for infinite) and possibly facing another object
 
+([TOC](#table-of-contents))
+
 ##### Function: Stop (Native)
 `Function Stop(ObjectReference akObject) native`
 
 Stops this visual effect from playing in the specified object
 
+([TOC](#table-of-contents))
+
 #### Script: VoiceType
 `Scriptname VoiceType extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: GetSex (Native)
 `int Function GetSex() native`
 
 returns the gender of the voice type. -1 = None, 0 = Male, 1 = Female
 
+([TOC](#table-of-contents))
+
 #### Script: Weapon
 `Scriptname Weapon extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: Fire (Native)
 `Function Fire(ObjectReference akSource, Ammo akAmmo = None) native`
 
 Fire this weapon base object from the specified source
 
+([TOC](#table-of-contents))
+
 ##### Function: GetAmmo (Native)
 `Ammo Function GetAmmo() native`
 
 Get the ammo for this weapon base object
 
+([TOC](#table-of-contents))
+
 #### Script: Weather
 `Scriptname Weather extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Function: EnableAmbientParticles (Global)
 `function EnableAmbientParticles( bool abEnable = true ) native global`
 
 Turns on/off ambient particles in the sky
 
+([TOC](#table-of-contents))
+
 ##### Function: FindWeather (Global)
 `Weather function FindWeather( Keyword aKeyword ) native global`
 
 Finds a weather from the current region/climate whose classification matches the given one.
+
+([TOC](#table-of-contents))
 
 ##### Function: ForceActive (Native)
 `function ForceActive( bool abOverride=false ) native`
 
 Forces the active weather on the sky to be this weather.
 
+([TOC](#table-of-contents))
+
 ##### Function: GetClassification (Native)
 `Keyword[] function GetClassification() native`
 
 Gets this weather's classification keywords
+
+([TOC](#table-of-contents))
 
 ##### Function: GetCurrentWeather (Global)
 `Weather function GetCurrentWeather() native global`
 
 Gets the sky's current weather
 
+([TOC](#table-of-contents))
+
 ##### Function: GetCurrentWeatherTransition (Global)
 `float function GetCurrentWeatherTransition() native global`
 
 Gets the transition percentage of the current weather
 
+([TOC](#table-of-contents))
+
 ##### Function: GetOutgoingWeather (Global)
 `Weather function GetOutgoingWeather() native global`
 
 Gets the sky's outgoing weather
+
+([TOC](#table-of-contents))
 
 ##### Function: GetSkyMode (Global)
 `int function GetSkyMode() native global`
@@ -15506,24 +19775,36 @@ Gets the sky's current mode
 
 3 - Full sky (SM_FULL)
 
+([TOC](#table-of-contents))
+
 ##### Function: ReleaseOverride (Global)
 `function ReleaseOverride() native global`
 
 Tells the sky to release its overriding weather.
+
+([TOC](#table-of-contents))
 
 ##### Function: SetActive (Native)
 `function SetActive( bool abOverride=false, bool abAccelerate=false ) native`
 
 Sets the active weather on the sky to be this weather.
 
+([TOC](#table-of-contents))
+
 #### Script: WordOfPower
 `Scriptname WordOfPower Extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 #### Script: WorldSpace
 `Scriptname WorldSpace extends Form Native Hidden`
 
+([TOC](#table-of-contents))
+
 #### Script: WwiseEvent
 `Scriptname WwiseEvent extends Form Native Hidden`
+
+([TOC](#table-of-contents))
 
 ##### Struct WwiseSwitchParam
 `struct WwiseSwitchParam`
@@ -15535,6 +19816,8 @@ Members:
 `string GroupName`: Name of the Switch Group that contains the given State
 `string StateName`: Name of the Switch State that should be activated
 
+([TOC](#table-of-contents))
+
 ##### Struct: WwiseRTPCParam
 `struct WwiseRTPCParam`
 
@@ -15545,215 +19828,301 @@ Members:
 `string Name`: Name of the Wwise Game Parameter to set
 `float Value`: Value the Game Parameter should be set to
 
+([TOC](#table-of-contents))
+
 ##### Function: MakeNewWwiseSwitchParam (Global)
 `WwiseSwitchParam Function MakeNewWwiseSwitchParam(string aGroupName, string aStateName) global`
 
 Helper function to construct a WwiseSwitchParam
+
+([TOC](#table-of-contents))
 
 ##### Function: MakeNewWwiseRTPCParam (Global)
 `WwiseRTPCParam Function MakeNewWwiseRTPCParam(string aName, float aValue) global`
 
 Helper function to construct a WwiseRTPCParam
 
+([TOC](#table-of-contents))
+
 ##### Function: Play
 `int Function Play(ObjectReference akSource, WwiseSwitchParam[] aSwitchParams = none, WwiseRTPCParam[] aRTPCParams = none)`
 
 Play this sound base object from the specified source
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayUI
 `int Function PlayUI(WwiseSwitchParam[] aSwitchParams = none, WwiseRTPCParam[] aRTPCParams = none)`
 
 Play this sound base object as a UI sound
 
+([TOC](#table-of-contents))
+
 ##### Function: PlayAndWait
 `bool Function PlayAndWait(ObjectReference akSource, WwiseSwitchParam[] aSwitchParams = none, WwiseRTPCParam[] aRTPCParams = none)`
 
 Play this sound base object from the specified source, and wait for it to finish
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayUIAndWait
 `bool Function PlayUIAndWait(WwiseSwitchParam[] aSwitchParams = none, WwiseRTPCParam[] aRTPCParams = none)`
 
 Play this sound base object as a UI sound, and wait for it to finish
 
+([TOC](#table-of-contents))
+
 ##### Function: PlayWithRTPC (Native)
 `int Function PlayWithRTPC(ObjectReference akSource, string asRTPCName, float afRTPCValue) native`
 
 Play this sound base object from the specified source and set an RTPC on the instance before playing
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayUIWithRTPC (Native)
 `int Function PlayUIWithRTPC(string asRTPCName, float afRTPCValue) native`
 
 Play this sound base object as UI and set an RTPC on the instance before playing
 
+([TOC](#table-of-contents))
+
 ##### Function: StopInstance (Global)
 `Function StopInstance(int aiPlaybackInstance) native global`
 
 Stops a given playback instance of a sound
+
+([TOC](#table-of-contents))
 
 ##### Function: UpdateInstanceRTPC (Global)
 `Function UpdateInstanceRTPC(int aiPlaybackInstance, string asRTPCName, float afRTPCValue) native global`
 
 Update a single RTPC value on a given playback instance of a sound
 
+([TOC](#table-of-contents))
+
 ##### Function: UpdateInstanceRTPCs (Global)
 `Function UpdateInstanceRTPCs(int aiPlaybackInstance, WwiseRTPCParam[] aRTPCParams) global`
 
 Update a set of RTPC values on a given playback instance of a sound
+
+([TOC](#table-of-contents))
 
 ##### Function: SetGlobalRTPC (Global)
 `Function SetGlobalRTPC(string asRTPCName, float afRTPCValue) native global`
 
 Sets the global value of a Wwise real-time parameter control
 
+([TOC](#table-of-contents))
+
 ##### Function: SetGlobalState (Global)
 `Function SetGlobalState(string asStateGroup, string asStateName) native global`
 
 Sets a global Wwise State Group to the given named state
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayMenuSound (Global)
 `Function PlayMenuSound(string asSoundID) native global`
 
 Called by the VM to play a UI sound by the ID of sound
 
+([TOC](#table-of-contents))
+
 ##### Function: ExtractSwitchGroups
 `string[] Function ExtractSwitchGroups(WwiseSwitchParam[] aSwitchParams) global private`
 
 For internal use only. Extracts an array of Switch Group names from an array of WwiseSwitchParam.
+
+([TOC](#table-of-contents))
 
 ##### Function: ExtractSwitchStates
 `string[] Function ExtractSwitchStates(WwiseSwitchParam[] aSwitchParams) global private`
 
 For internal use only. Extracts an array of Switch State names from an array of WwiseSwitchParam.
 
+([TOC](#table-of-contents))
+
 ##### Function: ExtractRTPCNames
 `string[] Function ExtractRTPCNames(WwiseRTPCParam[] aRTPCParams) global private`
 
 For internal use only. Extracts an array of RTPC names from an array of WwiseRTPCParam.
+
+([TOC](#table-of-contents))
 
 ##### Function: ExtractRTPCValues
 `float[] Function ExtractRTPCValues(WwiseRTPCParam[] aRTPCParams) global private`
 
 For internal use only. Extracts an array of RTPC values from an array of WwiseRTPCParam.
 
+([TOC](#table-of-contents))
+
 ##### Function: PlayImpl
 `int Function PlayImpl(ObjectReference akSource, string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the Play function defined above. Play this Wwise Event from the given ObjectReference with an optional set of control parameters.
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayUIImpl
 `int Function PlayUIImpl(string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the PlayUI function defined above. Plays this Wwise Event as a UI sound with an optional set of control parameters.
 
+([TOC](#table-of-contents))
+
 ##### Function: PlayAndWaitImpl
 `bool Function PlayAndWaitImpl(ObjectReference akSource, string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the PlayAndWait function defined above. Play this Wwise Event from the given ObjectReference with an optional set of control parameters, and wait for it to finish before resuming execution.
+
+([TOC](#table-of-contents))
 
 ##### Function: PlayUIAndWaitImpl
 `bool Function PlayUIAndWaitImpl(string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the PlayUIAndWait function defined above. Plays this Wwise Event as a UI sound with an optional set of control parameters, and wait for it to finish before resuming execution.
 
+([TOC](#table-of-contents))
+
 ##### Function: UpdateInstanceRTPCsImpl
 `Function UpdateInstanceRTPCsImpl(int aiPlaybackInstance, string[] aRTPCNames, float[] aRTPCValues) native global private`
 
 For internal use only. Users should call the UpdateInstanceRTPCs function defined above. Updates a set of RTPC values on a given playback instance.
+
+([TOC](#table-of-contents))
 
 ### Script: InputEnableLayer
 `Scriptname InputEnableLayer extends ScriptObject Native Hidden`
 
 This is a single layer of input enable/disable. The end result of all layers in the game determine the actual state of the player's controls.
 
+([TOC](#table-of-contents))
+
 #### Function: Create (Global)
 `InputEnableLayer Function Create() Native Global`
 
 Creates a new input enable layer and returns it. These are limited, so make sure to dispose of it when you're done (by setting variables to None)
+
+([TOC](#table-of-contents))
 
 #### Function: Delete (Native)
 `Function Delete() Native`
 
 Force-deletes this input layer. Any variable pointing at this layer will become invalid and it should also clear any disables this layer had (unless code, for some reason, is keeping it alive).
 
+([TOC](#table-of-contents))
+
 #### Function: DisablePlayerControls (Native)
 `Function DisablePlayerControls(bool abMovement = true, bool abFighting = true, bool abCamSwitch = false, bool abLooking = false, bool abSneaking = false, bool abMenu = true, bool abActivate = true, bool abJournalTabs = false, bool abVATS = true, bool abFavorites = true, bool abRunning = false) Native`
 
 Disables the user's controls
+
+([TOC](#table-of-contents))
 
 #### Function: EnableActivate (Native)
 `Function EnableActivate(bool abEnable = true) Native`
 
 Enables/disables the player's ability to activate objects
 
+([TOC](#table-of-contents))
+
 #### Function: EnableVATS (Native)
 `Function EnableVATS(bool abEnable = true) Native`
 
 Enables/disables the player's VATS
+
+([TOC](#table-of-contents))
 
 #### Function: EnableCamSwitch (Native)
 `Function EnableCamSwitch(bool abEnable = true) Native`
 
 Enables/disables the player's ability to switch the camera between 1st and 3rd person
 
+([TOC](#table-of-contents))
+
 #### Function: EnableFarTravel (Native)
 `Function EnableFarTravel(bool abEnable = true) Native`
 
 Enables/disables the player's ability to far travel in a spaceship
+
+([TOC](#table-of-contents))
 
 #### Function: EnableFastTravel (Native)
 `Function EnableFastTravel(bool abEnable = true) Native`
 
 Enables/disables the player's ability to fast travel
 
+([TOC](#table-of-contents))
+
 #### Function: EnableFavorites (Native)
 `Function EnableFavorites(bool abEnable = true) Native`
 
 Enables/disables the player's ability to open the Favorites menu
+
+([TOC](#table-of-contents))
 
 #### Function: EnableGravJump (Native)
 `Function EnableGravJump(bool abEnable = true) Native`
 
 Enables/disables the player's ability to grav jump in a spaceship
 
+([TOC](#table-of-contents))
+
 #### Function: EnableTakeoff (Native)
 `Function EnableTakeoff(bool abEnable = true) Native`
 
 Enables/disables the player's ability to take off in a spaceship
+
+([TOC](#table-of-contents))
 
 #### Function: EnableFighting (Native)
 `Function EnableFighting(bool abEnable = true) Native`
 
 Enables/disables the player's ability to fight
 
+([TOC](#table-of-contents))
+
 #### Function: EnableJournal (Native)
 `Function EnableJournal(bool abEnable = true) Native`
 
 Enables/disables the player's ability to use the journal menu
+
+([TOC](#table-of-contents))
 
 #### Function: EnableJumping (Native)
 `Function EnableJumping(bool abEnable = true) Native`
 
 Enables/disables the player's ability to jump (Note: Movement disable/enable also touches this)
 
+([TOC](#table-of-contents))
+
 #### Function: EnableLocationDiscovery (Native)
 `Function EnableLocationDiscovery(bool abEnable = true) Native`
 
 Enables/disables the player's ability to discover new locations
+
+([TOC](#table-of-contents))
 
 #### Function: EnableLooking (Native)
 `Function EnableLooking(bool abEnable = true) Native`
 
 Enables/disables the player's ability to look around
 
+([TOC](#table-of-contents))
+
 #### Function: EnableMenu (Native)
 `Function EnableMenu(bool abEnable = true) Native`
 
 Enables/disables the player's ability to use the main menu
 
+([TOC](#table-of-contents))
+
 #### Function: EnableMovement (Native)
 `Function EnableMovement(bool abEnable = true) Native`
 
 Enables/disables the player's ability to move
+
+([TOC](#table-of-contents))
 
 #### Function: EnableRunning (Native)
 `Function EnableRunning(bool abEnable = true) Native`
@@ -15765,135 +20134,189 @@ Enables/disables the player's ability to run
 
 Enables/disables the player's ability to sprint
 
+([TOC](#table-of-contents))
+
 #### Function: EnableZKey (Native)
 `Function EnableZKey(bool abEnable = true) Native`
 
 Enables/disables the player's ability to z-key
+
+([TOC](#table-of-contents))
 
 #### Function: EnableHandscanner (Native)
 `Function EnableHandscanner(bool abEnable = true) Native`
 
 Enables/disables the player's ability to use the handscanner
 
+([TOC](#table-of-contents))
+
 #### Function: EnablePlayerControls (Native)
 `Function EnablePlayerControls(bool abMovement = true, bool abFighting = true, bool abCamSwitch = true, bool abLooking = true, bool abSneaking = true, bool abMenu = true, bool abActivate = true, bool abJournalTabs = true, bool abVATS = true, bool abFavorites = true, bool abRunning = true) Native`
 
 Enables the user's controls
+
+([TOC](#table-of-contents))
 
 #### Function: EnableInventoryMenuAccess (Native)
 `Function EnableInventoryMenuAccess(bool aEnable = true) Native`
 
 Enable/Disable access to the inventory menu from the data menu
 
+([TOC](#table-of-contents))
+
 #### Function: EnableSneaking (Native)
 `Function EnableSneaking(bool abEnable = true) Native`
 
 Enables/disables the player's ability to sneak
+
+([TOC](#table-of-contents))
 
 #### Function: IsActivateEnabled (Native)
 `bool Function IsActivateEnabled() Native`
 
 Returns whether activation is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsVATSEnabled (Native)
 `bool Function IsVATSEnabled() Native`
 
 Returns whether VATS is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsCamSwitchEnabled (Native)
 `bool Function IsCamSwitchEnabled() Native`
 
 Returns whether camera switch is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsFarTravelEnabled (Native)
 `bool Function IsFarTravelEnabled() Native`
 
 Returns whether far travel is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsFastTravelEnabled (Native)
 `bool Function IsFastTravelEnabled() Native`
 
 Returns whether fast travel is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsFavoritesEnabled (Native)
 `bool Function IsFavoritesEnabled() Native`
 
 Returns whether the Favorites menu is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsGravJumpEnabled (Native)
 `bool Function IsGravJumpEnabled() Native`
 
 Returns whether grav jump is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsTakeoffEnabled (Native)
 `bool Function IsTakeoffEnabled() Native`
 
 Returns whether ship takeoff is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsFightingEnabled (Native)
 `bool Function IsFightingEnabled() Native`
 
 Returns whether fighting is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsJournalEnabled (Native)
 `bool Function IsJournalEnabled() Native`
 
 Returns whether the journal menu is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsJumpingEnabled (Native)
 `bool Function IsJumpingEnabled() Native`
 
 Returns whether jumping is enabled on this layer (Note: Movement also controls this)
 
+([TOC](#table-of-contents))
+
 #### Function: IsLocationDiscoveryEnabled (Native)
 `bool Function IsLocationDiscoveryEnabled() native`
 
 Returns whether location discovery is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsLookingEnabled (Native)
 `bool Function IsLookingEnabled() Native`
 
 Returns whether looking is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsMenuEnabled (Native)
 `bool Function IsMenuEnabled() Native`
 
 Returns whether the menu is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsMovementEnabled (Native)
 `bool Function IsMovementEnabled() Native`
 
 Returns whether movement is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsRunningEnabled (Native)
 `bool Function IsRunningEnabled() Native`
 
 Returns whether running is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsSprintingEnabled (Native)
 `bool Function IsSprintingEnabled() Native`
 
 Returns whether sprinting is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsZKeyEnabled (Native)
 `bool Function IsZKeyEnabled() Native`
 
 Returns whether z-key is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: IsHandscannerEnabled (Native)
 `bool Function IsHandscannerEnabled() Native`
 
 Returns whether the handscanner is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsSneakingEnabled (Native)
 `bool Function IsSneakingEnabled() Native`
 
 Returns whether sneaking is enabled on this layer
 
+([TOC](#table-of-contents))
+
 #### Function: IsInventoryMenuAccessEnabled (Native)
 `bool Function IsInventoryMenuAccessEnabled() Native`
 
 Returns whether access to the inventory menu is enabled on this layer
+
+([TOC](#table-of-contents))
 
 #### Function: Reset (Native)
 `Function Reset() Native`
@@ -15903,25 +20326,35 @@ Re-enables all controls currently disabled on this layer
 ## Script: Utility
 `Scriptname Utility Native Hidden`
 
+([TOC](#table-of-contents))
+
 ### Function: CallGlobalFunction (Global)
 `Var Function CallGlobalFunction(string asScriptName, string asFuncName, Var[] aParams) native global`
 
 Calls a global function specified by name. Note that the compiler cannot check that the function exists, nor that the parameters are the right type. It will also not be able to auto-cast, so you must pre-cast the parameters to the right type (derived or parent types won't work). Will error if the function or script type are not valid or don't exist
+
+([TOC](#table-of-contents))
 
 ### Function: CallGlobalFunctionNoWait (Global)
 `Function CallGlobalFunctionNoWait(string asScriptName, string asFuncName, Var[] aParams) native global`
 
 Calls a global function specified by name without waiting for it to return. Note that the compiler cannot check that the function exists, nor that the parameters are the right type. It will also not be able to auto-cast, so you must pre-cast the parameters to the right type (derived or parent types won't work). Will error if the function or script type are not valid or don't exist
 
+([TOC](#table-of-contents))
+
 ### Function: GameTimeToString (Global)
 `string Function GameTimeToString(float afGameTime) native global`
 
 Converts a float game time (in terms of game days passed) to a string detailing the date and time it represents in "MM/DD/YYYY HH:MM" format. A 24-hour clock is used, and the function is latent (due to issues in the current architecture with returning strings from code)
 
+([TOC](#table-of-contents))
+
 ### Function: GetCurrentGameTime (Global)
 `float Function GetCurrentGameTime() native global`
 
 Obtains the current game time in terms of game days passed (same as the global variable)
+
+([TOC](#table-of-contents))
 
 ### Function: GetCurrentRealTime (Global)
 `float Function GetCurrentRealTime() native global`
@@ -15932,75 +20365,105 @@ Does not take into account menu-paused, or VM frozen time
 
 Most useful for determining how long something took to run
 
+([TOC](#table-of-contents))
+
 ### Function: GetCurrentStackID
 `int Function GetCurrentStackID() native global debugOnly`
 
 Obtains the ID number of the current running stack
+
+([TOC](#table-of-contents))
 
 ### Function: IntToHex (Native)
 `String Function IntToHex(int IntID) global native`
 
 Int to Hex converter. General use, but mainly for converting GetFormID which returns an Int to get the Hex ID
 
+([TOC](#table-of-contents))
+
 ### Function: IsGameMenuPaused (Global)
 `bool Function IsGameMenuPaused() native global`
 
 Returns whether the game is currently in menu-paused or not
+
+([TOC](#table-of-contents))
 
 ### Function: RandomFloat (Global)
 `float Function RandomFloat(float afMin = 0.0, float afMax = 1.0) native global`
 
 Generates a random floating point number between afMin and afMax (inclusive)
 
+([TOC](#table-of-contents))
+
 ### Function: RandomFloatsFromSeed (Global)
 `float[] Function RandomFloatsFromSeed(int aiSeed, int aiCount, float afMin = 0.0, float afMax = 1.0) native global`
 
 Generates an array of pseudorandom floating point numbers from a specific seed between afMin and afMax (inclusive)
+
+([TOC](#table-of-contents))
 
 ### Function: RandomInt (Global)
 `int Function RandomInt(int aiMin = 0, int aiMax = 100) native global`
 
 Generates a random integer between aiMin and aiMax (inclusive)
 
+([TOC](#table-of-contents))
+
 ### Function: RandomIntsFromSeed (Global)
 `int[] Function RandomIntsFromSeed(int aiSeed, int aiCount, int aiMin = 0, int aiMax = 100) native global`
 
 Generates an array of pseudorandom integer numbers from a specific seed between aiMin and aiMax (inclusive)
+
+([TOC](#table-of-contents))
 
 ### Function: SetINIFloat
 `function SetINIFloat(string ini, float value) native global debugOnly`
 
 Set the given INI by type
 
+([TOC](#table-of-contents))
+
 ### Function: SetINIInt
 `function SetINIInt(string ini, int value) native global debugOnly`
 
 Set the given INI by type
+
+([TOC](#table-of-contents))
 
 ### Function: SetINIBool
 `function SetINIBool(string ini, bool value) native global debugOnly`
 
 Set the given INI by type
 
+([TOC](#table-of-contents))
+
 ### Function: SetINIString
 `function SetINIString(string ini, string value) native global debugOnly`
 
 Set the given INI by type
+
+([TOC](#table-of-contents))
 
 ### Function: SplitStringChars (Global)
 `int[] Function SplitStringChars(string aString) native global`
 
 String parsing functions
 
+([TOC](#table-of-contents))
+
 ### Function: Wait (Global)
 `Function Wait(float afSeconds) native global`
 
 Waits for the specified amount of time (latent). Timer will not run during menu mode
 
+([TOC](#table-of-contents))
+
 ### Function: WaitGameTime (Global)
 `Function WaitGameTime(float afHours) native global`
 
 Waits for the specified amount of game time (latent)
+
+([TOC](#table-of-contents))
 
 ### Function: WaitMenuPause (Global)
 `Function WaitMenuPause(float afSeconds) native global`
@@ -16008,6 +20471,8 @@ Waits for the specified amount of game time (latent)
 Waits for the specified amount of time (latent) - Timer WILL run during menu mode
 
 `Frame rate capture function - only available in beta version`
+
+([TOC](#table-of-contents))
 
 ### Function: CaptureFrameRate
 `string Function CaptureFrameRate(int numFrames) native global debugOnly`
@@ -16018,12 +20483,16 @@ Gets you a string describing the frame rate for a certain number of frames
 
 (String will be no longer than 1K characters long, separated by commas)
 
+([TOC](#table-of-contents))
+
 ### Function: EnterTestData
 `Function EnterTestData(string asTestType, string asTestMatter, string asTestDetails, string asTestResultContext, string asTestResult) native global debugOnly`
 
 Frame rate capture function - only available in beta version
 
 Sends the passed in test data to the tests website.
+
+([TOC](#table-of-contents))
 
 ### Function: PostStartUpTimes
 `Function PostStartUpTimes() native global debugOnly`
@@ -16032,12 +20501,16 @@ Sends the start up times to the tests website.
 
 Frame rate capture function - only available in beta version
 
+([TOC](#table-of-contents))
+
 ### Function: StartFrameRateCapture
 `Function StartFrameRateCapture() native global debugOnly`
 
 Starts or ends a frame rate capture -- then you can get the min or max since frame capture started at any time
 
 Frame rate capture function - only available in beta version
+
+([TOC](#table-of-contents))
 
 ### Function: EndFrameRateCapture
 `Function EndFrameRateCapture() native global debugOnly`
@@ -16046,20 +20519,28 @@ Starts or ends a frame rate capture -- then you can get the min or max since fra
 
 Frame rate capture function - only available in beta version
 
+([TOC](#table-of-contents))
+
 ### Function: GetAverageFrameRate
 `float Function GetAverageFrameRate() native global debugOnly`
 
 Frame rate capture function - only available in beta version
+
+([TOC](#table-of-contents))
 
 ### Function: GetMinFrameRate
 `float Function GetMinFrameRate() native global debugOnly`
 
 Frame rate capture function - only available in beta version
 
+([TOC](#table-of-contents))
+
 ### Function: GetMaxFrameRate
 `float Function GetMaxFrameRate() native global debugOnly`
 
 Frame rate capture function - only available in beta version
+
+([TOC](#table-of-contents))
 
 ### Function: GetCurrentMemory
 `string Function GetCurrentMemory() native global debugOnly`
@@ -16068,30 +20549,42 @@ Must be called first, it sets up the memory stats used by the other functions
 
 Memory tracking function - only available if memory tracking is turned on
 
+([TOC](#table-of-contents))
+
 ### Function: GetBudgetCount
 `int Function GetBudgetCount() native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
+
+([TOC](#table-of-contents))
 
 ### Function: GetCurrentBudget
 `string Function GetCurrentBudget(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
 
+([TOC](#table-of-contents))
+
 ### Function: GetBudgetLimit
 `string Function GetBudgetLimit(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
+
+([TOC](#table-of-contents))
 
 ### Function: OverBudget
 `bool Function OverBudget(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
 
+([TOC](#table-of-contents))
+
 ### Function: GetBudgetName
 `string Function GetBudgetName(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
+
+([TOC](#table-of-contents))
 
 ### Function: ExpiryDay (Global)
 `float Function ExpiryDay(float DaysFromNow, Planet LocalPlanet = none, float MaxUniversalDays = -1.0, float FutureStartDay = -1.0) global`
@@ -16106,20 +20599,28 @@ returns a float representing days in the future from now (in terms of `GameDaysP
 
 `FutureStartDay`: (optional, ignored if < GameDaysPassed) - the start day to add DaysFromNow to.
 
+([TOC](#table-of-contents))
+
 ### Function: HasExpiryDayPassed (Global)
 `bool Function HasExpiryDayPassed(float afExpiryDay) global`
 
 checks to see if the passed in value is less than the current day
+
+([TOC](#table-of-contents))
 
 ### Function: GetHoursUntilLocalHour (Global)
 `float Function GetHoursUntilLocalHour(float afTargetHourLocal) global`
 
 returns hours until specified LOCAL target hour (local equivalent of 24-hour time, 0.0-24.0)
 
+([TOC](#table-of-contents))
+
 ### Function: GetFirstPlayer (Global)
 `ObjectReference Function GetFirstPlayer(ObjectReference refToCheck01, ObjectReference refToCheck02, ObjectReference refToCheck03 = NONE, ObjectReference refToCheck04 = NONE) global`
 
 returns first player in list of refs passed in (mainly for use in distance check events)
+
+([TOC](#table-of-contents))
 
 ### Function: GetFirstNonPlayer (Global)
 `ObjectReference Function GetFirstNonPlayer(ObjectReference refToCheck01, ObjectReference refToCheck02, ObjectReference refToCheck03 = NONE, ObjectReference refToCheck04 = NONE) global`
