@@ -5,220 +5,220 @@
     - [Table Of Contents](#table-of-contents)
 - [Details](#details)
     - [Script: Debug](#script-debug)
-        - [Function: AutomatedTestLogDebug (Global)](#function-automatedtestlogdebug-global)
-        - [Function: AutomatedTestLogError (Global)](#function-automatedtestlogerror-global)
-        - [Function: AutomatedTestLogProgress (Global)](#function-automatedtestlogprogress-global)
-        - [Function: CenterOnCell (Global)](#function-centeroncell-global)
-        - [Function: CenterOnCellAndWait (Global)](#function-centeroncellandwait-global)
-        - [Function: PlayerMoveToAndWait (Global)](#function-playermovetoandwait-global)
-        - [Function: CloseUserLog (Global)](#function-closeuserlog-global)
-        - [Function: DBSendPlayerPosition (Global)](#function-dbsendplayerposition-global)
-        - [Function: DumpAliasData (Global)](#function-dumpaliasdata-global)
-        - [Function: DumpEventRegistrations (Global)](#function-dumpeventregistrations-global)
-        - [Function: EnableAI (Global)](#function-enableai-global)
-        - [Function: EnableCollisions (Global)](#function-enablecollisions-global)
-        - [Function: EnableDetection (Global)](#function-enabledetection-global)
-        - [Function: EnableMenus (Global)](#function-enablemenus-global)
-        - [Function: ExecuteConsole (Global)](#function-executeconsole-global)
-        - [Function: GetConfigName (Global)](#function-getconfigname-global)
-        - [Function: GetPlatformName (Global)](#function-getplatformname-global)
-        - [Function: GetVersionNumber (Global)](#function-getversionnumber-global)
-        - [Function: MessageBox (Global)](#function-messagebox-global)
-        - [Function: Notification (Global)](#function-notification-global)
-        - [Function: OpenUserLog (Global)](#function-openuserlog-global)
-        - [Function: QuitGame (Global)](#function-quitgame-global)
-        - [Function: SetGodMode (Global)](#function-setgodmode-global)
-        - [Function: ShowRefPosition (Global)](#function-showrefposition-global)
-        - [Function: StartScriptProfiling (Global)](#function-startscriptprofiling-global)
-        - [Function: StartStackProfiling (Global)](#function-startstackprofiling-global)
-        - [Function: StartStackRootProfiling (Global)](#function-startstackrootprofiling-global)
-        - [Function: StopScriptProfiling (Global)](#function-stopscriptprofiling-global)
-        - [Function: StopStackProfiling (Global)](#function-stopstackprofiling-global)
-        - [Function: StopStackRootProfiling (Global)](#function-stopstackrootprofiling-global)
-        - [Function: Trace (Global)](#function-trace-global)
-        - [Function: TraceFunction (Global)](#function-tracefunction-global)
-        - [Function: TraceStack (Global)](#function-tracestack-global)
-        - [Function: TraceUser (Global)](#function-traceuser-global)
+        - [Function: AutomatedTestLogDebug (Native) (Global)](#function-automatedtestlogdebug-native-global)
+        - [Function: AutomatedTestLogError (Native) (Global)](#function-automatedtestlogerror-native-global)
+        - [Function: AutomatedTestLogProgress (Native) (Global)](#function-automatedtestlogprogress-native-global)
+        - [Function: CenterOnCell (Native) (Global)](#function-centeroncell-native-global)
+        - [Function: CenterOnCellAndWait (Native) (Global)](#function-centeroncellandwait-native-global)
+        - [Function: PlayerMoveToAndWait (Native) (Global)](#function-playermovetoandwait-native-global)
+        - [Function: CloseUserLog (Native) (Global)](#function-closeuserlog-native-global)
+        - [Function: DBSendPlayerPosition (Native) (Global)](#function-dbsendplayerposition-native-global)
+        - [Function: DumpAliasData (Native) (Global)](#function-dumpaliasdata-native-global)
+        - [Function: DumpEventRegistrations (Native) (Global)](#function-dumpeventregistrations-native-global)
+        - [Function: EnableAI (Native) (Global)](#function-enableai-native-global)
+        - [Function: EnableCollisions (Native) (Global)](#function-enablecollisions-native-global)
+        - [Function: EnableDetection (Native) (Global)](#function-enabledetection-native-global)
+        - [Function: EnableMenus (Native) (Global)](#function-enablemenus-native-global)
+        - [Function: ExecuteConsole (Native) (Global)](#function-executeconsole-native-global)
+        - [Function: GetConfigName (Native) (Global)](#function-getconfigname-native-global)
+        - [Function: GetPlatformName (Native) (Global)](#function-getplatformname-native-global)
+        - [Function: GetVersionNumber (Native) (Global)](#function-getversionnumber-native-global)
+        - [Function: MessageBox (Native) (Global)](#function-messagebox-native-global)
+        - [Function: Notification (Native) (Global)](#function-notification-native-global)
+        - [Function: OpenUserLog (Native) (Global)](#function-openuserlog-native-global)
+        - [Function: QuitGame (Native) (Global)](#function-quitgame-native-global)
+        - [Function: SetGodMode (Native) (Global)](#function-setgodmode-native-global)
+        - [Function: ShowRefPosition (Native) (Global)](#function-showrefposition-native-global)
+        - [Function: StartScriptProfiling (Native) (Global)](#function-startscriptprofiling-native-global)
+        - [Function: StartStackProfiling (Native) (Global)](#function-startstackprofiling-native-global)
+        - [Function: StartStackRootProfiling (Native) (Global)](#function-startstackrootprofiling-native-global)
+        - [Function: StopScriptProfiling (Native) (Global)](#function-stopscriptprofiling-native-global)
+        - [Function: StopStackProfiling (Native) (Global)](#function-stopstackprofiling-native-global)
+        - [Function: StopStackRootProfiling (Native) (Global)](#function-stopstackrootprofiling-native-global)
+        - [Function: Trace (Native) (Global)](#function-trace-native-global)
+        - [Function: TraceFunction (Native) (Global)](#function-tracefunction-native-global)
+        - [Function: TraceStack (Native) (Global)](#function-tracestack-native-global)
+        - [Function: TraceUser (Native) (Global)](#function-traceuser-native-global)
         - [Function: TraceConditionalGlobal (Global)](#function-traceconditionalglobal-global)
         - [Function: TraceConditional (Global)](#function-traceconditional-global)
         - [Function: TraceAndBox (Global)](#function-traceandbox-global)
         - [Function: TraceSelf (Global)](#function-traceself-global)
         - [Function: TraceLog (Global)](#function-tracelog-global)
     - [Script: Game](#script-game)
-        - [Function: Function: AddAchievement](#function-function-addachievement)
-        - [Function: AddToAvailableCrew (Global)](#function-addtoavailablecrew-global)
-        - [Function: AddPerkPoints (Global)](#function-addperkpoints-global)
-        - [Function: AddPlayerOwnedShip (Global)](#function-addplayerownedship-global)
-        - [Function: AdvanceSkill (Global)](#function-advanceskill-global)
-        - [Function: AreHostileActorsNear (Global)](#function-arehostileactorsnear-global)
-        - [Function: ClearPrison (Global)](#function-clearprison-global)
-        - [Function: ClearTempEffects (Global)](#function-cleartempeffects-global)
-        - [Function: Error](#function-error)
-        - [Function: FadeOutGame (Global)](#function-fadeoutgame-global)
-        - [Function: FastTravel (Global)](#function-fasttravel-global)
-        - [Function: FindClosestReferenceOfType (Global)](#function-findclosestreferenceoftype-global)
-        - [Function: FindRandomReferenceOfType (Global)](#function-findrandomreferenceoftype-global)
-        - [Function: FindClosestReferenceOfAnyTypeInList (Global)](#function-findclosestreferenceofanytypeinlist-global)
-        - [Function: FindRandomReferenceOfAnyTypeInList (Global)](#function-findrandomreferenceofanytypeinlist-global)
+        - [Function: AddAchievement (Native) (Global)](#function-addachievement-native-global)
+        - [Function: AddToAvailableCrew (Native) (Global)](#function-addtoavailablecrew-native-global)
+        - [Function: AddPerkPoints (Native) (Global)](#function-addperkpoints-native-global)
+        - [Function: AddPlayerOwnedShip (Native) (Global)](#function-addplayerownedship-native-global)
+        - [Function: AdvanceSkill (Native) (Global)](#function-advanceskill-native-global)
+        - [Function: AreHostileActorsNear (Native) (Global)](#function-arehostileactorsnear-native-global)
+        - [Function: ClearPrison (Native) (Global)](#function-clearprison-native-global)
+        - [Function: ClearTempEffects (Native) (Global)](#function-cleartempeffects-native-global)
+        - [Function: Error (Native) (Global)](#function-error-native-global)
+        - [Function: FadeOutGame (Native) (Global)](#function-fadeoutgame-native-global)
+        - [Function: FastTravel (Native) (Global)](#function-fasttravel-native-global)
+        - [Function: FindClosestReferenceOfType (Native) (Global)](#function-findclosestreferenceoftype-native-global)
+        - [Function: FindRandomReferenceOfType (Native) (Global)](#function-findrandomreferenceoftype-native-global)
+        - [Function: FindClosestReferenceOfAnyTypeInList (Native) (Global)](#function-findclosestreferenceofanytypeinlist-native-global)
+        - [Function: FindRandomReferenceOfAnyTypeInList (Native) (Global)](#function-findrandomreferenceofanytypeinlist-native-global)
         - [Function: FindClosestReferenceOfTypeFromRef (Global)](#function-findclosestreferenceoftypefromref-global)
         - [Function: FindRandomReferenceOfTypeFromRef (Global)](#function-findrandomreferenceoftypefromref-global)
         - [Function: FindClosestReferenceOfAnyTypeInListFromRef (Global)](#function-findclosestreferenceofanytypeinlistfromref-global)
         - [Function: FindRandomReferenceOfAnyTypeInListFromRef (Global)](#function-findrandomreferenceofanytypeinlistfromref-global)
-        - [Function: FindClosestActor (Global)](#function-findclosestactor-global)
-        - [Function: FindClosestLivingActor (Global)](#function-findclosestlivingactor-global)
-        - [Function: FindRandomActor (Global)](#function-findrandomactor-global)
-        - [Function: FindRandomLivingActor (Global)](#function-findrandomlivingactor-global)
+        - [Function: FindClosestActor (Native) (Global)](#function-findclosestactor-native-global)
+        - [Function: FindClosestLivingActor (Native) (Global)](#function-findclosestlivingactor-native-global)
+        - [Function: FindRandomActor (Native) (Global)](#function-findrandomactor-native-global)
+        - [Function: FindRandomLivingActor (Native) (Global)](#function-findrandomlivingactor-native-global)
         - [Function: FindClosestActorFromRef (Global)](#function-findclosestactorfromref-global)
         - [Function: FindClosestLivingActorFromRef (Global)](#function-findclosestlivingactorfromref-global)
         - [Function: FindRandomActorFromRef (Global)](#function-findrandomactorfromref-global)
         - [Function: FindRandomLivingActorFromRef (Global)](#function-findrandomlivingactorfromref-global)
-        - [Function: ForceDisableSSRDirLight (Global)](#function-forcedisablessrdirlight-global)
-        - [Function: ForceThirdPerson (Global)](#function-forcethirdperson-global)
-        - [Function: ForceFirstPerson (Global)](#function-forcefirstperson-global)
-        - [Function: GetXPForLevel (Global)](#function-getxpforlevel-global)
-        - [Function: ShowFirstPersonGeometry (Global)](#function-showfirstpersongeometry-global)
-        - [Function: ShowAllMapMarkers (Global)](#function-showallmapmarkers-global)
-        - [Function: GameplayAutomatedTestComplete](#function-gameplayautomatedtestcomplete)
-        - [Function: GetAggressionAV (Global)](#function-getaggressionav-global)
-        - [Function: GetAgilityAV (Global)](#function-getagilityav-global)
-        - [Function: GetAllLocations (Global)](#function-getalllocations-global)
-        - [Function: GetMatchingLocations (Native)](#function-getmatchinglocations-native)
+        - [Function: ForceDisableSSRDirLight (Native) (Global)](#function-forcedisablessrdirlight-native-global)
+        - [Function: ForceThirdPerson (Native) (Global)](#function-forcethirdperson-native-global)
+        - [Function: ForceFirstPerson (Native) (Global)](#function-forcefirstperson-native-global)
+        - [Function: GetXPForLevel (Native) (Global)](#function-getxpforlevel-native-global)
+        - [Function: ShowFirstPersonGeometry (Native) (Global)](#function-showfirstpersongeometry-native-global)
+        - [Function: ShowAllMapMarkers (Native) (Global)](#function-showallmapmarkers-native-global)
+        - [Function: GameplayAutomatedTestComplete (Native) (Global)](#function-gameplayautomatedtestcomplete-native-global)
+        - [Function: GetAggressionAV (Native) (Global)](#function-getaggressionav-native-global)
+        - [Function: GetAgilityAV (Native) (Global)](#function-getagilityav-native-global)
+        - [Function: GetAllLocations (Native) (Global)](#function-getalllocations-native-global)
+        - [Function: GetMatchingLocations (Native) (Global)](#function-getmatchinglocations-native-global)
         - [Function: GetMatchingLocation (Global)](#function-getmatchinglocation-global)
-        - [Function: GetCameraHeadingAngle (Global)](#function-getcameraheadingangle-global)
+        - [Function: GetCameraHeadingAngle (Native) (Global)](#function-getcameraheadingangle-native-global)
         - [Function: GetCaps (Global)](#function-getcaps-global)
         - [Function: GetCredits (Global)](#function-getcredits-global)
-        - [Function: GetCharismaAV (Global)](#function-getcharismaav-global)
-        - [Function: GetConfidenceAV (Global)](#function-getconfidenceav-global)
+        - [Function: GetCharismaAV (Native) (Global)](#function-getcharismaav-native-global)
+        - [Function: GetConfidenceAV (Native) (Global)](#function-getconfidenceav-native-global)
         - [Function: GetDieRoll (Global)](#function-getdieroll-global)
         - [Function: GetDieRollSuccess (Global)](#function-getdierollsuccess-global)
-        - [Function: GetDifficulty (Global)](#function-getdifficulty-global)
-        - [Function: GetEnduranceAV (Global)](#function-getenduranceav-global)
-        - [Function: GetForm (Global)](#function-getform-global)
-        - [Function: GetFormFromFile (Global)](#function-getformfromfile-global)
-        - [Function: GetGameSettingFloat (Global)](#function-getgamesettingfloat-global)
-        - [Function: GetGameSettingInt (Global)](#function-getgamesettingint-global)
-        - [Function: GetGameSettingString (Global)](#function-getgamesettingstring-global)
-        - [Function: GetGameSettingUInt (Global)](#function-getgamesettinguint-global)
-        - [Function: GetGameSettingBool (Global)](#function-getgamesettingbool-global)
-        - [Function: GetHealthAV (Global)](#function-gethealthav-global)
-        - [Function: GetIntelligenceAV (Global)](#function-getintelligenceav-global)
-        - [Function: GetLuckAV (Global)](#function-getluckav-global)
-        - [Function: GetInvulnerableAV (Global)](#function-getinvulnerableav-global)
-        - [Function: GetPerceptionAV (Global)](#function-getperceptionav-global)
-        - [Function: GetPlayer (Global)](#function-getplayer-global)
-        - [Function: GetPlayerActiveQuests (Global)](#function-getplayeractivequests-global)
-        - [Function: GetPlayerActiveDialogueUnsaidInfo (Global)](#function-getplayeractivedialogueunsaidinfo-global)
-        - [Function: GetPlayerFollowers (Global)](#function-getplayerfollowers-global)
+        - [Function: GetDifficulty (Native) (Global)](#function-getdifficulty-native-global)
+        - [Function: GetEnduranceAV (Native) (Global)](#function-getenduranceav-native-global)
+        - [Function: GetForm (Native) (Global)](#function-getform-native-global)
+        - [Function: GetFormFromFile (Native) (Global)](#function-getformfromfile-native-global)
+        - [Function: GetGameSettingFloat (Native) (Global)](#function-getgamesettingfloat-native-global)
+        - [Function: GetGameSettingInt (Native) (Global)](#function-getgamesettingint-native-global)
+        - [Function: GetGameSettingString (Native) (Global)](#function-getgamesettingstring-native-global)
+        - [Function: GetGameSettingUInt (Native) (Global)](#function-getgamesettinguint-native-global)
+        - [Function: GetGameSettingBool (Native) (Global)](#function-getgamesettingbool-native-global)
+        - [Function: GetHealthAV (Native) (Global)](#function-gethealthav-native-global)
+        - [Function: GetIntelligenceAV (Native) (Global)](#function-getintelligenceav-native-global)
+        - [Function: GetLuckAV (Native) (Global)](#function-getluckav-native-global)
+        - [Function: GetInvulnerableAV (Native) (Global)](#function-getinvulnerableav-native-global)
+        - [Function: GetPerceptionAV (Native) (Global)](#function-getperceptionav-native-global)
+        - [Function: GetPlayer (Native) (Global)](#function-getplayer-native-global)
+        - [Function: GetPlayerActiveQuests (Native) (Global)](#function-getplayeractivequests-native-global)
+        - [Function: GetPlayerActiveDialogueUnsaidInfo (Native) (Global)](#function-getplayeractivedialogueunsaidinfo-native-global)
+        - [Function: GetPlayerFollowers (Native) (Global)](#function-getplayerfollowers-native-global)
         - [Function: GetPlayerLevel (Global)](#function-getplayerlevel-global)
-        - [Function: GetPlayerGrabbedRef (Global)](#function-getplayergrabbedref-global)
-        - [Function: GetPlayerRadioFrequency (Global)](#function-getplayerradiofrequency-global)
-        - [Function: GetPlayersLastRiddenHorse (Global)](#function-getplayerslastriddenhorse-global)
-        - [Function: GetRealHoursPassed (Global)](#function-getrealhourspassed-global)
-        - [Function: GetSuspiciousAV (Global)](#function-getsuspiciousav-global)
-        - [Function: GetStrengthAV (Global)](#function-getstrengthav-global)
+        - [Function: GetPlayerGrabbedRef (Native) (Global)](#function-getplayergrabbedref-native-global)
+        - [Function: GetPlayerRadioFrequency (Native) (Global)](#function-getplayerradiofrequency-native-global)
+        - [Function: GetPlayersLastRiddenHorse (Native) (Global)](#function-getplayerslastriddenhorse-native-global)
+        - [Function: GetRealHoursPassed (Native) (Global)](#function-getrealhourspassed-native-global)
+        - [Function: GetSuspiciousAV (Native) (Global)](#function-getsuspiciousav-native-global)
+        - [Function: GetStrengthAV (Native) (Global)](#function-getstrengthav-native-global)
         - [Function: GivePlayerCaps (Global)](#function-giveplayercaps-global)
-        - [Function: HideContrabandScanWarning (Global)](#function-hidecontrabandscanwarning-global)
-        - [Function: HideHudMenus (Global)](#function-hidehudmenus-global)
+        - [Function: HideContrabandScanWarning (Native) (Global)](#function-hidecontrabandscanwarning-native-global)
+        - [Function: HideHudMenus (Native) (Global)](#function-hidehudmenus-native-global)
         - [Function: RemovePlayerCaps (Global)](#function-removeplayercaps-global)
-        - [Function: IncrementSkill (Global)](#function-incrementskill-global)
-        - [Function: IncrementStat (Global)](#function-incrementstat-global)
-        - [Function: IsActivateControlsEnabled (Global)](#function-isactivatecontrolsenabled-global)
-        - [Function: IsAutomatedTestControllingPlayerInProgress](#function-isautomatedtestcontrollingplayerinprogress)
-        - [Function: IsVATSControlsEnabled (Global)](#function-isvatscontrolsenabled-global)
-        - [Function: IsVATSPlaybackActive (Global)](#function-isvatsplaybackactive-global)
-        - [Function: IsCamSwitchControlsEnabled (Global)](#function-iscamswitchcontrolsenabled-global)
-        - [Function: IsFarTravelControlsEnabled (Global)](#function-isfartravelcontrolsenabled-global)
-        - [Function: IsFastTravelControlsEnabled (Global)](#function-isfasttravelcontrolsenabled-global)
-        - [Function: IsFastTravelEnabled (Global)](#function-isfasttravelenabled-global)
-        - [Function: IsFavoritesControlsEnabled (Global)](#function-isfavoritescontrolsenabled-global)
-        - [Function: IsGravJumpControlsEnabled (Global)](#function-isgravjumpcontrolsenabled-global)
-        - [Function: IsGuardPursuingPlayer (Global)](#function-isguardpursuingplayer-global)
-        - [Function: IsTakeoffControlsEnabled (Global)](#function-istakeoffcontrolsenabled-global)
-        - [Function: IsFightingControlsEnabled (Global)](#function-isfightingcontrolsenabled-global)
-        - [Function: IsJournalControlsEnabled (Global)](#function-isjournalcontrolsenabled-global)
-        - [Function: IsJumpingControlsEnabled (Global)](#function-isjumpingcontrolsenabled-global)
-        - [Function: IsLookingControlsEnabled (Global)](#function-islookingcontrolsenabled-global)
-        - [Function: IsMenuControlsEnabled (Global)](#function-ismenucontrolsenabled-global)
-        - [Function: IsMovementControlsEnabled (Global)](#function-ismovementcontrolsenabled-global)
-        - [Function: IsPluginInstalled (Global)](#function-isplugininstalled-global)
-        - [Function: IsPlayerInDialogue (Global)](#function-isplayerindialogue-global)
-        - [Function: IsPlayerInMessageBox (Global)](#function-isplayerinmessagebox-global)
-        - [Function: IsPlayerInRadioRange (Global)](#function-isplayerinradiorange-global)
-        - [Function: IsPlayerListening (Global)](#function-isplayerlistening-global)
-        - [Function: IsPlayerLoitering (Global)](#function-isplayerloitering-global)
-        - [Function: IsPlayerSpaceshipOwner (Global)](#function-isplayerspaceshipowner-global)
-        - [Function: IsPlayerRadioOn (Global)](#function-isplayerradioon-global)
-        - [Function: IsResearchComplete (Global)](#function-isresearchcomplete-global)
-        - [Function: IsSneakingControlsEnabled (Global)](#function-issneakingcontrolsenabled-global)
-        - [Function: PassTime (Global)](#function-passtime-global)
-        - [Function: PlayBink (Global)](#function-playbink-global)
-        - [Function: PlayBinkNoWait (Global)](#function-playbinknowait-global)
-        - [Function: PrecacheCharGen (Global)](#function-precachechargen-global)
-        - [Function: PrecacheCharGenClear (Global)](#function-precachechargenclear-global)
-        - [Function: PopPlayerTo (Global)](#function-popplayerto-global)
-        - [Function: QueryStat (Global)](#function-querystat-global)
-        - [Function: QuitToMainMenu (Global)](#function-quittomainmenu-global)
-        - [Function: RemoveFromAvailableCrew (Global)](#function-removefromavailablecrew-global)
-        - [Function: RemovePlayerOwnedShip (Global)](#function-removeplayerownedship-global)
-        - [Function: RequestAutoSave (Global)](#function-requestautosave-global)
-        - [Function: RequestDialogueSkip (Global)](#function-requestdialogueskip-global)
-        - [Function: RequestDialogueExit (Global)](#function-requestdialogueexit-global)
-        - [Function: RequestDialogueSelect (Global)](#function-requestdialogueselect-global)
-        - [Function: RequestGameplayBotState (Global)](#function-requestgameplaybotstate-global)
-        - [Function: RequestMessageBoxSelect (Global)](#function-requestmessageboxselect-global)
-        - [Function: RequestHUDRolloverRefresh (Global)](#function-requesthudrolloverrefresh-global)
-        - [Function: RequestModel (Global)](#function-requestmodel-global)
-        - [Function: RequestSave (Global)](#function-requestsave-global)
-        - [Function: RequestSaveByName](#function-requestsavebyname)
-        - [Function: CreateStarbornGame (Global)](#function-createstarborngame-global)
-        - [Function: RewardPlayerXP (Global)](#function-rewardplayerxp-global)
-        - [Function: ServeTime (Global)](#function-servetime-global)
-        - [Function: SetCameraTarget (Global)](#function-setcameratarget-global)
-        - [Function: SetCharGenHUDMode (Global)](#function-setchargenhudmode-global)
-        - [Function: SetHandscannerDistortionLevel (Global)](#function-sethandscannerdistortionlevel-global)
-        - [Function: SetInChargen (Global)](#function-setinchargen-global)
-        - [Function: SetPlayerAIDriven (Global)](#function-setplayeraidriven-global)
-        - [Function: SetPlayerOnElevator (Global)](#function-setplayeronelevator-global)
-        - [Function: TrySetPlayerHomeSpaceShip (Global)](#function-trysetplayerhomespaceship-global)
-        - [Function: GetPlayerHomeSpaceShip (Global)](#function-getplayerhomespaceship-global)
-        - [Function: GetPlayerOwnedShips (Global)](#function-getplayerownedships-global)
-        - [Function: SetPlayerRadioFrequency (Global)](#function-setplayerradiofrequency-global)
-        - [Function: SetPlayerReportCrime (Global)](#function-setplayerreportcrime-global)
-        - [Function: SetSittingRotation (Global)](#function-setsittingrotation-global)
-        - [Function: ShakeCamera (Global)](#function-shakecamera-global)
-        - [Function: ShakeController (Global)](#function-shakecontroller-global)
-        - [Function: SetLocalTime (Global)](#function-setlocaltime-global)
-        - [Function: GetLocalTime (Global)](#function-getlocaltime-global)
-        - [Function: ShowContrabandScanWarning (Global)](#function-showcontrabandscanwarning-global)
-        - [Function: ShowCustomWatchAlert (Global)](#function-showcustomwatchalert-global)
-        - [Function: ShowFatigueWarningOnHUD (Global)](#function-showfatiguewarningonhud-global)
-        - [Function: ShowMissionBoardMenu (Global)](#function-showmissionboardmenu-global)
-        - [Function: ShowRaceMenu (Global)](#function-showracemenu-global)
-        - [Function: ShowGalaxyStarMapMenu (Global)](#function-showgalaxystarmapmenu-global)
-        - [Function: ShowTitleSequenceMenu (Global)](#function-showtitlesequencemenu-global)
-        - [Function: HideTitleSequenceMenu (Global)](#function-hidetitlesequencemenu-global)
-        - [Function: StartTitleSequence (Global)](#function-starttitlesequence-global)
-        - [Function: TriggerScreenBlood (Global)](#function-triggerscreenblood-global)
-        - [Function: PlayEventCamera (Global)](#function-playeventcamera-global)
-        - [Function: StartDialogueCameraOrCenterOnTarget (Global)](#function-startdialoguecameraorcenterontarget-global)
-        - [Function: StopDialogueCamera (Global)](#function-stopdialoguecamera-global)
-        - [Function: TurnPlayerRadioOn (Global)](#function-turnplayerradioon-global)
-        - [Function: UsingGamepad (Global)](#function-usinggamepad-global)
-        - [Function: Warning](#function-warning)
+        - [Function: IncrementSkill (Native) (Global)](#function-incrementskill-native-global)
+        - [Function: IncrementStat (Native) (Global)](#function-incrementstat-native-global)
+        - [Function: IsActivateControlsEnabled (Native) (Global)](#function-isactivatecontrolsenabled-native-global)
+        - [Function: IsAutomatedTestControllingPlayerInProgress (Native) (Global)](#function-isautomatedtestcontrollingplayerinprogress-native-global)
+        - [Function: IsVATSControlsEnabled (Native) (Global)](#function-isvatscontrolsenabled-native-global)
+        - [Function: IsVATSPlaybackActive (Native) (Global)](#function-isvatsplaybackactive-native-global)
+        - [Function: IsCamSwitchControlsEnabled (Native) (Global)](#function-iscamswitchcontrolsenabled-native-global)
+        - [Function: IsFarTravelControlsEnabled (Native) (Global)](#function-isfartravelcontrolsenabled-native-global)
+        - [Function: IsFastTravelControlsEnabled (Native) (Global)](#function-isfasttravelcontrolsenabled-native-global)
+        - [Function: IsFastTravelEnabled (Native) (Global)](#function-isfasttravelenabled-native-global)
+        - [Function: IsFavoritesControlsEnabled (Native) (Global)](#function-isfavoritescontrolsenabled-native-global)
+        - [Function: IsGravJumpControlsEnabled (Native) (Global)](#function-isgravjumpcontrolsenabled-native-global)
+        - [Function: IsGuardPursuingPlayer (Native) (Global)](#function-isguardpursuingplayer-native-global)
+        - [Function: IsTakeoffControlsEnabled (Native) (Global)](#function-istakeoffcontrolsenabled-native-global)
+        - [Function: IsFightingControlsEnabled (Native) (Global)](#function-isfightingcontrolsenabled-native-global)
+        - [Function: IsJournalControlsEnabled (Native) (Global)](#function-isjournalcontrolsenabled-native-global)
+        - [Function: IsJumpingControlsEnabled (Native) (Global)](#function-isjumpingcontrolsenabled-native-global)
+        - [Function: IsLookingControlsEnabled (Native) (Global)](#function-islookingcontrolsenabled-native-global)
+        - [Function: IsMenuControlsEnabled (Native) (Global)](#function-ismenucontrolsenabled-native-global)
+        - [Function: IsMovementControlsEnabled (Native) (Global)](#function-ismovementcontrolsenabled-native-global)
+        - [Function: IsPluginInstalled (Native) (Global)](#function-isplugininstalled-native-global)
+        - [Function: IsPlayerInDialogue (Native) (Global)](#function-isplayerindialogue-native-global)
+        - [Function: IsPlayerInMessageBox (Native) (Global)](#function-isplayerinmessagebox-native-global)
+        - [Function: IsPlayerInRadioRange (Native) (Global)](#function-isplayerinradiorange-native-global)
+        - [Function: IsPlayerListening (Native) (Global)](#function-isplayerlistening-native-global)
+        - [Function: IsPlayerLoitering (Native) (Global)](#function-isplayerloitering-native-global)
+        - [Function: IsPlayerSpaceshipOwner (Native) (Global)](#function-isplayerspaceshipowner-native-global)
+        - [Function: IsPlayerRadioOn (Native) (Global)](#function-isplayerradioon-native-global)
+        - [Function: IsResearchComplete (Native) (Global)](#function-isresearchcomplete-native-global)
+        - [Function: IsSneakingControlsEnabled (Native) (Global)](#function-issneakingcontrolsenabled-native-global)
+        - [Function: PassTime (Native) (Global)](#function-passtime-native-global)
+        - [Function: PlayBink (Native) (Global)](#function-playbink-native-global)
+        - [Function: PlayBinkNoWait (Native) (Global)](#function-playbinknowait-native-global)
+        - [Function: PrecacheCharGen (Native) (Global)](#function-precachechargen-native-global)
+        - [Function: PrecacheCharGenClear (Native) (Global)](#function-precachechargenclear-native-global)
+        - [Function: PopPlayerTo (Native) (Global)](#function-popplayerto-native-global)
+        - [Function: QueryStat (Native) (Global)](#function-querystat-native-global)
+        - [Function: QuitToMainMenu (Native) (Global)](#function-quittomainmenu-native-global)
+        - [Function: RemoveFromAvailableCrew (Native) (Global)](#function-removefromavailablecrew-native-global)
+        - [Function: RemovePlayerOwnedShip (Native) (Global)](#function-removeplayerownedship-native-global)
+        - [Function: RequestAutoSave (Native) (Global)](#function-requestautosave-native-global)
+        - [Function: RequestDialogueSkip (Native) (Global)](#function-requestdialogueskip-native-global)
+        - [Function: RequestDialogueExit (Native) (Global)](#function-requestdialogueexit-native-global)
+        - [Function: RequestDialogueSelect (Native) (Global)](#function-requestdialogueselect-native-global)
+        - [Function: RequestGameplayBotState (Native) (Global)](#function-requestgameplaybotstate-native-global)
+        - [Function: RequestMessageBoxSelect (Native) (Global)](#function-requestmessageboxselect-native-global)
+        - [Function: RequestHUDRolloverRefresh (Native) (Global)](#function-requesthudrolloverrefresh-native-global)
+        - [Function: RequestModel (Native) (Global)](#function-requestmodel-native-global)
+        - [Function: RequestSave (Native) (Global)](#function-requestsave-native-global)
+        - [Function: RequestSaveByName (Native) (Global)](#function-requestsavebyname-native-global)
+        - [Function: CreateStarbornGame (Native) (Global)](#function-createstarborngame-native-global)
+        - [Function: RewardPlayerXP (Native) (Global)](#function-rewardplayerxp-native-global)
+        - [Function: ServeTime (Native) (Global)](#function-servetime-native-global)
+        - [Function: SetCameraTarget (Native) (Global)](#function-setcameratarget-native-global)
+        - [Function: SetCharGenHUDMode (Native) (Global)](#function-setchargenhudmode-native-global)
+        - [Function: SetHandscannerDistortionLevel (Native) (Global)](#function-sethandscannerdistortionlevel-native-global)
+        - [Function: SetInChargen (Native) (Global)](#function-setinchargen-native-global)
+        - [Function: SetPlayerAIDriven (Native) (Global)](#function-setplayeraidriven-native-global)
+        - [Function: SetPlayerOnElevator (Native) (Global)](#function-setplayeronelevator-native-global)
+        - [Function: TrySetPlayerHomeSpaceShip (Native) (Global)](#function-trysetplayerhomespaceship-native-global)
+        - [Function: GetPlayerHomeSpaceShip (Native) (Global)](#function-getplayerhomespaceship-native-global)
+        - [Function: GetPlayerOwnedShips (Native) (Global)](#function-getplayerownedships-native-global)
+        - [Function: SetPlayerRadioFrequency (Native) (Global)](#function-setplayerradiofrequency-native-global)
+        - [Function: SetPlayerReportCrime (Native) (Global)](#function-setplayerreportcrime-native-global)
+        - [Function: SetSittingRotation (Native) (Global)](#function-setsittingrotation-native-global)
+        - [Function: ShakeCamera (Native) (Global)](#function-shakecamera-native-global)
+        - [Function: ShakeController (Native) (Global)](#function-shakecontroller-native-global)
+        - [Function: SetLocalTime (Native) (Global)](#function-setlocaltime-native-global)
+        - [Function: GetLocalTime (Native) (Global)](#function-getlocaltime-native-global)
+        - [Function: ShowContrabandScanWarning (Native) (Global)](#function-showcontrabandscanwarning-native-global)
+        - [Function: ShowCustomWatchAlert (Native) (Global)](#function-showcustomwatchalert-native-global)
+        - [Function: ShowFatigueWarningOnHUD (Native) (Global)](#function-showfatiguewarningonhud-native-global)
+        - [Function: ShowMissionBoardMenu (Native) (Global)](#function-showmissionboardmenu-native-global)
+        - [Function: ShowRaceMenu (Native) (Global)](#function-showracemenu-native-global)
+        - [Function: ShowGalaxyStarMapMenu (Native) (Global)](#function-showgalaxystarmapmenu-native-global)
+        - [Function: ShowTitleSequenceMenu (Native) (Global)](#function-showtitlesequencemenu-native-global)
+        - [Function: HideTitleSequenceMenu (Native) (Global)](#function-hidetitlesequencemenu-native-global)
+        - [Function: StartTitleSequence (Native) (Global)](#function-starttitlesequence-native-global)
+        - [Function: TriggerScreenBlood (Native) (Global)](#function-triggerscreenblood-native-global)
+        - [Function: PlayEventCamera (Native) (Global)](#function-playeventcamera-native-global)
+        - [Function: StartDialogueCameraOrCenterOnTarget (Native) (Global)](#function-startdialoguecameraorcenterontarget-native-global)
+        - [Function: StopDialogueCamera (Native) (Global)](#function-stopdialoguecamera-native-global)
+        - [Function: TurnPlayerRadioOn (Native) (Global)](#function-turnplayerradioon-native-global)
+        - [Function: UsingGamepad (Native) (Global)](#function-usinggamepad-native-global)
+        - [Function: Warning (Native) (Global)](#function-warning-native-global)
     - [Script: Math](#script-math)
         - [Function: abs](#function-abs)
-        - [Function: acos (Native)](#function-acos-native)
-        - [Function: asin (Native)](#function-asin-native)
-        - [Function: atan (Native)](#function-atan-native)
-        - [Function: Ceiling (Native)](#function-ceiling-native)
-        - [Function: cos (Native)](#function-cos-native)
-        - [Function: DegreesToRadians (Native)](#function-degreestoradians-native)
-        - [Function: Floor (Native)](#function-floor-native)
-        - [Function: pow (Native)](#function-pow-native)
-        - [Function: RadiansToDegrees (Native)](#function-radianstodegrees-native)
-        - [Function: sin (Native)](#function-sin-native)
-        - [Function: sqrt (Native)](#function-sqrt-native)
-        - [Function: tan (Native)](#function-tan-native)
+        - [Function: acos (Native) (Global)](#function-acos-native-global)
+        - [Function: asin (Native) (Global)](#function-asin-native-global)
+        - [Function: atan (Native) (Global)](#function-atan-native-global)
+        - [Function: Ceiling (Native) (Global)](#function-ceiling-native-global)
+        - [Function: cos (Native) (Global)](#function-cos-native-global)
+        - [Function: DegreesToRadians (Native) (Global)](#function-degreestoradians-native-global)
+        - [Function: Floor (Native) (Global)](#function-floor-native-global)
+        - [Function: pow (Native) (Global)](#function-pow-native-global)
+        - [Function: RadiansToDegrees (Native) (Global)](#function-radianstodegrees-native-global)
+        - [Function: sin (Native) (Global)](#function-sin-native-global)
+        - [Function: sqrt (Native) (Global)](#function-sqrt-native-global)
+        - [Function: tan (Native) (Global)](#function-tan-native-global)
         - [Function: Max (Global)](#function-max-global)
         - [Function: Min (Global)](#function-min-global)
         - [Function: Clamp (Global)](#function-clamp-global)
@@ -263,86 +263,86 @@
         - [Event: OnPlanetSiteSelectEvent](#event-onplanetsiteselectevent)
         - [Event: OnTutorialEvent](#event-ontutorialevent)
         - [Event: OnGameplayOptionChanged](#event-ongameplayoptionchanged)
-        - [Function: AddInventoryEventFilter](#function-addinventoryeventfilter)
+        - [Function: AddInventoryEventFilter (Native)](#function-addinventoryeventfilter-native)
         - [Function: CallFunction (Native)](#function-callfunction-native)
         - [Function: CallFunctionNoWait (Native)](#function-callfunctionnowait-native)
-        - [Function: CancelTimer](#function-canceltimer)
-        - [Function: CancelTimerGameTime](#function-canceltimergametime)
+        - [Function: CancelTimer (Native)](#function-canceltimer-native)
+        - [Function: CancelTimerGameTime (Native)](#function-canceltimergametime-native)
         - [Function: GetPropertyValue (Native)](#function-getpropertyvalue-native)
         - [Function: GetState](#function-getstate)
         - [Function: GotoState](#function-gotostate)
         - [Function: CastAs (Native)](#function-castas-native)
-        - [Function: PauseTimer](#function-pausetimer)
-        - [Function: PauseTimerGameTime](#function-pausetimergametime)
+        - [Function: PauseTimer (Native)](#function-pausetimer-native)
+        - [Function: PauseTimerGameTime (Native)](#function-pausetimergametime-native)
         - [Function: IsBoundGameObjectAvailable (Native)](#function-isboundgameobjectavailable-native)
-        - [Function: RegisterForActorValueChangedEvent](#function-registerforactorvaluechangedevent)
-        - [Function: RegisterForActorValueGreaterThanEvent](#function-registerforactorvaluegreaterthanevent)
-        - [Function: RegisterForActorValueLessThanEvent](#function-registerforactorvaluelessthanevent)
-        - [Function: RegisterForAffinityEvent](#function-registerforaffinityevent)
-        - [Function: RegisterForAnimationEvent](#function-registerforanimationevent)
-        - [Function: RegisterForChallengeEvents](#function-registerforchallengeevents)
-        - [Function: RegisterForCustomEvent](#function-registerforcustomevent)
-        - [Function: RegisterForDetectionLOSGain](#function-registerfordetectionlosgain)
-        - [Function: RegisterForDetectionLOSLost](#function-registerfordetectionloslost)
-        - [Function: RegisterForDirectLOSGain](#function-registerfordirectlosgain)
-        - [Function: RegisterForDirectLOSLost](#function-registerfordirectloslost)
-        - [Function: RegisterForDistanceLessThanEvent](#function-registerfordistancelessthanevent)
-        - [Function: RegisterForDistanceGreaterThanEvent](#function-registerfordistancegreaterthanevent)
-        - [Function: RegisterForHitEvent](#function-registerforhitevent)
+        - [Function: RegisterForActorValueChangedEvent (Native)](#function-registerforactorvaluechangedevent-native)
+        - [Function: RegisterForActorValueGreaterThanEvent (Native)](#function-registerforactorvaluegreaterthanevent-native)
+        - [Function: RegisterForActorValueLessThanEvent (Native)](#function-registerforactorvaluelessthanevent-native)
+        - [Function: RegisterForAffinityEvent (Native)](#function-registerforaffinityevent-native)
+        - [Function: RegisterForAnimationEvent (Native)](#function-registerforanimationevent-native)
+        - [Function: RegisterForChallengeEvents (Native)](#function-registerforchallengeevents-native)
+        - [Function: RegisterForCustomEvent (Native)](#function-registerforcustomevent-native)
+        - [Function: RegisterForDetectionLOSGain (Native)](#function-registerfordetectionlosgain-native)
+        - [Function: RegisterForDetectionLOSLost (Native)](#function-registerfordetectionloslost-native)
+        - [Function: RegisterForDirectLOSGain (Native)](#function-registerfordirectlosgain-native)
+        - [Function: RegisterForDirectLOSLost (Native)](#function-registerfordirectloslost-native)
+        - [Function: RegisterForDistanceLessThanEvent (Native)](#function-registerfordistancelessthanevent-native)
+        - [Function: RegisterForDistanceGreaterThanEvent (Native)](#function-registerfordistancegreaterthanevent-native)
+        - [Function: RegisterForHitEvent (Native)](#function-registerforhitevent-native)
         - [Function: RegisterForHitEventAggressorRefArray](#function-registerforhiteventaggressorrefarray)
         - [Function: RegisterForHitEventAggressorFactionArray](#function-registerforhiteventaggressorfactionarray)
-        - [Function: RegisterForMagicEffectApplyEvent](#function-registerformagiceffectapplyevent)
-        - [Function: RegisterForMenuOpenCloseEvent](#function-registerformenuopencloseevent)
-        - [Function: RegisterForPlayerSleep](#function-registerforplayersleep)
-        - [Function: RegisterForPlayerTeleport](#function-registerforplayerteleport)
-        - [Function: RegisterForPlayerWait](#function-registerforplayerwait)
-        - [Function: RegisterForRadiationDamageEvent](#function-registerforradiationdamageevent)
-        - [Function: RegisterForRemoteEvent](#function-registerforremoteevent)
-        - [Function: RegisterForTrackedStatsEvent](#function-registerfortrackedstatsevent)
-        - [Function: RegisterForStarmapTargetSelectEvent](#function-registerforstarmaptargetselectevent)
-        - [Function: RegisterForPlanetSiteSelectEvent](#function-registerforplanetsiteselectevent)
-        - [Function: RegisterForTutorialEvent](#function-registerfortutorialevent)
-        - [Function: RegisterForGameplayOptionChangedEvent](#function-registerforgameplayoptionchangedevent)
-        - [Function: RemoveAllInventoryEventFilters](#function-removeallinventoryeventfilters)
-        - [Function: RemoveInventoryEventFilter](#function-removeinventoryeventfilter)
-        - [Function: SendCustomEvent](#function-sendcustomevent)
+        - [Function: RegisterForMagicEffectApplyEvent (Native)](#function-registerformagiceffectapplyevent-native)
+        - [Function: RegisterForMenuOpenCloseEvent (Native)](#function-registerformenuopencloseevent-native)
+        - [Function: RegisterForPlayerSleep (Native)](#function-registerforplayersleep-native)
+        - [Function: RegisterForPlayerTeleport (Native)](#function-registerforplayerteleport-native)
+        - [Function: RegisterForPlayerWait (Native)](#function-registerforplayerwait-native)
+        - [Function: RegisterForRadiationDamageEvent (Native)](#function-registerforradiationdamageevent-native)
+        - [Function: RegisterForRemoteEvent (Native)](#function-registerforremoteevent-native)
+        - [Function: RegisterForTrackedStatsEvent (Native)](#function-registerfortrackedstatsevent-native)
+        - [Function: RegisterForStarmapTargetSelectEvent (Native)](#function-registerforstarmaptargetselectevent-native)
+        - [Function: RegisterForPlanetSiteSelectEvent (Native)](#function-registerforplanetsiteselectevent-native)
+        - [Function: RegisterForTutorialEvent (Native)](#function-registerfortutorialevent-native)
+        - [Function: RegisterForGameplayOptionChangedEvent (Native)](#function-registerforgameplayoptionchangedevent-native)
+        - [Function: RemoveAllInventoryEventFilters (Native)](#function-removeallinventoryeventfilters-native)
+        - [Function: RemoveInventoryEventFilter (Native)](#function-removeinventoryeventfilter-native)
+        - [Function: SendCustomEvent (Native)](#function-sendcustomevent-native)
         - [Function: SetPropertyValue (Native)](#function-setpropertyvalue-native)
         - [Function: SetPropertyValueNoWait (Native)](#function-setpropertyvaluenowait-native)
-        - [Function: StartTimer](#function-starttimer)
-        - [Function: StartTimerGameTime](#function-starttimergametime)
-        - [Function: UnregisterForActorValueChangedEvent](#function-unregisterforactorvaluechangedevent)
-        - [Function: UnregisterForActorValueGreaterThanEvent](#function-unregisterforactorvaluegreaterthanevent)
-        - [Function: UnregisterForActorValueLessThanEvent](#function-unregisterforactorvaluelessthanevent)
-        - [Function: UnregisterForAffinityEvent](#function-unregisterforaffinityevent)
-        - [Function: UnregisterForAllActorValueEvents](#function-unregisterforallactorvalueevents)
-        - [Function: UnregisterForAllAffinityEvents](#function-unregisterforallaffinityevents)
-        - [Function: UnregisterForAllEvents](#function-unregisterforallevents)
-        - [Function: UnregisterForAllCustomEvents](#function-unregisterforallcustomevents)
-        - [Function: UnregisterForAllHitEvents](#function-unregisterforallhitevents)
-        - [Function: UnregisterForAllMagicEffectApplyEvents](#function-unregisterforallmagiceffectapplyevents)
-        - [Function: UnregisterForAllMenuOpenCloseEvents](#function-unregisterforallmenuopencloseevents)
-        - [Function: UnregisterForAllRadiationDamageEvents](#function-unregisterforallradiationdamageevents)
-        - [Function: UnregisterForAllRemoteEvents](#function-unregisterforallremoteevents)
-        - [Function: UnregisterForAllTrackedStatsEvents](#function-unregisterforalltrackedstatsevents)
-        - [Function: UnregisterForAnimationEvent](#function-unregisterforanimationevent)
-        - [Function: UnregisterForChallengeEvents](#function-unregisterforchallengeevents)
-        - [Function: UnregisterForCustomEvent](#function-unregisterforcustomevent)
-        - [Function: UnregisterForDistanceEvents](#function-unregisterfordistanceevents)
-        - [Function: UnregisterForHitEvent](#function-unregisterforhitevent)
-        - [Function: UnregisterForLOS](#function-unregisterforlos)
-        - [Function: UnregisterForMagicEffectApplyEvent](#function-unregisterformagiceffectapplyevent)
-        - [Function: UnregisterForMenuOpenCloseEvent](#function-unregisterformenuopencloseevent)
-        - [Function: UnregisterForPlayerSleep](#function-unregisterforplayersleep)
-        - [Function: UnregisterForPlayerTeleport](#function-unregisterforplayerteleport)
-        - [Function: UnregisterForPlayerWait](#function-unregisterforplayerwait)
-        - [Function: UnregisterForRadiationDamageEvent](#function-unregisterforradiationdamageevent)
-        - [Function: UnregisterForRemoteEvent](#function-unregisterforremoteevent)
-        - [Function: UnregisterForTrackedStatsEvent](#function-unregisterfortrackedstatsevent)
-        - [Function: UnregisterForTrackedStatsEventThreshold](#function-unregisterfortrackedstatseventthreshold)
-        - [Function: UnregisterForStarmapTargetSelectEvent](#function-unregisterforstarmaptargetselectevent)
-        - [Function: UnregisterForPlanetSiteSelectEvent](#function-unregisterforplanetsiteselectevent)
-        - [Function: UnregisterForTutorialEvent](#function-unregisterfortutorialevent)
-        - [Function: UnregisterForGameplayOptionChangedEvent](#function-unregisterforgameplayoptionchangedevent)
+        - [Function: StartTimer (Native)](#function-starttimer-native)
+        - [Function: StartTimerGameTime (Native)](#function-starttimergametime-native)
+        - [Function: UnregisterForActorValueChangedEvent (Native)](#function-unregisterforactorvaluechangedevent-native)
+        - [Function: UnregisterForActorValueGreaterThanEvent (Native)](#function-unregisterforactorvaluegreaterthanevent-native)
+        - [Function: UnregisterForActorValueLessThanEvent (Native)](#function-unregisterforactorvaluelessthanevent-native)
+        - [Function: UnregisterForAffinityEvent (Native)](#function-unregisterforaffinityevent-native)
+        - [Function: UnregisterForAllActorValueEvents (Native)](#function-unregisterforallactorvalueevents-native)
+        - [Function: UnregisterForAllAffinityEvents (Native)](#function-unregisterforallaffinityevents-native)
+        - [Function: UnregisterForAllEvents (Native)](#function-unregisterforallevents-native)
+        - [Function: UnregisterForAllCustomEvents (Native)](#function-unregisterforallcustomevents-native)
+        - [Function: UnregisterForAllHitEvents (Native)](#function-unregisterforallhitevents-native)
+        - [Function: UnregisterForAllMagicEffectApplyEvents (Native)](#function-unregisterforallmagiceffectapplyevents-native)
+        - [Function: UnregisterForAllMenuOpenCloseEvents (Native)](#function-unregisterforallmenuopencloseevents-native)
+        - [Function: UnregisterForAllRadiationDamageEvents (Native)](#function-unregisterforallradiationdamageevents-native)
+        - [Function: UnregisterForAllRemoteEvents (Native)](#function-unregisterforallremoteevents-native)
+        - [Function: UnregisterForAllTrackedStatsEvents (Native)](#function-unregisterforalltrackedstatsevents-native)
+        - [Function: UnregisterForAnimationEvent (Native)](#function-unregisterforanimationevent-native)
+        - [Function: UnregisterForChallengeEvents (Native)](#function-unregisterforchallengeevents-native)
+        - [Function: UnregisterForCustomEvent (Native)](#function-unregisterforcustomevent-native)
+        - [Function: UnregisterForDistanceEvents (Native)](#function-unregisterfordistanceevents-native)
+        - [Function: UnregisterForHitEvent (Native)](#function-unregisterforhitevent-native)
+        - [Function: UnregisterForLOS (Native)](#function-unregisterforlos-native)
+        - [Function: UnregisterForMagicEffectApplyEvent (Native)](#function-unregisterformagiceffectapplyevent-native)
+        - [Function: UnregisterForMenuOpenCloseEvent (Native)](#function-unregisterformenuopencloseevent-native)
+        - [Function: UnregisterForPlayerSleep (Native)](#function-unregisterforplayersleep-native)
+        - [Function: UnregisterForPlayerTeleport (Native)](#function-unregisterforplayerteleport-native)
+        - [Function: UnregisterForPlayerWait (Native)](#function-unregisterforplayerwait-native)
+        - [Function: UnregisterForRadiationDamageEvent (Native)](#function-unregisterforradiationdamageevent-native)
+        - [Function: UnregisterForRemoteEvent (Native)](#function-unregisterforremoteevent-native)
+        - [Function: UnregisterForTrackedStatsEvent (Native)](#function-unregisterfortrackedstatsevent-native)
+        - [Function: UnregisterForTrackedStatsEventThreshold (Native)](#function-unregisterfortrackedstatseventthreshold-native)
+        - [Function: UnregisterForStarmapTargetSelectEvent (Native)](#function-unregisterforstarmaptargetselectevent-native)
+        - [Function: UnregisterForPlanetSiteSelectEvent (Native)](#function-unregisterforplanetsiteselectevent-native)
+        - [Function: UnregisterForTutorialEvent (Native)](#function-unregisterfortutorialevent-native)
+        - [Function: UnregisterForGameplayOptionChangedEvent (Native)](#function-unregisterforgameplayoptionchangedevent-native)
         - [Script: ActiveMagicEffect](#script-activemagiceffect)
             - [Event: OnEffectStart](#event-oneffectstart)
             - [Event: OnEffectFinish](#event-oneffectfinish)
@@ -493,8 +493,8 @@
             - [Function: GetMagnitude (Native)](#function-getmagnitude-native)
             - [Function: GetResistanceValue (Native)](#function-getresistancevalue-native)
             - [Function: GetTargetActor (Native)](#function-gettargetactor-native)
-            - [Function: StartObjectProfiling](#function-startobjectprofiling)
-            - [Function: StopObjectProfiling](#function-stopobjectprofiling)
+            - [Function: StartObjectProfiling (Native)](#function-startobjectprofiling-native)
+            - [Function: StopObjectProfiling (Native)](#function-stopobjectprofiling-native)
         - [Script: Alias](#script-alias)
             - [Event: OnAliasInit](#event-onaliasinit)
             - [Event: OnAliasReset](#event-onaliasreset)
@@ -503,8 +503,8 @@
             - [Function: GetOwningQuest (Native)](#function-getowningquest-native)
             - [Function: RefillAlias (Native)](#function-refillalias-native)
             - [Function: RefillDependentAliases (Native)](#function-refilldependentaliases-native)
-            - [Function: StartObjectProfiling](#function-startobjectprofiling-1)
-            - [Function: StopObjectProfiling](#function-stopobjectprofiling-1)
+            - [Function: StartObjectProfiling (Native)](#function-startobjectprofiling-native-1)
+            - [Function: StopObjectProfiling (Native)](#function-stopobjectprofiling-native-1)
             - [Function: IsFilled](#function-isfilled)
             - [Function: IsSameType](#function-issametype)
             - [Function: CopyIntoAlias](#function-copyintoalias)
@@ -880,14 +880,14 @@
                 - [Function: ClearAndRefillAlias](#function-clearandrefillalias-1)
         - [Script: Form](#script-form)
             - [Function: GetFormID (Native)](#function-getformid-native)
-            - [Function: GetFormEditorID](#function-getformeditorid)
+            - [Function: GetFormEditorID (Native)](#function-getformeditorid-native)
             - [Function: GetGoldValue (Native)](#function-getgoldvalue-native)
             - [Function: GetWeight (Native)](#function-getweight-native)
             - [Function: HasKeyword (Native)](#function-haskeyword-native)
             - [Function: HasKeywordInFormList (Native)](#function-haskeywordinformlist-native)
             - [Function: PlayerKnows (Native)](#function-playerknows-native)
-            - [Function: StartObjectProfiling](#function-startobjectprofiling-2)
-            - [Function: StopObjectProfiling](#function-stopobjectprofiling-2)
+            - [Function: StartObjectProfiling (Native)](#function-startobjectprofiling-native-2)
+            - [Function: StopObjectProfiling (Native)](#function-stopobjectprofiling-native-2)
             - [Script: Action](#script-action)
             - [Script: Activator](#script-activator)
                 - [Function: IsRadio (Native)](#function-isradio-native)
@@ -994,8 +994,8 @@
             - [Script: GameplayOption](#script-gameplayoption)
                 - [Function: GetRewardValue (Native)](#function-getrewardvalue-native)
                 - [Function: GetValue (Native)](#function-getvalue-native)
-                - [Function: GetXPTotal (Global)](#function-getxptotal-global)
-                - [Function: NotifyGameplayOptionUpdateFinished (Global)](#function-notifygameplayoptionupdatefinished-global)
+                - [Function: GetXPTotal (Native) (Global)](#function-getxptotal-native-global)
+                - [Function: NotifyGameplayOptionUpdateFinished (Native) (Global)](#function-notifygameplayoptionupdatefinished-native-global)
             - [Script: GlobalVariable](#script-globalvariable)
                 - [Function: GetValue (Native)](#function-getvalue-native-1)
                 - [Function: SetValue (Native)](#function-setvalue-native)
@@ -1014,7 +1014,7 @@
                 - [Function: ApplyCrossFade (Native)](#function-applycrossfade-native)
                 - [Function: PopTo (Native)](#function-popto-native)
                 - [Function: Remove (Native)](#function-remove-native)
-                - [Function: RemoveCrossFade (Global)](#function-removecrossfade-global)
+                - [Function: RemoveCrossFade (Native) (Global)](#function-removecrossfade-native-global)
             - [Script: ImpactDataSet](#script-impactdataset)
             - [Script: Ingredient](#script-ingredient)
                 - [Function: IsHostile (Native)](#function-ishostile-native-1)
@@ -1085,8 +1085,8 @@
                 - [Function: Show (Native)](#function-show-native)
                 - [Function: ShowAsHelpMessage (Native)](#function-showashelpmessage-native)
                 - [Function: UnshowAsHelpMessage (Native)](#function-unshowashelpmessage-native)
-                - [Function: ClearHelpMessages (Global)](#function-clearhelpmessages-global)
-                - [Function: ResetHelpMessage (Global)](#function-resethelpmessage-global)
+                - [Function: ClearHelpMessages (Native) (Global)](#function-clearhelpmessages-native-global)
+                - [Function: ResetHelpMessage (Native) (Global)](#function-resethelpmessage-native-global)
                 - [Function: AttachLoadDoors (Native)](#function-attachloaddoors-native)
             - [Script: MiscObject](#script-miscobject)
                 - [Function: GetObjectResourceCount (Native)](#function-getobjectresourcecount-native)
@@ -1298,9 +1298,9 @@
                 - [Function: GetCurrentPlanet (Native)](#function-getcurrentplanet-native-1)
                 - [Function: GetCurrentScene (Native)](#function-getcurrentscene-native)
                 - [Function: GetDayLength](#function-getdaylength)
-                - [Function: GetDebugTextColor](#function-getdebugtextcolor)
-                - [Function: GetDebugTextSize](#function-getdebugtextsize)
-                - [Function: GetDebugTextString](#function-getdebugtextstring)
+                - [Function: GetDebugTextColor (Native)](#function-getdebugtextcolor-native)
+                - [Function: GetDebugTextSize (Native)](#function-getdebugtextsize-native)
+                - [Function: GetDebugTextString (Native)](#function-getdebugtextstring-native)
                 - [Function: GetDestructibleOutpostObjects (Native)](#function-getdestructibleoutpostobjects-native)
                 - [Function: GetDistance (Native)](#function-getdistance-native)
                 - [Function: GetEditorLocation (Native)](#function-geteditorlocation-native)
@@ -1353,7 +1353,7 @@
                 - [Function: GetValueInt](#function-getvalueint-1)
                 - [Function: GetValuePercentage (Native)](#function-getvaluepercentage-native)
                 - [Function: GetValueResources (Native)](#function-getvalueresources-native)
-                - [Function: GetValueEnumGlobal](#function-getvalueenumglobal)
+                - [Function: GetValueEnumGlobal (Global)](#function-getvalueenumglobal-global)
                 - [Function: GetVoiceType (Native)](#function-getvoicetype-native)
                 - [Function: GetWidth (Native)](#function-getwidth-native)
                 - [Function: GetWorkshop (Native)](#function-getworkshop-native)
@@ -1378,7 +1378,7 @@
                 - [Function: IsConveyorBeltOn (Native)](#function-isconveyorbelton-native)
                 - [Function: IsCreated (Native)](#function-iscreated-native)
                 - [Function: IsCrew](#function-iscrew)
-                - [Function: IsDebugTextBillboard](#function-isdebugtextbillboard)
+                - [Function: IsDebugTextBillboard (Native)](#function-isdebugtextbillboard-native)
                 - [Function: IsDeleted (Native)](#function-isdeleted-native)
                 - [Function: IsDestroyed (Native)](#function-isdestroyed-native)
                 - [Function: IsDisabled (Native)](#function-isdisabled-native)
@@ -1467,10 +1467,10 @@
                 - [Function: SetAttractionActive (Native)](#function-setattractionactive-native)
                 - [Function: SetConveyorBeltVelocity (Native)](#function-setconveyorbeltvelocity-native)
                 - [Function: RotateCarouselDisplayCase (Native)](#function-rotatecarouseldisplaycase-native)
-                - [Function: SetDebugTextBillboard](#function-setdebugtextbillboard)
-                - [Function: SetDebugTextColor](#function-setdebugtextcolor)
-                - [Function: SetDebugTextSize](#function-setdebugtextsize)
-                - [Function: SetDebugTextString](#function-setdebugtextstring)
+                - [Function: SetDebugTextBillboard (Native)](#function-setdebugtextbillboard-native)
+                - [Function: SetDebugTextColor (Native)](#function-setdebugtextcolor-native)
+                - [Function: SetDebugTextSize (Native)](#function-setdebugtextsize-native)
+                - [Function: SetDebugTextString (Native)](#function-setdebugtextstring-native)
                 - [Function: SetDestroyed (Native)](#function-setdestroyed-native)
                 - [Function: SetDirectAtTarget (Native)](#function-setdirectattarget-native)
                 - [Function: SetMarkerDiscovered (Native)](#function-setmarkerdiscovered-native)
@@ -1507,10 +1507,10 @@
                 - [Function: SplineTranslateTo (Native)](#function-splinetranslateto-native)
                 - [Function: SplineTranslateToRef](#function-splinetranslatetoref)
                 - [Function: SplineTranslateToRefNode (Native)](#function-splinetranslatetorefnode-native)
-                - [Function: StartSequenceOnReferences (Global)](#function-startsequenceonreferences-global)
+                - [Function: StartSequenceOnReferences (Native) (Global)](#function-startsequenceonreferences-native-global)
                 - [Function: StartSequence (Native)](#function-startsequence-native)
                 - [Function: StartWorkshop (Native)](#function-startworkshop-native)
-                - [Function: StopAllSequencesOnReferences (Global)](#function-stopallsequencesonreferences-global)
+                - [Function: StopAllSequencesOnReferences (Native) (Global)](#function-stopallsequencesonreferences-native-global)
                 - [Function: StopAllSequences (Native)](#function-stopallsequences-native)
                 - [Function: StopSequence (Native)](#function-stopsequence-native)
                 - [Function: StopTranslation (Native)](#function-stoptranslation-native)
@@ -1547,7 +1547,7 @@
                     - [Property: CritStage\_FreezeStart](#property-critstage_freezestart)
                     - [Property: CritStage\_FreezeEnd](#property-critstage_freezeend)
                     - [Function: ModFavorPoints](#function-modfavorpoints)
-                    - [Function: ModFavorPointsWithGlobal](#function-modfavorpointswithglobal)
+                    - [Function: ModFavorPointsWithGlobal (Global)](#function-modfavorpointswithglobal-global)
                     - [Function: MakePlayerFriend](#function-makeplayerfriend)
                     - [Function: AddBountyCrime (Native)](#function-addbountycrime-native)
                     - [Function: AddPassiveAffinity (Native)](#function-addpassiveaffinity-native)
@@ -1815,19 +1815,19 @@
                     - [Event: OnPlayerTrespass](#event-onplayertrespass-3)
                     - [Event: OnPlayerBuyShip](#event-onplayerbuyship-3)
                     - [Event: OnPlayerSellShip](#event-onplayersellship-3)
-                    - [Function: ForceMovementDirection](#function-forcemovementdirection)
-                    - [Function: ForceMovementSpeed](#function-forcemovementspeed)
-                    - [Function: ForceMovementRotationSpeed](#function-forcemovementrotationspeed)
-                    - [Function: ForceMovementDirectionRamp](#function-forcemovementdirectionramp)
-                    - [Function: ForceMovementSpeedRamp](#function-forcemovementspeedramp)
-                    - [Function: ForceMovementRotationSpeedRamp](#function-forcemovementrotationspeedramp)
-                    - [Function: ForceTargetDirection](#function-forcetargetdirection)
-                    - [Function: ForceTargetSpeed](#function-forcetargetspeed)
-                    - [Function: ForceTargetAngle](#function-forcetargetangle)
-                    - [Function: ClearForcedMovement](#function-clearforcedmovement)
-                    - [Function: CanMoveVertical](#function-canmovevertical)
-                    - [Function: CanStrafe](#function-canstrafe)
-                    - [Function: GetActorInDialogueWithRobot](#function-getactorindialoguewithrobot)
+                    - [Function: ForceMovementDirection (Native)](#function-forcemovementdirection-native)
+                    - [Function: ForceMovementSpeed (Native)](#function-forcemovementspeed-native)
+                    - [Function: ForceMovementRotationSpeed (Native)](#function-forcemovementrotationspeed-native)
+                    - [Function: ForceMovementDirectionRamp (Native)](#function-forcemovementdirectionramp-native)
+                    - [Function: ForceMovementSpeedRamp (Native)](#function-forcemovementspeedramp-native)
+                    - [Function: ForceMovementRotationSpeedRamp (Native)](#function-forcemovementrotationspeedramp-native)
+                    - [Function: ForceTargetDirection (Native)](#function-forcetargetdirection-native)
+                    - [Function: ForceTargetSpeed (Native)](#function-forcetargetspeed-native)
+                    - [Function: ForceTargetAngle (Native)](#function-forcetargetangle-native)
+                    - [Function: ClearForcedMovement (Native)](#function-clearforcedmovement-native)
+                    - [Function: CanMoveVertical (Native)](#function-canmovevertical-native)
+                    - [Function: CanStrafe (Native)](#function-canstrafe-native)
+                    - [Function: GetActorInDialogueWithRobot (Native)](#function-getactorindialoguewithrobot-native)
                 - [Script: SpaceshipReference](#script-spaceshipreference)
                     - [Event: OnCombatStateChanged](#event-oncombatstatechanged-4)
                     - [Event: OnSpaceshipCombatListAdded](#event-onspaceshipcombatlistadded)
@@ -2031,7 +2031,7 @@
                 - [Event: OnStoryShipLanding](#event-onstoryshiplanding)
                 - [Event: OnStorySpeechChallengeCompletion](#event-onstoryspeechchallengecompletion)
                 - [Event: OnStoryTrespass](#event-onstorytrespass)
-                - [Function: ModObjectiveGlobal](#function-modobjectiveglobal)
+                - [Function: ModObjectiveGlobal (Global)](#function-modobjectiveglobal-global)
                 - [Function: SetAllStages](#function-setallstages)
                 - [Function: SetQuestStage (Global)](#function-setqueststage-global)
                 - [Function: GetQuestStageDone (Global)](#function-getqueststagedone-global)
@@ -2076,7 +2076,7 @@
                 - [Function: StartQuestTimer (Native)](#function-startquesttimer-native)
                 - [Function: Stop (Native)](#function-stop-native-1)
                 - [Function: StopQuestTimer (Native)](#function-stopquesttimer-native)
-                - [Function: UpdateCurrentInstanceGlobal (Native)](#function-updatecurrentinstanceglobal-native)
+                - [Function: UpdateCurrentInstanceGlobal (Native) (Global)](#function-updatecurrentinstanceglobal-native-global)
             - [Script: Race](#script-race)
             - [Script: ResearchProject](#script-researchproject)
                 - [Function: Complete (Native)](#function-complete-native)
@@ -2118,7 +2118,7 @@
                 - [Function: AddDynamicBodyTextItem (Native)](#function-adddynamicbodytextitem-native)
                 - [Function: ClearDynamicMenuItems (Native)](#function-cleardynamicmenuitems-native)
                 - [Function: ClearDynamicBodyTextItems (Native)](#function-cleardynamicbodytextitems-native)
-                - [Function: GetCurrentTerminalObjectRef (Global)](#function-getcurrentterminalobjectref-global)
+                - [Function: GetCurrentTerminalObjectRef (Native) (Global)](#function-getcurrentterminalobjectref-native-global)
             - [Script: TextureSet](#script-textureset)
             - [Script: Topic](#script-topic)
                 - [Function: Add (Native)](#function-add-native-1)
@@ -2136,15 +2136,15 @@
                 - [Function: Fire (Native)](#function-fire-native)
                 - [Function: GetAmmo (Native)](#function-getammo-native)
             - [Script: Weather](#script-weather)
-                - [Function: EnableAmbientParticles (Global)](#function-enableambientparticles-global)
-                - [Function: FindWeather (Global)](#function-findweather-global)
+                - [Function: EnableAmbientParticles (Native) (Global)](#function-enableambientparticles-native-global)
+                - [Function: FindWeather (Native) (Global)](#function-findweather-native-global)
                 - [Function: ForceActive (Native)](#function-forceactive-native)
                 - [Function: GetClassification (Native)](#function-getclassification-native)
-                - [Function: GetCurrentWeather (Global)](#function-getcurrentweather-global)
-                - [Function: GetCurrentWeatherTransition (Global)](#function-getcurrentweathertransition-global)
-                - [Function: GetOutgoingWeather (Global)](#function-getoutgoingweather-global)
-                - [Function: GetSkyMode (Global)](#function-getskymode-global)
-                - [Function: ReleaseOverride (Global)](#function-releaseoverride-global)
+                - [Function: GetCurrentWeather (Native) (Global)](#function-getcurrentweather-native-global)
+                - [Function: GetCurrentWeatherTransition (Native) (Global)](#function-getcurrentweathertransition-native-global)
+                - [Function: GetOutgoingWeather (Native) (Global)](#function-getoutgoingweather-native-global)
+                - [Function: GetSkyMode (Native) (Global)](#function-getskymode-native-global)
+                - [Function: ReleaseOverride (Native) (Global)](#function-releaseoverride-native-global)
                 - [Function: SetActive (Native)](#function-setactive-native-1)
             - [Script: WordOfPower](#script-wordofpower)
             - [Script: WorldSpace](#script-worldspace)
@@ -2159,23 +2159,23 @@
                 - [Function: PlayUIAndWait](#function-playuiandwait)
                 - [Function: PlayWithRTPC (Native)](#function-playwithrtpc-native)
                 - [Function: PlayUIWithRTPC (Native)](#function-playuiwithrtpc-native)
-                - [Function: StopInstance (Global)](#function-stopinstance-global)
-                - [Function: UpdateInstanceRTPC (Global)](#function-updateinstancertpc-global)
+                - [Function: StopInstance (Native) (Global)](#function-stopinstance-native-global)
+                - [Function: UpdateInstanceRTPC (Native) (Global)](#function-updateinstancertpc-native-global)
                 - [Function: UpdateInstanceRTPCs (Global)](#function-updateinstancertpcs-global)
-                - [Function: SetGlobalRTPC (Global)](#function-setglobalrtpc-global)
-                - [Function: SetGlobalState (Global)](#function-setglobalstate-global)
-                - [Function: PlayMenuSound (Global)](#function-playmenusound-global)
-                - [Function: ExtractSwitchGroups](#function-extractswitchgroups)
-                - [Function: ExtractSwitchStates](#function-extractswitchstates)
-                - [Function: ExtractRTPCNames](#function-extractrtpcnames)
-                - [Function: ExtractRTPCValues](#function-extractrtpcvalues)
-                - [Function: PlayImpl](#function-playimpl)
-                - [Function: PlayUIImpl](#function-playuiimpl)
-                - [Function: PlayAndWaitImpl](#function-playandwaitimpl)
-                - [Function: PlayUIAndWaitImpl](#function-playuiandwaitimpl)
-                - [Function: UpdateInstanceRTPCsImpl](#function-updateinstancertpcsimpl)
+                - [Function: SetGlobalRTPC (Native) (Global)](#function-setglobalrtpc-native-global)
+                - [Function: SetGlobalState (Native) (Global)](#function-setglobalstate-native-global)
+                - [Function: PlayMenuSound (Native) (Global)](#function-playmenusound-native-global)
+                - [Function: ExtractSwitchGroups (Global)](#function-extractswitchgroups-global)
+                - [Function: ExtractSwitchStates (Global)](#function-extractswitchstates-global)
+                - [Function: ExtractRTPCNames (Global)](#function-extractrtpcnames-global)
+                - [Function: ExtractRTPCValues (Global)](#function-extractrtpcvalues-global)
+                - [Function: PlayImpl (Native)](#function-playimpl-native)
+                - [Function: PlayUIImpl (Native)](#function-playuiimpl-native)
+                - [Function: PlayAndWaitImpl (Native)](#function-playandwaitimpl-native)
+                - [Function: PlayUIAndWaitImpl (Native)](#function-playuiandwaitimpl-native)
+                - [Function: UpdateInstanceRTPCsImpl (Native) (Global)](#function-updateinstancertpcsimpl-native-global)
         - [Script: InputEnableLayer](#script-inputenablelayer)
-            - [Function: Create (Global)](#function-create-global)
+            - [Function: Create (Native) (Global)](#function-create-native-global)
             - [Function: Delete (Native)](#function-delete-native-1)
             - [Function: DisablePlayerControls (Native)](#function-disableplayercontrols-native)
             - [Function: EnableActivate (Native)](#function-enableactivate-native)
@@ -2223,40 +2223,40 @@
             - [Function: IsInventoryMenuAccessEnabled (Native)](#function-isinventorymenuaccessenabled-native)
             - [Function: Reset (Native)](#function-reset-native-5)
     - [Script: Utility](#script-utility)
-        - [Function: CallGlobalFunction (Global)](#function-callglobalfunction-global)
-        - [Function: CallGlobalFunctionNoWait (Global)](#function-callglobalfunctionnowait-global)
-        - [Function: GameTimeToString (Global)](#function-gametimetostring-global)
-        - [Function: GetCurrentGameTime (Global)](#function-getcurrentgametime-global)
-        - [Function: GetCurrentRealTime (Global)](#function-getcurrentrealtime-global)
-        - [Function: GetCurrentStackID](#function-getcurrentstackid)
-        - [Function: IntToHex (Native)](#function-inttohex-native)
-        - [Function: IsGameMenuPaused (Global)](#function-isgamemenupaused-global)
-        - [Function: RandomFloat (Global)](#function-randomfloat-global)
-        - [Function: RandomFloatsFromSeed (Global)](#function-randomfloatsfromseed-global)
-        - [Function: RandomInt (Global)](#function-randomint-global)
-        - [Function: RandomIntsFromSeed (Global)](#function-randomintsfromseed-global)
-        - [Function: SetINIFloat](#function-setinifloat)
-        - [Function: SetINIInt](#function-setiniint)
-        - [Function: SetINIBool](#function-setinibool)
-        - [Function: SetINIString](#function-setinistring)
-        - [Function: SplitStringChars (Global)](#function-splitstringchars-global)
-        - [Function: Wait (Global)](#function-wait-global)
-        - [Function: WaitGameTime (Global)](#function-waitgametime-global)
-        - [Function: WaitMenuPause (Global)](#function-waitmenupause-global)
-        - [Function: CaptureFrameRate](#function-captureframerate)
-        - [Function: EnterTestData](#function-entertestdata)
-        - [Function: PostStartUpTimes](#function-poststartuptimes)
-        - [Function: StartFrameRateCapture](#function-startframeratecapture)
-        - [Function: EndFrameRateCapture](#function-endframeratecapture)
-        - [Function: GetAverageFrameRate](#function-getaverageframerate)
-        - [Function: GetMinFrameRate](#function-getminframerate)
-        - [Function: GetMaxFrameRate](#function-getmaxframerate)
-        - [Function: GetCurrentMemory](#function-getcurrentmemory)
-        - [Function: GetBudgetCount](#function-getbudgetcount)
-        - [Function: GetCurrentBudget](#function-getcurrentbudget)
-        - [Function: GetBudgetLimit](#function-getbudgetlimit)
-        - [Function: OverBudget](#function-overbudget)
-        - [Function: GetBudgetName](#function-getbudgetname)
+        - [Function: CallGlobalFunction (Native) (Global)](#function-callglobalfunction-native-global)
+        - [Function: CallGlobalFunctionNoWait (Native) (Global)](#function-callglobalfunctionnowait-native-global)
+        - [Function: GameTimeToString (Native) (Global)](#function-gametimetostring-native-global)
+        - [Function: GetCurrentGameTime (Native) (Global)](#function-getcurrentgametime-native-global)
+        - [Function: GetCurrentRealTime (Native) (Global)](#function-getcurrentrealtime-native-global)
+        - [Function: GetCurrentStackID (Native) (Global)](#function-getcurrentstackid-native-global)
+        - [Function: IntToHex (Native) (Global)](#function-inttohex-native-global)
+        - [Function: IsGameMenuPaused (Native) (Global)](#function-isgamemenupaused-native-global)
+        - [Function: RandomFloat (Native) (Global)](#function-randomfloat-native-global)
+        - [Function: RandomFloatsFromSeed (Native) (Global)](#function-randomfloatsfromseed-native-global)
+        - [Function: RandomInt (Native) (Global)](#function-randomint-native-global)
+        - [Function: RandomIntsFromSeed (Native) (Global)](#function-randomintsfromseed-native-global)
+        - [Function: SetINIFloat (Native) (Global)](#function-setinifloat-native-global)
+        - [Function: SetINIInt (Native) (Global)](#function-setiniint-native-global)
+        - [Function: SetINIBool (Native) (Global)](#function-setinibool-native-global)
+        - [Function: SetINIString (Native) (Global)](#function-setinistring-native-global)
+        - [Function: SplitStringChars (Native) (Global)](#function-splitstringchars-native-global)
+        - [Function: Wait (Native) (Global)](#function-wait-native-global)
+        - [Function: WaitGameTime (Native) (Global)](#function-waitgametime-native-global)
+        - [Function: WaitMenuPause (Native) (Global)](#function-waitmenupause-native-global)
+        - [Function: CaptureFrameRate (Native) (Global)](#function-captureframerate-native-global)
+        - [Function: EnterTestData (Native) (Global)](#function-entertestdata-native-global)
+        - [Function: PostStartUpTimes (Native) (Global)](#function-poststartuptimes-native-global)
+        - [Function: StartFrameRateCapture (Native) (Global)](#function-startframeratecapture-native-global)
+        - [Function: EndFrameRateCapture (Native) (Global)](#function-endframeratecapture-native-global)
+        - [Function: GetAverageFrameRate (Native) (Global)](#function-getaverageframerate-native-global)
+        - [Function: GetMinFrameRate (Native) (Global)](#function-getminframerate-native-global)
+        - [Function: GetMaxFrameRate (Native) (Global)](#function-getmaxframerate-native-global)
+        - [Function: GetCurrentMemory (Native) (Global)](#function-getcurrentmemory-native-global)
+        - [Function: GetBudgetCount (Native) (Global)](#function-getbudgetcount-native-global)
+        - [Function: GetCurrentBudget (Native) (Global)](#function-getcurrentbudget-native-global)
+        - [Function: GetBudgetLimit (Native) (Global)](#function-getbudgetlimit-native-global)
+        - [Function: OverBudget (Native) (Global)](#function-overbudget-native-global)
+        - [Function: GetBudgetName (Native) (Global)](#function-getbudgetname-native-global)
         - [Function: ExpiryDay (Global)](#function-expiryday-global)
         - [Function: HasExpiryDayPassed (Global)](#function-hasexpirydaypassed-global)
         - [Function: GetHoursUntilLocalHour (Global)](#function-gethoursuntillocalhour-global)
@@ -2273,175 +2273,175 @@ Note that these functions will do nothing in release console builds
 
 ([TOC](#table-of-contents))
 
-### Function: AutomatedTestLogDebug (Global)
+### Function: AutomatedTestLogDebug (Native) (Global)
 `Function AutomatedTestLogDebug(string asMessage) native global`
 
 Logs a debug message to the automated testing logger
 
 ([TOC](#table-of-contents))
 
-### Function: AutomatedTestLogError (Global)
+### Function: AutomatedTestLogError (Native) (Global)
 `Function AutomatedTestLogError(string asMessage) native global`
 
 Logs an error message to the automated testing logger
 
 ([TOC](#table-of-contents))
 
-### Function: AutomatedTestLogProgress (Global)
+### Function: AutomatedTestLogProgress (Native) (Global)
 `Function AutomatedTestLogProgress(string asMessage) native global`
 
 Logs a test progress message to the automated testing logger
 
 ([TOC](#table-of-contents))
 
-### Function: CenterOnCell (Global)
+### Function: CenterOnCell (Native) (Global)
 `Function CenterOnCell(string asCellname) native global`
 
 COC functionality
 
 ([TOC](#table-of-contents))
 
-### Function: CenterOnCellAndWait (Global)
+### Function: CenterOnCellAndWait (Native) (Global)
 `float Function CenterOnCellAndWait(string asCellname) native global`
 
 COC functionality
 
 ([TOC](#table-of-contents))
 
-### Function: PlayerMoveToAndWait (Global)
+### Function: PlayerMoveToAndWait (Native) (Global)
 `float Function PlayerMoveToAndWait(string asDestRef) native global`
 
 player.moveto functionality
 
 ([TOC](#table-of-contents))
 
-### Function: CloseUserLog (Global)
+### Function: CloseUserLog (Native) (Global)
 `Function CloseUserLog(string asLogName) native global`
 
 Closes the specified user log
 
 ([TOC](#table-of-contents))
 
-### Function: DBSendPlayerPosition (Global)
+### Function: DBSendPlayerPosition (Native) (Global)
 `Function DBSendPlayerPosition() native global`
 
 Prints out the players position to the database (non-release PC and Xenon builds only)
 
 ([TOC](#table-of-contents))
 
-### Function: DumpAliasData (Global)
+### Function: DumpAliasData (Native) (Global)
 `Function DumpAliasData(Quest akQuest) native global`
 
 Dumps all alias fill information for the quest to the AliasDump log in Logs/Script/
 
 ([TOC](#table-of-contents))
 
-### Function: DumpEventRegistrations (Global)
+### Function: DumpEventRegistrations (Native) (Global)
 `Function DumpEventRegistrations(ScriptObject akScript) native global`
 
 Dumps all event registrations for the specified script to the Papyrus log
 
 ([TOC](#table-of-contents))
 
-### Function: EnableAI (Global)
+### Function: EnableAI (Native) (Global)
 `Function EnableAI(bool abEnable = true) native global`
 
 Enable/disable AI processing
 
 ([TOC](#table-of-contents))
 
-### Function: EnableCollisions (Global)
+### Function: EnableCollisions (Native) (Global)
 `Function EnableCollisions(bool abEnable = true) native global`
 
 Enable/disable collision detection
 
 ([TOC](#table-of-contents))
 
-### Function: EnableDetection (Global)
+### Function: EnableDetection (Native) (Global)
 `Function EnableDetection(bool abEnable = true) native global`
 
 Enable/disable AI detection
 
 ([TOC](#table-of-contents))
 
-### Function: EnableMenus (Global)
+### Function: EnableMenus (Native) (Global)
 `Function EnableMenus(bool abEnable = true) native global`
 
 Enable/disable menu rendering
 
 ([TOC](#table-of-contents))
 
-### Function: ExecuteConsole (Global)
+### Function: ExecuteConsole (Native) (Global)
 `Function ExecuteConsole(string aCommand) native global`
 
 Execute the specified console command
 
 ([TOC](#table-of-contents))
 
-### Function: GetConfigName (Global)
+### Function: GetConfigName (Native) (Global)
 `string Function GetConfigName() native global`
 
 Returns the config name
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlatformName (Global)
+### Function: GetPlatformName (Native) (Global)
 `string Function GetPlatformName() native global`
 
 Returns the platform name
 
 ([TOC](#table-of-contents))
 
-### Function: GetVersionNumber (Global)
+### Function: GetVersionNumber (Native) (Global)
 `string Function GetVersionNumber() native global`
 
 Returns the version number string
 
 ([TOC](#table-of-contents))
 
-### Function: MessageBox (Global)
+### Function: MessageBox (Native) (Global)
 `Function MessageBox(string asMessageBoxText) native global`
 
 Displays an in-game message box
 
 ([TOC](#table-of-contents))
 
-### Function: Notification (Global)
+### Function: Notification (Native) (Global)
 `Function Notification(string asNotificationText) native global`
 
 Displays an in-game notification
 
 ([TOC](#table-of-contents))
 
-### Function: OpenUserLog (Global)
+### Function: OpenUserLog (Native) (Global)
 `bool Function OpenUserLog(string asLogName) native global`
 
 Opens a user log - fails if the log is already open
 
 ([TOC](#table-of-contents))
 
-### Function: QuitGame (Global)
+### Function: QuitGame (Native) (Global)
 `Function QuitGame() native global`
 
 Quits the game
 
 ([TOC](#table-of-contents))
 
-### Function: SetGodMode (Global)
+### Function: SetGodMode (Native) (Global)
 `Function SetGodMode(bool abGodMode) native global`
 
 TGM functionality
 
 ([TOC](#table-of-contents))
 
-### Function: ShowRefPosition (Global)
+### Function: ShowRefPosition (Native) (Global)
 `Function ShowRefPosition(ObjectReference arRef) native global`
 
 Used to add a tripod to a reference (non-release builds only)
 
 ([TOC](#table-of-contents))
 
-### Function: StartScriptProfiling (Global)
+### Function: StartScriptProfiling (Native) (Global)
 `Function StartScriptProfiling(string asScriptName) native global`
 
 Start profiling a specific script - setting doesn't persist across saves
@@ -2450,7 +2450,7 @@ Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling`
 
 ([TOC](#table-of-contents))
 
-### Function: StartStackProfiling (Global)
+### Function: StartStackProfiling (Native) (Global)
 `Function StartStackProfiling() native global`
 
 Start profiling the calling stack - setting doesn't persist across saves
@@ -2459,7 +2459,7 @@ Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling`
 
 ([TOC](#table-of-contents))
 
-### Function: StartStackRootProfiling (Global)
+### Function: StartStackRootProfiling (Native) (Global)
 `Function StartStackRootProfiling(string asScriptName, ScriptObject akObj = None) native global`
 
 Starts profiling all stacks that start in the specified script (and object, if any) - setting doesn't persist across saves
@@ -2468,7 +2468,7 @@ Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling`
 
 ([TOC](#table-of-contents))
 
-### Function: StopScriptProfiling (Global)
+### Function: StopScriptProfiling (Native) (Global)
 `Function StopScriptProfiling(string asScriptName) native global`
 
 Stop profiling a specific script - setting doesn't persist across saves
@@ -2477,7 +2477,7 @@ Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling`
 
 ([TOC](#table-of-contents))
 
-### Function: StopStackProfiling (Global)
+### Function: StopStackProfiling (Native) (Global)
 `Function StopStackProfiling() native global`
 
 Stop profiling the calling stack - setting doesn't persist across saves
@@ -2486,7 +2486,7 @@ Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling`
 
 ([TOC](#table-of-contents))
 
-### Function: StopStackRootProfiling (Global)
+### Function: StopStackRootProfiling (Native) (Global)
 `Function StopStackRootProfiling(string asScriptName, ScriptObject akObj = None) native global`
 
 Stop profiling all stacks that start in the specified script (and object, if any) - setting doesn't persist across saves
@@ -2495,7 +2495,7 @@ Will do nothing on release console builds, and if the `Papyrus:bEnableProfiling`
 
 ([TOC](#table-of-contents))
 
-### Function: Trace (Global)
+### Function: Trace (Native) (Global)
 `Function Trace(string asTextToPrint, int aiSeverity = 0) native global`
 
 Outputs the string to the log
@@ -2510,21 +2510,21 @@ Severity is one of the following:
 
 ([TOC](#table-of-contents))
 
-### Function: TraceFunction (Global)
+### Function: TraceFunction (Native) (Global)
 `Function TraceFunction(string asTextToPrint = "Tracing function on request", int aiSeverity = 0) native global`
 
 Outputs the current function to the log, including all variable values
 
 ([TOC](#table-of-contents))
 
-### Function: TraceStack (Global)
+### Function: TraceStack (Native) (Global)
 `Function TraceStack(string asTextToPrint = "Tracing stack on request", int aiSeverity = 0) native global`
 
 Outputs the current stack to the log
 
 ([TOC](#table-of-contents))
 
-### Function: TraceUser (Global)
+### Function: TraceUser (Native) (Global)
 `bool Function TraceUser(string asUserLog, string asTextToPrint, int aiSeverity = 0) native global`
 
 Outputs the string to a user log - fails if the log hasn't been opened
@@ -2571,105 +2571,105 @@ Note: always pass in `SELF` as the `CallingScript`
 
 ([TOC](#table-of-contents))
 
-### Function: Function: AddAchievement
+### Function: AddAchievement (Native) (Global)
 `Function AddAchievement(int aiAchievementID) native global`
 
 Adds the specified achievement to the player's profile
 
 ([TOC](#table-of-contents))
 
-### Function: AddToAvailableCrew (Global)
+### Function: AddToAvailableCrew (Native) (Global)
 `bool Function AddToAvailableCrew(Actor akActor) native global`
 
 Adds the specified actor to the player's unassigned crew list
 
 ([TOC](#table-of-contents))
 
-### Function: AddPerkPoints (Global)
+### Function: AddPerkPoints (Native) (Global)
 `Function AddPerkPoints(int aiPerkPoints) native global`
 
 Add the specified number of perk points to the player
 
 ([TOC](#table-of-contents))
 
-### Function: AddPlayerOwnedShip (Global)
+### Function: AddPlayerOwnedShip (Native) (Global)
 `Function AddPlayerOwnedShip(SpaceshipReference arRef) native global`
 
 Add the specified spaceship to the player's owned ships
 
 ([TOC](#table-of-contents))
 
-### Function: AdvanceSkill (Global)
+### Function: AdvanceSkill (Native) (Global)
 `Function AdvanceSkill(string asSkillName, float afMagnitude) native global`
 
 Advance the given skill on the player by the provided amount of skill usage
 
 ([TOC](#table-of-contents))
 
-### Function: AreHostileActorsNear (Global)
+### Function: AreHostileActorsNear (Native) (Global)
 `bool Function AreHostileActorsNear() native global`
 
 Check if hostile actors are near
 
 ([TOC](#table-of-contents))
 
-### Function: ClearPrison (Global)
+### Function: ClearPrison (Native) (Global)
 `Function ClearPrison() native global`
 
 Clears the prison variables on the player
 
 ([TOC](#table-of-contents))
 
-### Function: ClearTempEffects (Global)
+### Function: ClearTempEffects (Native) (Global)
 `Function ClearTempEffects() native global`
 
 Clears temp effects from game
 
 ([TOC](#table-of-contents))
 
-### Function: Error
+### Function: Error (Native) (Global)
 `Function Error(string asMessage) native global betaOnly`
 
 Issue an error with stack trace to the script log and warning system
 
 ([TOC](#table-of-contents))
 
-### Function: FadeOutGame (Global)
+### Function: FadeOutGame (Native) (Global)
 `Function FadeOutGame(bool abFadingOut, bool abBlackFade, float afSecsBeforeFade, float afFadeDuration, bool abStayFaded = false) native global`
 
 Fades out the game to black, or vice versa
 
 ([TOC](#table-of-contents))
 
-### Function: FastTravel (Global)
+### Function: FastTravel (Native) (Global)
 `Function FastTravel(ObjectReference akDestination) native global`
 
 Fast-travels the player to the specified object's location
 
 ([TOC](#table-of-contents))
 
-### Function: FindClosestReferenceOfType (Global)
+### Function: FindClosestReferenceOfType (Native) (Global)
 `ObjectReference Function FindClosestReferenceOfType(Form arBaseObject, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest reference of a given base object within a given radius of a location
 
 ([TOC](#table-of-contents))
 
-### Function: FindRandomReferenceOfType (Global)
+### Function: FindRandomReferenceOfType (Native) (Global)
 `ObjectReference Function FindRandomReferenceOfType(Form arBaseObject, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random reference of a given base object within a given radius of a location
 
 ([TOC](#table-of-contents))
 
-### Function: FindClosestReferenceOfAnyTypeInList (Global)
+### Function: FindClosestReferenceOfAnyTypeInList (Native) (Global)
 `ObjectReference Function FindClosestReferenceOfAnyTypeInList(FormList arBaseObjects, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest reference of any base object in the list within a given radius of a location
 
 ([TOC](#table-of-contents))
 
-### Function: FindRandomReferenceOfAnyTypeInList (Global)
+### Function: FindRandomReferenceOfAnyTypeInList (Native) (Global)
 `ObjectReference Function FindRandomReferenceOfAnyTypeInList(FormList arBaseObjects, float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random reference of a any base object in the list within a given radius of a location
@@ -2704,28 +2704,28 @@ Finds a random reference of a given base object within a given radius of a refer
 
 ([TOC](#table-of-contents))
 
-### Function: FindClosestActor (Global)
+### Function: FindClosestActor (Native) (Global)
 `Actor Function FindClosestActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest actor within a given radius of a location (may return dead actors)
 
 ([TOC](#table-of-contents))
 
-### Function: FindClosestLivingActor (Global)
+### Function: FindClosestLivingActor (Native) (Global)
 `Actor Function FindClosestLivingActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds the closest living actor within a given radius of a location
 
 ([TOC](#table-of-contents))
 
-### Function: FindRandomActor (Global)
+### Function: FindRandomActor (Native) (Global)
 `Actor Function FindRandomActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random actor within a given radius of a location (may return dead actors)
 
 ([TOC](#table-of-contents))
 
-### Function: FindRandomLivingActor (Global)
+### Function: FindRandomLivingActor (Native) (Global)
 `Actor Function FindRandomLivingActor(float afX, float afY, float afZ, float afRadius) native global`
 
 Finds a random living actor within a given radius of a location
@@ -2760,77 +2760,77 @@ Finds a random living actor within a given radius of a reference
 
 ([TOC](#table-of-contents))
 
-### Function: ForceDisableSSRDirLight (Global)
+### Function: ForceDisableSSRDirLight (Native) (Global)
 `Function ForceDisableSSRDirLight( bool abDisableSSR, bool abDisableDirLight ) native global`
 
 Disable SSR, and/or directional lighting. Note: disable state reset after 240 frames if this function is not continually called.
 
 ([TOC](#table-of-contents))
 
-### Function: ForceThirdPerson (Global)
+### Function: ForceThirdPerson (Native) (Global)
 `Function ForceThirdPerson() native global`
 
 Make the player got to 3rd person camera mode
 
 ([TOC](#table-of-contents))
 
-### Function: ForceFirstPerson (Global)
+### Function: ForceFirstPerson (Native) (Global)
 `Function ForceFirstPerson() native global`
 
 Make the player got to 1st person camera mode
 
 ([TOC](#table-of-contents))
 
-### Function: GetXPForLevel (Global)
+### Function: GetXPForLevel (Native) (Global)
 `int Function GetXPForLevel(int auiLevel) native global`
 
 Return the total amount of XP required to get to the particular level (not the gap between two levels)
 
 ([TOC](#table-of-contents))
 
-### Function: ShowFirstPersonGeometry (Global)
+### Function: ShowFirstPersonGeometry (Native) (Global)
 `Function ShowFirstPersonGeometry( bool abShow = true ) native global`
 
 Show the players first person geometry.
 
 ([TOC](#table-of-contents))
 
-### Function: ShowAllMapMarkers (Global)
+### Function: ShowAllMapMarkers (Native) (Global)
 `Function ShowAllMapMarkers( ) native global`
 
 Show all the map markers on the world map.
 
 ([TOC](#table-of-contents))
 
-### Function: GameplayAutomatedTestComplete
+### Function: GameplayAutomatedTestComplete (Native) (Global)
 `Function GameplayAutomatedTestComplete( bool abSuccessful ) native global DebugOnly`
 
 Tell the code that the gameplay automated test has been completed.
 
 ([TOC](#table-of-contents))
 
-### Function: GetAggressionAV (Global)
+### Function: GetAggressionAV (Native) (Global)
 `ActorValue Function GetAggressionAV() native global`
 
 Get the Aggression Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetAgilityAV (Global)
+### Function: GetAgilityAV (Native) (Global)
 `ActorValue Function GetAgilityAV() native global`
 
 Get the Agility Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetAllLocations (Global)
+### Function: GetAllLocations (Native) (Global)
 `Location[] Function GetAllLocations() native global`
 
 Returns a list of all Locations
 
 ([TOC](#table-of-contents))
 
-### Function: GetMatchingLocations (Native)
+### Function: GetMatchingLocations (Native) (Global)
 `Location[] function GetMatchingLocations(Location ParentLocation = none, keyword[] WantedKeywords = none, keyword[] UnwantedKeywords = none, LocationRefType[] WantedRefTypes = none, LocationRefType[] UnwantedRefTypes = none,  bool MustFindAllWantedKeywords = true, bool MustNotFindAnyUnwantedKeywords = true, bool MustFindAllWantedRefTypes = true, bool MustNotFindAnyUnwantedRefTypes = true, int LimitOfLocationsToReturn = 0) Global native`
 
  Returns a list of locations matching the following criteria
@@ -2882,7 +2882,7 @@ Returns a list of all Locations
 
 ([TOC](#table-of-contents))
 
-### Function: GetCameraHeadingAngle (Global)
+### Function: GetCameraHeadingAngle (Native) (Global)
 `float Function GetCameraHeadingAngle(ObjectReference akTarget) native global`
 
 Gets the angle between the camera's heading and the target object in degrees - in the range from `-180` to `180`
@@ -2901,14 +2901,14 @@ Returns the caps misc item
 
 ([TOC](#table-of-contents))
 
-### Function: GetCharismaAV (Global)
+### Function: GetCharismaAV (Native) (Global)
 `ActorValue Function GetCharismaAV() native global`
 
 Get the Charisma Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetConfidenceAV (Global)
+### Function: GetConfidenceAV (Native) (Global)
 `ActorValue Function GetConfidenceAV() native global`
 
 Get the Confidence Actor Value
@@ -2929,7 +2929,7 @@ Get if a die roll result was a success
 
 ([TOC](#table-of-contents))
 
-### Function: GetDifficulty (Global)
+### Function: GetDifficulty (Native) (Global)
 `int Function GetDifficulty() native global`
 
 Returns the game's current difficulty
@@ -2944,119 +2944,119 @@ Type is as follows:
 
 ([TOC](#table-of-contents))
 
-### Function: GetEnduranceAV (Global)
+### Function: GetEnduranceAV (Native) (Global)
 `ActorValue Function GetEnduranceAV() native global`
 
 Get the Endurance Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetForm (Global)
+### Function: GetForm (Native) (Global)
 `Form Function GetForm(int aiFormID) native global`
 
 Returns the form specified by the ID
 
 ([TOC](#table-of-contents))
 
-### Function: GetFormFromFile (Global)
+### Function: GetFormFromFile (Native) (Global)
 `Form Function GetFormFromFile(int aiFormID, string asFilename) native global`
 
 Returns the form specified by the ID originating in the given file
 
 ([TOC](#table-of-contents))
 
-### Function: GetGameSettingFloat (Global)
+### Function: GetGameSettingFloat (Native) (Global)
 `float Function GetGameSettingFloat(string asGameSetting) native global`
 
 Obtains the value of a float game setting
 
 ([TOC](#table-of-contents))
 
-### Function: GetGameSettingInt (Global)
+### Function: GetGameSettingInt (Native) (Global)
 `int Function GetGameSettingInt(string asGameSetting) native global`
 
 Obtains the value of an int game setting
 
 ([TOC](#table-of-contents))
 
-### Function: GetGameSettingString (Global)
+### Function: GetGameSettingString (Native) (Global)
 `string Function GetGameSettingString(string asGameSetting) native global`
 
 Obtains the value of a string game setting
 
 ([TOC](#table-of-contents))
 
-### Function: GetGameSettingUInt (Global)
+### Function: GetGameSettingUInt (Native) (Global)
 `int Function GetGameSettingUInt(string asGameSetting) native global`
 
 Obtains the value of an unsigned int game setting
 
 ([TOC](#table-of-contents))
 
-### Function: GetGameSettingBool (Global)
+### Function: GetGameSettingBool (Native) (Global)
 `bool Function GetGameSettingBool(string asGameSetting) native global`
 
 Obtains the value of a bool game setting
 
 ([TOC](#table-of-contents))
 
-### Function: GetHealthAV (Global)
+### Function: GetHealthAV (Native) (Global)
 `ActorValue Function GetHealthAV() native global`
 
 Get the Health Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetIntelligenceAV (Global)
+### Function: GetIntelligenceAV (Native) (Global)
 `ActorValue Function GetIntelligenceAV() native global`
 
 Get the Intelligence Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetLuckAV (Global)
+### Function: GetLuckAV (Native) (Global)
 `ActorValue Function GetLuckAV() native global`
 
 Get the Luck Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetInvulnerableAV (Global)
+### Function: GetInvulnerableAV (Native) (Global)
 `ActorValue Function GetInvulnerableAV() native global`
 
 Get the Invulnerable Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetPerceptionAV (Global)
+### Function: GetPerceptionAV (Native) (Global)
 `ActorValue Function GetPerceptionAV() native global`
 
 Get the Perception Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayer (Global)
+### Function: GetPlayer (Native) (Global)
 `Actor Function GetPlayer() native global`
 
 Returns the player actor
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayerActiveQuests (Global)
+### Function: GetPlayerActiveQuests (Native) (Global)
 `Quest[] Function GetPlayerActiveQuests() native global`
 
 Returns a list of quests that are active on the player
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayerActiveDialogueUnsaidInfo (Global)
+### Function: GetPlayerActiveDialogueUnsaidInfo (Native) (Global)
 `int[] Function GetPlayerActiveDialogueUnsaidInfo() native global`
 
 Returns an array of how many unsaid topics are tied to each dialogue option in the active conversation
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayerFollowers (Global)
+### Function: GetPlayerFollowers (Native) (Global)
 `Actor[] Function GetPlayerFollowers( ) native global`
 
 Returns a list of actors that are following the player (including both those running
@@ -3072,42 +3072,42 @@ Returns the player's level
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayerGrabbedRef (Global)
+### Function: GetPlayerGrabbedRef (Native) (Global)
 `ObjectReference Function GetPlayerGrabbedRef() native global`
 
 Returns the reference the player is currently grabbing
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayerRadioFrequency (Global)
+### Function: GetPlayerRadioFrequency (Native) (Global)
 `float Function GetPlayerRadioFrequency() native global`
 
 Returns the current frequency setting of the player's radio
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayersLastRiddenHorse (Global)
+### Function: GetPlayersLastRiddenHorse (Native) (Global)
 `Actor Function GetPlayersLastRiddenHorse() native global`
 
 Returns the horse last ridden by the player
 
 ([TOC](#table-of-contents))
 
-### Function: GetRealHoursPassed (Global)
+### Function: GetRealHoursPassed (Native) (Global)
 `float Function GetRealHoursPassed() native global`
 
 Returns the number of days spent in play
 
 ([TOC](#table-of-contents))
 
-### Function: GetSuspiciousAV (Global)
+### Function: GetSuspiciousAV (Native) (Global)
 `ActorValue Function GetSuspiciousAV() native global`
 
 Get the Suspicious Actor Value
 
 ([TOC](#table-of-contents))
 
-### Function: GetStrengthAV (Global)
+### Function: GetStrengthAV (Native) (Global)
 `ActorValue Function GetStrengthAV() native global`
 
 Get the Strength Actor Value
@@ -3121,7 +3121,7 @@ Adds a specified amount of caps to the player
 
 ([TOC](#table-of-contents))
 
-### Function: HideContrabandScanWarning (Global)
+### Function: HideContrabandScanWarning (Native) (Global)
 `Function HideContrabandScanWarning(bool abSkipCompletionAnim = false, bool abWasDetectionEvaded = false) native global`
 
 Hides the Contraband Scan Warning, skipping or completing the scan as a success or failure.
@@ -3130,7 +3130,7 @@ If `abSkipCompletionAnim` is `true`, `abWasDetectionEvaded` will be ignored.
 
 ([TOC](#table-of-contents))
 
-### Function: HideHudMenus (Global)
+### Function: HideHudMenus (Native) (Global)
 `Function HideHudMenus() native global`
 
 Hides the hud and spaceship hud menus.
@@ -3144,175 +3144,175 @@ Removes a specified amount of caps from the player
 
 ([TOC](#table-of-contents))
 
-### Function: IncrementSkill (Global)
+### Function: IncrementSkill (Native) (Global)
 `Function IncrementSkill(ActorValue akActorValue, int aiCount = 1) native global`
 
 Increment the given skill on the player by the given number of points
 
 ([TOC](#table-of-contents))
 
-### Function: IncrementStat (Global)
+### Function: IncrementStat (Native) (Global)
 `Function IncrementStat(string asStatName, int aiModAmount = 1) native global`
 
 Modifies the specified MiscStat by the given amount.
 
 ([TOC](#table-of-contents))
 
-### Function: IsActivateControlsEnabled (Global)
+### Function: IsActivateControlsEnabled (Native) (Global)
 `bool Function IsActivateControlsEnabled() native global`
 
 Are the activation controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsAutomatedTestControllingPlayerInProgress
+### Function: IsAutomatedTestControllingPlayerInProgress (Native) (Global)
 `bool Function IsAutomatedTestControllingPlayerInProgress() native global DebugOnly`
 
 Is there an automated test controlling the player (bot) running currently?
 
 ([TOC](#table-of-contents))
 
-### Function: IsVATSControlsEnabled (Global)
+### Function: IsVATSControlsEnabled (Native) (Global)
 `bool Function IsVATSControlsEnabled() native global`
 
 Are the VATS controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsVATSPlaybackActive (Global)
+### Function: IsVATSPlaybackActive (Native) (Global)
 `bool Function IsVATSPlaybackActive() native global`
 
 Is VATS playback active?
 
 ([TOC](#table-of-contents))
 
-### Function: IsCamSwitchControlsEnabled (Global)
+### Function: IsCamSwitchControlsEnabled (Native) (Global)
 `bool Function IsCamSwitchControlsEnabled() native global`
 
 Are the camera switch controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsFarTravelControlsEnabled (Global)
+### Function: IsFarTravelControlsEnabled (Native) (Global)
 `bool Function IsFarTravelControlsEnabled() native global`
 
 Is ship far travel enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsFastTravelControlsEnabled (Global)
+### Function: IsFastTravelControlsEnabled (Native) (Global)
 `bool Function IsFastTravelControlsEnabled() native global`
 
 Is fast travel controls enabled? Returns `false` if `EnableFastTravel(false)` has been called
 
 ([TOC](#table-of-contents))
 
-### Function: IsFastTravelEnabled (Global)
+### Function: IsFastTravelEnabled (Native) (Global)
 `bool Function IsFastTravelEnabled() native global`
 
 Is fast travel enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsFavoritesControlsEnabled (Global)
+### Function: IsFavoritesControlsEnabled (Native) (Global)
 `bool Function IsFavoritesControlsEnabled() native global`
 
 Is favorites menu enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsGravJumpControlsEnabled (Global)
+### Function: IsGravJumpControlsEnabled (Native) (Global)
 `bool Function IsGravJumpControlsEnabled() native global`
 
 Is ship grav jump enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsGuardPursuingPlayer (Global)
+### Function: IsGuardPursuingPlayer (Native) (Global)
 `bool Function IsGuardPursuingPlayer() native global`
 
 are any guards pursuing the player for crime?
 
 ([TOC](#table-of-contents))
 
-### Function: IsTakeoffControlsEnabled (Global)
+### Function: IsTakeoffControlsEnabled (Native) (Global)
 `bool Function IsTakeoffControlsEnabled() native global`
 
 Is ship takeoff enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsFightingControlsEnabled (Global)
+### Function: IsFightingControlsEnabled (Native) (Global)
 `bool Function IsFightingControlsEnabled() native global`
 
 Are the fighting controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsJournalControlsEnabled (Global)
+### Function: IsJournalControlsEnabled (Native) (Global)
 `bool Function IsJournalControlsEnabled() native global`
 
 Are the journal menu controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsJumpingControlsEnabled (Global)
+### Function: IsJumpingControlsEnabled (Native) (Global)
 `bool Function IsJumpingControlsEnabled() native global`
 
 Are the jumping controls enabled? (Note: Movement also enables/disables jumping)
 
 ([TOC](#table-of-contents))
 
-### Function: IsLookingControlsEnabled (Global)
+### Function: IsLookingControlsEnabled (Native) (Global)
 `bool Function IsLookingControlsEnabled() native global`
 
 Are the looking controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsMenuControlsEnabled (Global)
+### Function: IsMenuControlsEnabled (Native) (Global)
 `bool Function IsMenuControlsEnabled() native global`
 
 Are the menu controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsMovementControlsEnabled (Global)
+### Function: IsMovementControlsEnabled (Native) (Global)
 `bool Function IsMovementControlsEnabled() native global`
 
 Are the movement controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: IsPluginInstalled (Global)
+### Function: IsPluginInstalled (Native) (Global)
 `bool Function IsPluginInstalled(string asName) native global`
 
 Is the specified plugin (esm or esp) installed?
 
 ([TOC](#table-of-contents))
 
-### Function: IsPlayerInDialogue (Global)
+### Function: IsPlayerInDialogue (Native) (Global)
 `bool Function IsPlayerInDialogue() native global`
 
 Is the player currently considered in dialogue?
 
 ([TOC](#table-of-contents))
 
-### Function: IsPlayerInMessageBox (Global)
+### Function: IsPlayerInMessageBox (Native) (Global)
 `bool Function IsPlayerInMessageBox() native global`
 
 Is the player currently being displayed a message box?
 
 ([TOC](#table-of-contents))
 
-### Function: IsPlayerInRadioRange (Global)
+### Function: IsPlayerInRadioRange (Native) (Global)
 `bool Function IsPlayerInRadioRange(float afFrequency) native global`
 
 Is the player within the outer radius of a transmitter using the given frequency?
 
 ([TOC](#table-of-contents))
 
-### Function: IsPlayerListening (Global)
+### Function: IsPlayerListening (Native) (Global)
 `bool Function IsPlayerListening(float afFrequency) native global`
 
 Is the player actively listening to a transmitter using the given frequency.
@@ -3321,77 +3321,77 @@ Is the player actively listening to a transmitter using the given frequency.
 
 ([TOC](#table-of-contents))
 
-### Function: IsPlayerLoitering (Global)
+### Function: IsPlayerLoitering (Native) (Global)
 `bool Function IsPlayerLoitering() native global`
 
 Is the player loitering
 
 ([TOC](#table-of-contents))
 
-### Function: IsPlayerSpaceshipOwner (Global)
+### Function: IsPlayerSpaceshipOwner (Native) (Global)
 `bool Function IsPlayerSpaceshipOwner(SpaceshipReference arRef) native global`
 
 Is the player an owner of this spaceship reference
 
 ([TOC](#table-of-contents))
 
-### Function: IsPlayerRadioOn (Global)
+### Function: IsPlayerRadioOn (Native) (Global)
 `bool Function IsPlayerRadioOn() native global`
 
 Is the player's radio currently on?
 
 ([TOC](#table-of-contents))
 
-### Function: IsResearchComplete (Global)
+### Function: IsResearchComplete (Native) (Global)
 `bool Function IsResearchComplete( ResearchProject akResearchProject ) native global`
 
 has the player completed this research project
 
 ([TOC](#table-of-contents))
 
-### Function: IsSneakingControlsEnabled (Global)
+### Function: IsSneakingControlsEnabled (Native) (Global)
 `bool Function IsSneakingControlsEnabled() native global`
 
 Are the sneaking controls enabled?
 
 ([TOC](#table-of-contents))
 
-### Function: PassTime (Global)
+### Function: PassTime (Native) (Global)
 `Function PassTime(int aiHours) native global`
 
 Pass time as if the player has waited the given number of hours.
 
 ([TOC](#table-of-contents))
 
-### Function: PlayBink (Global)
+### Function: PlayBink (Native) (Global)
 `Function PlayBink(string asFileName, bool abInterruptible = false, bool abMuteAudio = true, bool abMuteMusic = true, bool abLetterbox = true, bool abIsNewGameBink = false ) native global`
 
 Plays a bink video - does not return until bink has finished, use with care!
 
 ([TOC](#table-of-contents))
 
-### Function: PlayBinkNoWait (Global)
+### Function: PlayBinkNoWait (Native) (Global)
 `Function PlayBinkNoWait(string asFileName, bool abInterruptible = false, bool abMuteAudio = true, bool abMuteMusic = true, bool abLetterbox = true, bool abIsNewGameBink = false, bool aPlayDuringLoadingScreen = false) native global`
 
 Plays a bink video, use with care!
 
 ([TOC](#table-of-contents))
 
-### Function: PrecacheCharGen (Global)
+### Function: PrecacheCharGen (Native) (Global)
 `Function PrecacheCharGen() native global`
 
 Precaches character gen data.
 
 ([TOC](#table-of-contents))
 
-### Function: PrecacheCharGenClear (Global)
+### Function: PrecacheCharGenClear (Native) (Global)
 `Function PrecacheCharGenClear() native global`
 
 Clears Precached character gen data.
 
 ([TOC](#table-of-contents))
 
-### Function: PopPlayerTo (Global)
+### Function: PopPlayerTo (Native) (Global)
 `bool Function PopPlayerTo(ObjectReference akTarget, float afXOffset = 0.0, float afYOffset = 0.0, float afZOffset = 0.0, bool abMatchRotation = true, bool abCheckForCollision = false) native global`
 
 Pops the player to the location of the target without any load or screen fade. Note that the target reference must be in the same cell as the player.
@@ -3400,210 +3400,210 @@ If you have to move the player to a reference in another cell, use `MoveTo` inst
 
 ([TOC](#table-of-contents))
 
-### Function: QueryStat (Global)
+### Function: QueryStat (Native) (Global)
 `int Function QueryStat(string asStat) native global`
 
 Queries the given stat and returns its value
 
 ([TOC](#table-of-contents))
 
-### Function: QuitToMainMenu (Global)
+### Function: QuitToMainMenu (Native) (Global)
 `Function QuitToMainMenu() native global`
 
 Forces the game back to the main menu
 
 ([TOC](#table-of-contents))
 
-### Function: RemoveFromAvailableCrew (Global)
+### Function: RemoveFromAvailableCrew (Native) (Global)
 `Function RemoveFromAvailableCrew(Actor akActor) native global`
 
 Removes the specified actor from the player's list of available crew members.
 
 ([TOC](#table-of-contents))
 
-### Function: RemovePlayerOwnedShip (Global)
+### Function: RemovePlayerOwnedShip (Native) (Global)
 `bool Function RemovePlayerOwnedShip(SpaceshipReference arRef) native global`
 
 Remove the specified spaceship from the player's owned ships
 
 ([TOC](#table-of-contents))
 
-### Function: RequestAutoSave (Global)
+### Function: RequestAutoSave (Native) (Global)
 `Function RequestAutoSave() native global`
 
 Request that an auto-save be made
 
 ([TOC](#table-of-contents))
 
-### Function: RequestDialogueSkip (Global)
+### Function: RequestDialogueSkip (Native) (Global)
 `Function RequestDialogueSkip() native global`
 
 Request that the dialogue menu skips the current line of dialogue
 
 ([TOC](#table-of-contents))
 
-### Function: RequestDialogueExit (Global)
+### Function: RequestDialogueExit (Native) (Global)
 `Function RequestDialogueExit() native global`
 
 Request that the dialogue menu exits if possible
 
 ([TOC](#table-of-contents))
 
-### Function: RequestDialogueSelect (Global)
+### Function: RequestDialogueSelect (Native) (Global)
 `Function RequestDialogueSelect(int aiIndex) native global`
 
 Request to select a dialogue option
 
 ([TOC](#table-of-contents))
 
-### Function: RequestGameplayBotState (Global)
+### Function: RequestGameplayBotState (Native) (Global)
 `Function RequestGameplayBotState(ObjectReference arRef, int aiState) native global`
 
 Request to start a state with the target reference
 
 ([TOC](#table-of-contents))
 
-### Function: RequestMessageBoxSelect (Global)
+### Function: RequestMessageBoxSelect (Native) (Global)
 `Function RequestMessageBoxSelect(int aiIndex) native global`
 
 Request to select a MessageBox option
 
 ([TOC](#table-of-contents))
 
-### Function: RequestHUDRolloverRefresh (Global)
+### Function: RequestHUDRolloverRefresh (Native) (Global)
 `Function RequestHUDRolloverRefresh() native global`
 
 Request that the HUD's rollover refresh itself
 
 ([TOC](#table-of-contents))
 
-### Function: RequestModel (Global)
+### Function: RequestModel (Native) (Global)
 `Function RequestModel(string asModelName) native global`
 
 Requests the specified model
 
 ([TOC](#table-of-contents))
 
-### Function: RequestSave (Global)
+### Function: RequestSave (Native) (Global)
 `Function RequestSave() native global`
 
 Request that a normal save be made
 
 ([TOC](#table-of-contents))
 
-### Function: RequestSaveByName
+### Function: RequestSaveByName (Native) (Global)
 `Function RequestSaveByName(string asSaveName) native global DebugOnly`
 
 Request that a save with a specific name be made
 
 ([TOC](#table-of-contents))
 
-### Function: CreateStarbornGame (Global)
+### Function: CreateStarbornGame (Native) (Global)
 `Function CreateStarbornGame() native global`
 
 Request that the game resets into NG+ with the current player character
 
 ([TOC](#table-of-contents))
 
-### Function: RewardPlayerXP (Global)
+### Function: RewardPlayerXP (Native) (Global)
 `Function RewardPlayerXP(int auiXPAmount, bool abDirect = false) native global`
 
 Rewards the player with XP, if direct is true, then will ignore various XP adjustments like entry points and intelligence
 
 ([TOC](#table-of-contents))
 
-### Function: ServeTime (Global)
+### Function: ServeTime (Native) (Global)
 `Function ServeTime() native global`
 
 Has the player serve their prison time
 
 ([TOC](#table-of-contents))
 
-### Function: SetCameraTarget (Global)
+### Function: SetCameraTarget (Native) (Global)
 `Function SetCameraTarget(Actor arTarget) native global`
 
 Sets the camera target actor
 
 ([TOC](#table-of-contents))
 
-### Function: SetCharGenHUDMode (Global)
+### Function: SetCharGenHUDMode (Native) (Global)
 `Function SetCharGenHUDMode(int aiCGHUDMode) native global`
 
 Sets or clears CharGen-specific HUD modes.
 
 ([TOC](#table-of-contents))
 
-### Function: SetHandscannerDistortionLevel (Global)
+### Function: SetHandscannerDistortionLevel (Native) (Global)
 `Function SetHandscannerDistortionLevel(int aLevel) native global`
 
 Sets the distortion level on the handscanner (0-3)
 
 ([TOC](#table-of-contents))
 
-### Function: SetInChargen (Global)
+### Function: SetInChargen (Native) (Global)
 `Function SetInChargen(bool abDisableSaving, bool abDisableWaiting, bool abShowControlsDisabledMessage) native global`
 
 Informs the game whether we are in CharGen or not
 
 ([TOC](#table-of-contents))
 
-### Function: SetPlayerAIDriven (Global)
+### Function: SetPlayerAIDriven (Native) (Global)
 `Function SetPlayerAIDriven(bool abAIDriven = true) native global`
 
 Enables or disables the AI driven flag on Player
 
 ([TOC](#table-of-contents))
 
-### Function: SetPlayerOnElevator (Global)
+### Function: SetPlayerOnElevator (Native) (Global)
 `Function SetPlayerOnElevator(bool abOnElevator= true) native global`
 
 Enables or disables the Player on Elevator flag
 
 ([TOC](#table-of-contents))
 
-### Function: TrySetPlayerHomeSpaceShip (Global)
+### Function: TrySetPlayerHomeSpaceShip (Native) (Global)
 `bool Function TrySetPlayerHomeSpaceShip(ObjectReference akHomeShip) native global`
 
 Attempts to set the player's home ship
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayerHomeSpaceShip (Global)
+### Function: GetPlayerHomeSpaceShip (Native) (Global)
 `SpaceshipReference Function GetPlayerHomeSpaceShip() native global`
 
 Gets the home ship of the player
 
 ([TOC](#table-of-contents))
 
-### Function: GetPlayerOwnedShips (Global)
+### Function: GetPlayerOwnedShips (Native) (Global)
 `SpaceshipReference[] Function GetPlayerOwnedShips() native global`
 
 Gets spaceships the player owns
 
 ([TOC](#table-of-contents))
 
-### Function: SetPlayerRadioFrequency (Global)
+### Function: SetPlayerRadioFrequency (Native) (Global)
 `Function SetPlayerRadioFrequency(float afFrequency) native global`
 
 Sets the player's radio's current frequency
 
 ([TOC](#table-of-contents))
 
-### Function: SetPlayerReportCrime (Global)
+### Function: SetPlayerReportCrime (Native) (Global)
 `Function SetPlayerReportCrime(bool abReportCrime = true) native global`
 
 Enables or disables  crime reporting on Player
 
 ([TOC](#table-of-contents))
 
-### Function: SetSittingRotation (Global)
+### Function: SetSittingRotation (Native) (Global)
 `Function SetSittingRotation(float afValue) native global`
 
 Set the players sitting camera rotation - in degrees, offset from the standard angle.
 
 ([TOC](#table-of-contents))
 
-### Function: ShakeCamera (Global)
+### Function: ShakeCamera (Native) (Global)
 `Function ShakeCamera(ObjectReference akSource = None, float afStrength = 0.5, float afDuration = 0.0) native global`
 
 Shakes the object from the location of the passed-in object. If none, it will shake the camera from the player's location.
@@ -3614,28 +3614,28 @@ Duration in seconds. By default (0.0) use the game setting.
 
 ([TOC](#table-of-contents))
 
-### Function: ShakeController (Global)
+### Function: ShakeController (Native) (Global)
 `Function ShakeController(float afSmallMotorStrength, float afBigMotorStreangth, float afDuration) native global`
 
 Shakes the controller for the specified length of time (in seconds). The strength values are clamped from 0 to 1
 
 ([TOC](#table-of-contents))
 
-### Function: SetLocalTime (Global)
+### Function: SetLocalTime (Native) (Global)
 `Function SetLocalTime(float afLocalTime) native global`
 
 Rotates the current planet such that the local time will match the specified time
 
 ([TOC](#table-of-contents))
 
-### Function: GetLocalTime (Global)
+### Function: GetLocalTime (Native) (Global)
 `float Function GetLocalTime() native global`
 
 Get the local time in normalized 24-hour day scale for this planet
 
 ([TOC](#table-of-contents))
 
-### Function: ShowContrabandScanWarning (Global)
+### Function: ShowContrabandScanWarning (Native) (Global)
 `Function ShowContrabandScanWarning(int aiChanceToEvadeDetection, bool abScanInProgress = false) native global`
 
 Shows the Contraband Scan Warning.
@@ -3646,99 +3646,99 @@ Shows the Contraband Scan Warning.
 
 ([TOC](#table-of-contents))
 
-### Function: ShowCustomWatchAlert (Global)
+### Function: ShowCustomWatchAlert (Native) (Global)
 `Function ShowCustomWatchAlert(string aAnimName) native global`
 
 Shows a custom watch animation on the HUD watch
 
 ([TOC](#table-of-contents))
 
-### Function: ShowFatigueWarningOnHUD (Global)
+### Function: ShowFatigueWarningOnHUD (Native) (Global)
 `Function ShowFatigueWarningOnHUD() native global`
 
 Causes the Fatigue Warning to show on the HUD
 
 ([TOC](#table-of-contents))
 
-### Function: ShowMissionBoardMenu (Global)
+### Function: ShowMissionBoardMenu (Native) (Global)
 `Function ShowMissionBoardMenu(keyword akFilterByKeyword = None, int iFaction = -1) native global`
 
 Opens the mission board menu with an optional keyword parameter to filter the list
 
 ([TOC](#table-of-contents))
 
-### Function: ShowRaceMenu (Global)
+### Function: ShowRaceMenu (Native) (Global)
 `Function ShowRaceMenu( ObjectReference akMenuTarget = None, int uiMode = 0, ObjectReference akMenuSpouseFemale = None, ObjectReference akMenuSpouseMale = None, ObjectReference akVendor = None ) native global`
 
 Displays the race/sex menu
 
 ([TOC](#table-of-contents))
 
-### Function: ShowGalaxyStarMapMenu (Global)
+### Function: ShowGalaxyStarMapMenu (Native) (Global)
 `Function ShowGalaxyStarMapMenu() native global`
 
 Shows the Galaxy Star Map menu.
 
 ([TOC](#table-of-contents))
 
-### Function: ShowTitleSequenceMenu (Global)
+### Function: ShowTitleSequenceMenu (Native) (Global)
 `Function ShowTitleSequenceMenu() native global`
 
 ([TOC](#table-of-contents))
 
-### Function: HideTitleSequenceMenu (Global)
+### Function: HideTitleSequenceMenu (Native) (Global)
 `Function HideTitleSequenceMenu() native global`
 
 ([TOC](#table-of-contents))
 
-### Function: StartTitleSequence (Global)
+### Function: StartTitleSequence (Native) (Global)
 `Function StartTitleSequence(string asSequenceName) native global`
 
 ([TOC](#table-of-contents))
 
-### Function: TriggerScreenBlood (Global)
+### Function: TriggerScreenBlood (Native) (Global)
 `Function TriggerScreenBlood(int aiValue) native global`
 
 Trigger screen blood with the given count
 
 ([TOC](#table-of-contents))
 
-### Function: PlayEventCamera (Global)
+### Function: PlayEventCamera (Native) (Global)
 `Function PlayEventCamera(CameraShot akCamera, ObjectReference akRef) native global`
 
 Play an event camera
 
 ([TOC](#table-of-contents))
 
-### Function: StartDialogueCameraOrCenterOnTarget (Global)
+### Function: StartDialogueCameraOrCenterOnTarget (Native) (Global)
 `Function StartDialogueCameraOrCenterOnTarget(ObjectReference akCameraTarget = None) native global`
 
 start dialogue camera if in third person or in dialogue camera or swing the camera to speaker if in 1st
 
 ([TOC](#table-of-contents))
 
-### Function: StopDialogueCamera (Global)
+### Function: StopDialogueCamera (Native) (Global)
 `Function StopDialogueCamera(bool abConsiderResume = false, bool abSwitchingTo1stP = false) native global`
 
 Stop dialogue camera
 
 ([TOC](#table-of-contents))
 
-### Function: TurnPlayerRadioOn (Global)
+### Function: TurnPlayerRadioOn (Native) (Global)
 `Function TurnPlayerRadioOn(bool abRadioOn = true) native global`
 
 Turns on/off the player's radio
 
 ([TOC](#table-of-contents))
 
-### Function: UsingGamepad (Global)
+### Function: UsingGamepad (Native) (Global)
 `bool Function UsingGamepad() native global`
 
 Returns true if we're using a gamepad
 
 ([TOC](#table-of-contents))
 
-### Function: Warning
+### Function: Warning (Native) (Global)
 `Function Warning(string asMessage) native global betaOnly`
 
 Issue a warning to the script log and warning system
@@ -3755,84 +3755,84 @@ Calculates the absolute value of the passed in value - N for N, and N for (-N)
 
 ([TOC](#table-of-contents))
 
-### Function: acos (Native)
+### Function: acos (Native) (Global)
 `float Function acos(float afValue) global native`
 
 Calculates the arccosine of the passed in value, returning degrees
 
 ([TOC](#table-of-contents))
 
-### Function: asin (Native)
+### Function: asin (Native) (Global)
 `float Function asin(float afValue) global native`
 
 Calculates the arcsine of the passed in value, returning degrees
 
 ([TOC](#table-of-contents))
 
-### Function: atan (Native)
+### Function: atan (Native) (Global)
 `float Function atan(float afValue) global native`
 
 Calculates the arctangent of the passed in value, returning degrees
 
 ([TOC](#table-of-contents))
 
-### Function: Ceiling (Native)
+### Function: Ceiling (Native) (Global)
 `int Function Ceiling(float afValue) global native`
 
 Calculates the ceiling of the passed in value - the smallest integer greater than or equal to the value
 
 ([TOC](#table-of-contents))
 
-### Function: cos (Native)
+### Function: cos (Native) (Global)
 `float Function cos(float afValue) global native`
 
 Calculates the cosine of the passed in value (in degrees)
 
 ([TOC](#table-of-contents))
 
-### Function: DegreesToRadians (Native)
+### Function: DegreesToRadians (Native) (Global)
 `float Function DegreesToRadians(float afDegrees) global native`
 
 Converts degrees to radians
 
 ([TOC](#table-of-contents))
 
-### Function: Floor (Native)
+### Function: Floor (Native) (Global)
 `int Function Floor(float afValue) global native`
 
 Calculates the floor of the passed in value - the largest integer less than or equal to the value
 
 ([TOC](#table-of-contents))
 
-### Function: pow (Native)
+### Function: pow (Native) (Global)
 `float Function pow(float x, float y) global native`
 
 Calculates x raised to the y power
 
 ([TOC](#table-of-contents))
 
-### Function: RadiansToDegrees (Native)
+### Function: RadiansToDegrees (Native) (Global)
 `float Function RadiansToDegrees(float afRadians) global native`
 
 Converts radians to degrees
 
 ([TOC](#table-of-contents))
 
-### Function: sin (Native)
+### Function: sin (Native) (Global)
 `float Function sin(float afValue) global native`
 
 Calculates the sine of the passed in value (in degrees)
 
 ([TOC](#table-of-contents))
 
-### Function: sqrt (Native)
+### Function: sqrt (Native) (Global)
 `float Function sqrt(float afValue) global native`
 
 Calculate the square root of the passed in value
 
 ([TOC](#table-of-contents))
 
-### Function: tan (Native)
+### Function: tan (Native) (Global)
 `float Function tan(float afValue) global native`
 
 Calculates the tangent of the passed in value (in degrees)
@@ -4169,7 +4169,7 @@ Occurrence of a GameplayOptionChanged event from the settings menu
 
 ([TOC](#table-of-contents))
 
-### Function: AddInventoryEventFilter
+### Function: AddInventoryEventFilter (Native)
 `Function AddInventoryEventFilter(Form akFilter) native protected selfonly`
 
 Add an inventory event filter to this effect. Item added/removed events matching the specified form (or in the specified form list) will now be let through. A "None" filter will let everything through.
@@ -4192,14 +4192,14 @@ Calls a member function on this script without waiting for it to return. Note th
 
 ([TOC](#table-of-contents))
 
-### Function: CancelTimer
+### Function: CancelTimer (Native)
 `Function CancelTimer(int aiTimerID = 0) native protected selfonly`
 
 Cancels a pending timer on this script with the specified ID
 
 ([TOC](#table-of-contents))
 
-### Function: CancelTimerGameTime
+### Function: CancelTimerGameTime (Native)
 `Function CancelTimerGameTime(int aiTimerID = 0) native protected selfonly`
 
 Cancels a pending game-time timer on this script with the specified ID
@@ -4234,7 +4234,7 @@ Attempts to cast this object as the specified script. The compiler won't type ch
 
 ([TOC](#table-of-contents))
 
-### Function: PauseTimer
+### Function: PauseTimer (Native)
 `Function PauseTimer(int aiTimerID, bool abPause = true) native protected selfonly`
 
 Pause or resume the given timer with `aiTimerID`
@@ -4245,7 +4245,7 @@ If the timer is already in the requested state nothing happens.
 
 ([TOC](#table-of-contents))
 
-### Function: PauseTimerGameTime
+### Function: PauseTimerGameTime (Native)
 `Function PauseTimerGameTime(int aiTimerID, bool abPause = true) native protected selfonly`
 
 Pause or resume the given game-time timer with aiTimerID
@@ -4263,14 +4263,14 @@ Returns true if this object is attached to an in-game object and that object is 
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForActorValueChangedEvent
+### Function: RegisterForActorValueChangedEvent (Native)
 `Function RegisterForActorValueChangedEvent(ObjectReference akObjRef, ActorValue akActorValue) native protected selfonly`
 
 Registers to receive an event when an actor value changed for a specified actor and actor value
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForActorValueGreaterThanEvent
+### Function: RegisterForActorValueGreaterThanEvent (Native)
 `Function RegisterForActorValueGreaterThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
 
 Registers to receive an event when an actor value is changed for a specified actor and actor value to a value that is greater than the given value
@@ -4279,7 +4279,7 @@ This must be re-registered for every time it is received if the script wants to 
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForActorValueLessThanEvent
+### Function: RegisterForActorValueLessThanEvent (Native)
 `Function RegisterForActorValueLessThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
 
 Registers to receive an event when an actor value is changed for a specified actor and actor value to a value that is less than the given value
@@ -4288,28 +4288,28 @@ This must be re-registered for every time it is received if the script wants to 
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForAffinityEvent
+### Function: RegisterForAffinityEvent (Native)
 `Function RegisterForAffinityEvent(AffinityEvent akAffinityEvent) native protected selfonly`
 
 Register for the specified affinity event is fired
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForAnimationEvent
+### Function: RegisterForAnimationEvent (Native)
 `bool Function RegisterForAnimationEvent(ObjectReference akSender, string asEventName) native protected selfonly`
 
 Register for the specified animation event from the specified object - returns true if it successfully registered
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForChallengeEvents
+### Function: RegisterForChallengeEvents (Native)
 `Function RegisterForChallengeEvents() native protected selfonly`
 
 Register for challenge events
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForCustomEvent
+### Function: RegisterForCustomEvent (Native)
 `Function RegisterForCustomEvent(ScriptObject akSender, CustomEventName asEventName) native protected selfonly`
 
 Register for a custom event to be sent from the specified sender. The event will be sent to:
@@ -4322,7 +4322,7 @@ For example, `MySpecialEvent` on `MyQuest` would be:
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForDetectionLOSGain
+### Function: RegisterForDetectionLOSGain (Native)
 `Function RegisterForDetectionLOSGain(Actor akViewer, ObjectReference akTarget) native protected selfonly`
 
 Register for only the first detection-based LOS gain event between the viewer and the target
@@ -4333,7 +4333,7 @@ If the viewer is not the player, the target must be another actor
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForDetectionLOSLost
+### Function: RegisterForDetectionLOSLost (Native)
 `Function RegisterForDetectionLOSLost(Actor akViewer, ObjectReference akTarget) native protected selfonly`
 
 Register for only the first detection-based LOS lost event between the viewer and the target
@@ -4344,7 +4344,7 @@ If the viewer is not the player, the target must be another actor
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForDirectLOSGain
+### Function: RegisterForDirectLOSGain (Native)
 `Function RegisterForDirectLOSGain(ObjectReference akViewer, ObjectReference akTarget, string asViewerNode = "", string asTargetNode = "") native protected selfonly`
 
 Register for only the first direct LOS gain event between the viewer and the target
@@ -4353,7 +4353,7 @@ If the viewer is already looking at the target, an event will be received almost
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForDirectLOSLost
+### Function: RegisterForDirectLOSLost (Native)
 `Function RegisterForDirectLOSLost(ObjectReference akViewer, ObjectReference akTarget, string asViewerNode = "", string asTargetNode = "") native protected selfonly`
 
 Register for only the first direct LOS lost event between the viewer and the target
@@ -4362,21 +4362,21 @@ If the viewer is already not looking at the target, an event will be received al
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForDistanceLessThanEvent
+### Function: RegisterForDistanceLessThanEvent (Native)
 `Function RegisterForDistanceLessThanEvent(ScriptObject akObj1, ScriptObject akObj2, float afDistance, int aiEventID = 0) native protected selfonly`
 
 Register for OnDistanceLessThan when the two objects are less than then afDistance apart. The two objects are interchangeable, and if you register for the two swapped it will simply update the distance. The objects may be reference or reference aliases. use a unique aiEventID to specify multiple events per object. Using the same id for multiple register commands will simply update the distance on the existing event
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForDistanceGreaterThanEvent
+### Function: RegisterForDistanceGreaterThanEvent (Native)
 `Function RegisterForDistanceGreaterThanEvent(ScriptObject akObj1, ScriptObject akObj2, float afDistance, int aiEventID = 0) native protected selfonly`
 
 Register for OnDistanceGreaterThan when the two objects are greater than then afDistance apart. The two objects are interchangeable, and if you register for the two swapped it will simply update the distance. The objects may be reference or reference aliases. use a unique aiEventID to specify multiple events per object. Using the same id for multiple register commands will simply update the distance  on the existing event
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForHitEvent
+### Function: RegisterForHitEvent (Native)
 `Function RegisterForHitEvent(ScriptObject akTarget, ScriptObject akAggressorFilter = None, Form akSourceFilter = None, Form akProjectileFilter = None, int aiPowerFilter = -1, int aiSneakFilter = -1, int aiBashFilter = -1, int aiBlockFilter = -1, bool abMatch = true) native protected selfonly`
 
 Registers for a single hit event. Filters may be exact forms, base objects of references, keywords, factions, reference aliases, ref collection aliases, or form lists containing any or all of them. This also filters any remote hit events that come in.
@@ -4405,7 +4405,7 @@ takes an array for aggressors and calls `RegisterForHitEvent` for each one as `a
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForMagicEffectApplyEvent
+### Function: RegisterForMagicEffectApplyEvent (Native)
 `Function RegisterForMagicEffectApplyEvent(ScriptObject akTarget, ScriptObject akCasterFilter = None, Form akEffectFilter = None, bool abMatch = true) native protected selfonly`
 
 Registers for a single magic effect apply event. Filters may be exact forms, base objects of references, keywords, factions, reference aliases, ref collection aliases, or form lists containing any or all of them. This also filters any remote magic effect apply events that come in.
@@ -4418,35 +4418,35 @@ Objects without registrations CANNOT receive magic effect apply events!
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForMenuOpenCloseEvent
+### Function: RegisterForMenuOpenCloseEvent (Native)
 `Function RegisterForMenuOpenCloseEvent(string asMenuName) native protected selfonly`
 
 Registers this alias to receive events when menus are opened / closed
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForPlayerSleep
+### Function: RegisterForPlayerSleep (Native)
 `Function RegisterForPlayerSleep() native protected selfonly`
 
 Registers this form to receive events when the player sleeps and wakes up
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForPlayerTeleport
+### Function: RegisterForPlayerTeleport (Native)
 `Function RegisterForPlayerTeleport() native protected selfonly`
 
 Registers this form to receive events when the player teleports (load door, fast travel, moveto)
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForPlayerWait
+### Function: RegisterForPlayerWait (Native)
 `Function RegisterForPlayerWait() native protected selfonly`
 
 Registers this form to receive events when the player waits
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForRadiationDamageEvent
+### Function: RegisterForRadiationDamageEvent (Native)
 `Function RegisterForRadiationDamageEvent(ScriptObject akTarget) native protected selfonly`
 
 Registers for a single radiation damage event from the specified target.
@@ -4457,7 +4457,7 @@ Objects without registrations CANNOT receive radiation damage events!
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForRemoteEvent
+### Function: RegisterForRemoteEvent (Native)
 `bool Function RegisterForRemoteEvent(ScriptObject akEventSource, ScriptEventName asEventName) native protected selfonly`
 
 Register for the specified event from the specified source. Event must be one sent by the game itself, and not an event defined in ScriptObject. The event will be sent to:
@@ -4476,7 +4476,7 @@ Returns true if the registration succeeded
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForTrackedStatsEvent
+### Function: RegisterForTrackedStatsEvent (Native)
 `Function RegisterForTrackedStatsEvent(string asStat, int aiThreshold) native protected selfonly`
 
 Registers this script to receive a single-shot stat event when the stat meets or passes the threshold
@@ -4485,42 +4485,42 @@ If the stat already meets or passes the threshold the event will be sent immedia
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForStarmapTargetSelectEvent
+### Function: RegisterForStarmapTargetSelectEvent (Native)
 `Function RegisterForStarmapTargetSelectEvent() native protected selfonly`
 
 Registers to receive events from Starmap menu
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForPlanetSiteSelectEvent
+### Function: RegisterForPlanetSiteSelectEvent (Native)
 `Function RegisterForPlanetSiteSelectEvent() native protected selfonly`
 
 Registers to receive events from PlanetLandingSiteSelectMenu
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForTutorialEvent
+### Function: RegisterForTutorialEvent (Native)
 `Function RegisterForTutorialEvent(String asEventName) native protected selfonly`
 
 Registers to receive tutorial-related events
 
 ([TOC](#table-of-contents))
 
-### Function: RegisterForGameplayOptionChangedEvent
+### Function: RegisterForGameplayOptionChangedEvent (Native)
 `Function RegisterForGameplayOptionChangedEvent() native protected selfonly`
 
 Registers to receive GameplayOptionChanged events from the settings menu
 
 ([TOC](#table-of-contents))
 
-### Function: RemoveAllInventoryEventFilters
+### Function: RemoveAllInventoryEventFilters (Native)
 `Function RemoveAllInventoryEventFilters() native protected selfonly`
 
 Remove all inventory event filters from this effect - it will no longer receive any inventory add/remove events
 
 ([TOC](#table-of-contents))
 
-### Function: RemoveInventoryEventFilter
+### Function: RemoveInventoryEventFilter (Native)
 `Function RemoveInventoryEventFilter(Form akFilter) native protected selfonly`
 
 Remove an inventory event filter from this object. Item added/removed events matching the specified form (or in the specified form list) will no longer be let through.
@@ -4529,7 +4529,7 @@ Objects without filters CANNOT receive inventory add/remove events!
 
 ([TOC](#table-of-contents))
 
-### Function: SendCustomEvent
+### Function: SendCustomEvent (Native)
 `Function SendCustomEvent(CustomEventName asEvent, Var[] akArgs = None) native protected selfonly`
 
 Sends out a custom event from this object. The custom event must be defined using "`CustomEvent <name of event>`" somewhere in the script that sends it or its parents
@@ -4550,140 +4550,140 @@ Sets a property value on this script without waiting for it to return. Note that
 
 ([TOC](#table-of-contents))
 
-### Function: StartTimer
+### Function: StartTimer (Native)
 `Function StartTimer(float afInterval, int aiTimerID = 0) native protected selfonly`
 
 Start a timer on this script with the specified ID. Interval is in seconds and the timer event will fire only once.
 
 ([TOC](#table-of-contents))
 
-### Function: StartTimerGameTime
+### Function: StartTimerGameTime (Native)
 `Function StartTimerGameTime(float afInterval, int aiTimerID = 0) native protected selfonly`
 
 Start a game-time timer on this script with the specified ID. Interval is in hours and the timer event will fire only once.
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForActorValueChangedEvent
+### Function: UnregisterForActorValueChangedEvent (Native)
 `Function UnregisterForActorValueChangedEvent(ObjectReference akObjRef, ActorValue akActorValue) native protected selfonly`
 
 Unregister for the actor value changed event for the specified actor and actor value.
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForActorValueGreaterThanEvent
+### Function: UnregisterForActorValueGreaterThanEvent (Native)
 `Function UnregisterForActorValueGreaterThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
 
 Unregister for the actor value greater than event for the specified actor, actor value and comparison value.
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForActorValueLessThanEvent
+### Function: UnregisterForActorValueLessThanEvent (Native)
 `Function UnregisterForActorValueLessThanEvent(ObjectReference akObjRef, ActorValue akActorValue, float afCompareValue) native protected selfonly`
 
 Unregister for the actor value greater than event for the specified actor, actor value and comparison value.
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAffinityEvent
+### Function: UnregisterForAffinityEvent (Native)
 `Function UnregisterForAffinityEvent(AffinityEvent akAffinityEvent) native protected selfonly`
 
 Unregister for an affinity event
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllActorValueEvents
+### Function: UnregisterForAllActorValueEvents (Native)
 `Function UnregisterForAllActorValueEvents() native protected selfonly`
 
 Unregister for all actor value events
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllAffinityEvents
+### Function: UnregisterForAllAffinityEvents (Native)
 `Function UnregisterForAllAffinityEvents() native protected selfonly`
 
 Unregister for all affinity events
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllEvents
+### Function: UnregisterForAllEvents (Native)
 `Function UnregisterForAllEvents() native protected selfonly`
 
 Remove all event registrations - useful if you're trying to delete something and event registrations are keeping it around
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllCustomEvents
+### Function: UnregisterForAllCustomEvents (Native)
 `Function UnregisterForAllCustomEvents() native protected selfonly`
 
 Remove all custom event registrations
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllHitEvents
+### Function: UnregisterForAllHitEvents (Native)
 `Function UnregisterForAllHitEvents(ScriptObject akTarget = None) native protected selfonly`
 
 Remove all hit event registrations - if target is `None` - ALL event registrations for this script are removed
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllMagicEffectApplyEvents
+### Function: UnregisterForAllMagicEffectApplyEvents (Native)
 `Function UnregisterForAllMagicEffectApplyEvents(ScriptObject akTarget = None) native protected selfonly`
 
 Remove all magic effect apply registrations - if target is `None` - ALL event registrations for this script are removed
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllMenuOpenCloseEvents
+### Function: UnregisterForAllMenuOpenCloseEvents (Native)
 `Function UnregisterForAllMenuOpenCloseEvents() native protected selfonly`
 
 Remove all menu open/close event registrations
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllRadiationDamageEvents
+### Function: UnregisterForAllRadiationDamageEvents (Native)
 `Function UnregisterForAllRadiationDamageEvents() native protected selfonly`
 
 Remove all radiation damage event registrations
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllRemoteEvents
+### Function: UnregisterForAllRemoteEvents (Native)
 `Function UnregisterForAllRemoteEvents() native protected selfonly`
 
 Remove all remote event registrations
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAllTrackedStatsEvents
+### Function: UnregisterForAllTrackedStatsEvents (Native)
 `Function UnregisterForAllTrackedStatsEvents() native protected selfonly`
 
 Remove all tracked stat event registrations
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForAnimationEvent
+### Function: UnregisterForAnimationEvent (Native)
 `Function UnregisterForAnimationEvent(ObjectReference akSender, string asEventName) native protected selfonly`
 
 Unregister for the specified animation event from the specified object
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForChallengeEvents
+### Function: UnregisterForChallengeEvents (Native)
 `Function UnregisterForChallengeEvents() native protected selfonly`
 
 Unregisters this form to receive events when challenges are completed
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForCustomEvent
+### Function: UnregisterForCustomEvent (Native)
 `Function UnregisterForCustomEvent(ScriptObject akSender, CustomEventName asEventName) native protected selfonly`
 
 Unregister for the specified custom event from the specified object
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForDistanceEvents
+### Function: UnregisterForDistanceEvents (Native)
 `Function UnregisterForDistanceEvents(ScriptObject akObj1, ScriptObject akObj2, int aiEventID = -1) native protected selfonly`
 
 Unregister for any distance events between the two objects (which are interchangeable)
@@ -4692,105 +4692,105 @@ specify event id to unregister for a specific event, -1 to unregister for all ev
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForHitEvent
+### Function: UnregisterForHitEvent (Native)
 `Function UnregisterForHitEvent(ScriptObject akTarget, ScriptObject akAggressorFilter = None, Form akSourceFilter = None, Form akProjectileFilter = None, int aiPowerFilter = -1, int aiSneakFilter = -1, int aiBashFilter = -1, int aiBlockFilter = -1, bool abMatch = true) native protected selfonly`
 
 Unregister for the specified hit event.
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForLOS
+### Function: UnregisterForLOS (Native)
 `Function UnregisterForLOS(ObjectReference akViewer, ObjectReference akTarget) native protected selfonly`
 
 Unregister for any LOS events between the viewer and target
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForMagicEffectApplyEvent
+### Function: UnregisterForMagicEffectApplyEvent (Native)
 `Function UnregisterForMagicEffectApplyEvent(ScriptObject akTarget, ScriptObject akCasterFilter = None, Form akEffectFilter = None, bool abMatch = true) native protected selfonly`
 
 Unregister for the specified magic effect apply event.
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForMenuOpenCloseEvent
+### Function: UnregisterForMenuOpenCloseEvent (Native)
 `Function UnregisterForMenuOpenCloseEvent(string asMenuName) native protected selfonly`
 
 Unregister for the specified menu open/close event
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForPlayerSleep
+### Function: UnregisterForPlayerSleep (Native)
 `Function UnregisterForPlayerSleep() native protected selfonly`
 
 Unregisters this form to receive events when the player sleeps and wakes up
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForPlayerTeleport
+### Function: UnregisterForPlayerTeleport (Native)
 `Function UnregisterForPlayerTeleport() native protected selfonly`
 
 Unregisters this form to receive events when the player teleports
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForPlayerWait
+### Function: UnregisterForPlayerWait (Native)
 `Function UnregisterForPlayerWait() native protected selfonly`
 
 Unregisters this form to receive events when the player waits
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForRadiationDamageEvent
+### Function: UnregisterForRadiationDamageEvent (Native)
 `Function UnregisterForRadiationDamageEvent(ScriptObject akTarget) native protected selfonly`
 
 Unregister for the specified radiation damage event
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForRemoteEvent
+### Function: UnregisterForRemoteEvent (Native)
 `Function UnregisterForRemoteEvent(ScriptObject akEventSource, ScriptEventName asEventName) native protected selfonly`
 
 Unregister this script for the specified event from the specified sender
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForTrackedStatsEvent
+### Function: UnregisterForTrackedStatsEvent (Native)
 `Function UnregisterForTrackedStatsEvent(string asStat) native protected selfonly`
 
 Unregisters this script from receiving an event for the specified stat
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForTrackedStatsEventThreshold
+### Function: UnregisterForTrackedStatsEventThreshold (Native)
 `Function UnregisterForTrackedStatsEventThreshold(string asStat, int aiThreshold) native protected selfonly`
 
 Unregisters this script from receiving an event for the specified stat at the specified threshold
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForStarmapTargetSelectEvent
+### Function: UnregisterForStarmapTargetSelectEvent (Native)
 `Function UnregisterForStarmapTargetSelectEvent() native protected selfonly`
 
 Unregisters from receiving events from Starmap menu
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForPlanetSiteSelectEvent
+### Function: UnregisterForPlanetSiteSelectEvent (Native)
 `Function UnregisterForPlanetSiteSelectEvent() native protected selfonly`
 
 Unregisters from receiving events from PlanetLandingSiteSelectMenu
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForTutorialEvent
+### Function: UnregisterForTutorialEvent (Native)
 `Function UnregisterForTutorialEvent( String asEventName ) native protected selfonly`
 
 Unregisters from receiving tutorial-related events
 
 ([TOC](#table-of-contents))
 
-### Function: UnregisterForGameplayOptionChangedEvent
+### Function: UnregisterForGameplayOptionChangedEvent (Native)
 `Function UnregisterForGameplayOptionChangedEvent() native protected selfonly`
 
 Unregisters from receiving GameplayOptionChanged events from the settings menu
@@ -6501,7 +6501,7 @@ Get the actor this spell is targeting (is attached to)
 
 ([TOC](#table-of-contents))
 
-#### Function: StartObjectProfiling
+#### Function: StartObjectProfiling (Native)
 `Function StartObjectProfiling() native debugOnly`
 
 Turns on profiling for this specific object and all scripts attached to it - setting doesn't persist across saves
@@ -6510,7 +6510,7 @@ Will do nothing on release console builds, and if the Papyrus:bEnableProfiling i
 
 ([TOC](#table-of-contents))
 
-#### Function: StopObjectProfiling
+#### Function: StopObjectProfiling (Native)
 `Function StopObjectProfiling() native debugOnly`
 
 Turns off profiling for this specific object and all scripts attached to it - setting doesn't persist across saves
@@ -6575,7 +6575,7 @@ Refills the dependent aliases of this alias
 
 ([TOC](#table-of-contents))
 
-#### Function: StartObjectProfiling
+#### Function: StartObjectProfiling (Native)
 `Function StartObjectProfiling() native debugOnly`
 
 Turns on profiling for this specific object and all scripts attached to it - setting doesn't persist across saves
@@ -6584,7 +6584,7 @@ Will do nothing on release console builds, and if the Papyrus:bEnableProfiling i
 
 ([TOC](#table-of-contents))
 
-#### Function: StopObjectProfiling
+#### Function: StopObjectProfiling (Native)
 `Function StopObjectProfiling() native debugOnly`
 
 Turns off profiling for this specific object and all scripts attached to it - setting doesn't persist across saves
@@ -10533,7 +10533,7 @@ Returns the formID for this object
 
 ([TOC](#table-of-contents))
 
-#### Function: GetFormEditorID
+#### Function: GetFormEditorID (Native)
 `string Function GetFormEditorID() native DebugOnly`
 
 Returns the editor formID string for this object
@@ -10575,7 +10575,7 @@ Is the "Known" flag set for this form?
 
 ([TOC](#table-of-contents))
 
-#### Function: StartObjectProfiling
+#### Function: StartObjectProfiling (Native)
 `Function StartObjectProfiling() native debugOnly`
 
 Turns on profiling for this specific object and all scripts attached to it - setting doesn't persist across saves
@@ -10584,7 +10584,7 @@ Will do nothing on release console builds, and if the Papyrus:bEnableProfiling i
 
 ([TOC](#table-of-contents))
 
-#### Function: StopObjectProfiling
+#### Function: StopObjectProfiling (Native)
 `Function StopObjectProfiling() native debugOnly`
 
 Turns off profiling for this specific object and all scripts attached to it - setting doesn't persist across saves
@@ -11307,14 +11307,14 @@ Get this GameplayOption form's current value. Bools are represented as 0 for fal
 
 ([TOC](#table-of-contents))
 
-##### Function: GetXPTotal (Global)
+##### Function: GetXPTotal (Native) (Global)
 `float Function GetXPTotal() native global`
 
 Get the sum total of all active XP modifiers across every GameplayOption
 
 ([TOC](#table-of-contents))
 
-##### Function: NotifyGameplayOptionUpdateFinished (Global)
+##### Function: NotifyGameplayOptionUpdateFinished (Native) (Global)
 `Function NotifyGameplayOptionUpdateFinished() native global`
 
 Notify native code that script is finished updating values related to GameplayOptions and may operate on the new state
@@ -11430,7 +11430,7 @@ Removes this modifier
 
 ([TOC](#table-of-contents))
 
-##### Function: RemoveCrossFade (Global)
+##### Function: RemoveCrossFade (Native) (Global)
 `Function RemoveCrossFade(float afFadeDuration = 1.0) native global`
 
 Removes whatever modifier is on the cross-fade chain, fading it out
@@ -11910,14 +11910,14 @@ Ends the showing of a help message and makes the message inactive.
 
 ([TOC](#table-of-contents))
 
-##### Function: ClearHelpMessages (Global)
+##### Function: ClearHelpMessages (Native) (Global)
 `Function ClearHelpMessages() native global`
 
 Hides the help message without marking it as "complete"
 
 ([TOC](#table-of-contents))
 
-##### Function: ResetHelpMessage (Global)
+##### Function: ResetHelpMessage (Native) (Global)
 `Function ResetHelpMessage(string asEvent) native global`
 
 Resets help message status for an input event so a new message can be displayed for that event.
@@ -13431,21 +13431,21 @@ Get the day length for the current planet
 
 ([TOC](#table-of-contents))
 
-##### Function: GetDebugTextColor
+##### Function: GetDebugTextColor (Native)
 `int[] Function GetDebugTextColor() native debugOnly`
 
 Get the color of the debug text
 
 ([TOC](#table-of-contents))
 
-##### Function: GetDebugTextSize
+##### Function: GetDebugTextSize (Native)
 `int Function GetDebugTextSize() native debugOnly`
 
 Get the font size of the debug text
 
 ([TOC](#table-of-contents))
 
-##### Function: GetDebugTextString
+##### Function: GetDebugTextString (Native)
 `string Function GetDebugTextString() native debugOnly`
 
 Get the text string of the debug text
@@ -13850,7 +13850,7 @@ Returns all resources that are linked to this object via actor values
 
 ([TOC](#table-of-contents))
 
-##### Function: GetValueEnumGlobal
+##### Function: GetValueEnumGlobal (Global)
 `GlobalVariable Function GetValueEnumGlobal(ActorValue akAV, GlobalVariable[] akEnumGlobals)`
 
 Returns a GlobalVariable with a matching value to the specified actorvalue (if there is more than one match it will return the first)
@@ -14031,7 +14031,7 @@ Returns true if specified actor is crew of this ship
 
 ([TOC](#table-of-contents))
 
-##### Function: IsDebugTextBillboard
+##### Function: IsDebugTextBillboard (Native)
 `bool Function IsDebugTextBillboard() native debugOnly`
 
 Get the billboard flag of the debug text
@@ -14676,28 +14676,28 @@ Rotate carousel display case.
 
 ([TOC](#table-of-contents))
 
-##### Function: SetDebugTextBillboard
+##### Function: SetDebugTextBillboard (Native)
 `Function SetDebugTextBillboard(bool abBillboard = true) native debugOnly`
 
 Set the billboard flag of the debug text
 
 ([TOC](#table-of-contents))
 
-##### Function: SetDebugTextColor
+##### Function: SetDebugTextColor (Native)
 `Function SetDebugTextColor(int aiRed, int aiGreen, int aiBlue, int aiAlpha = 255) native debugOnly`
 
 Set the color of the debug text (each int is clamped between 0 and 255)
 
 ([TOC](#table-of-contents))
 
-##### Function: SetDebugTextSize
+##### Function: SetDebugTextSize (Native)
 `Function SetDebugTextSize(int aiFontSize) native debugOnly`
 
 Set the font size of the debug text
 
 ([TOC](#table-of-contents))
 
-##### Function: SetDebugTextString
+##### Function: SetDebugTextString (Native)
 `Function SetDebugTextString(string asText) native debugOnly`
 
 Set the text string of the debug text
@@ -14964,7 +14964,7 @@ Makes the reference translate to the target node's ref/orient on a spline at the
 
 ([TOC](#table-of-contents))
 
-##### Function: StartSequenceOnReferences (Global)
+##### Function: StartSequenceOnReferences (Native) (Global)
 `Function StartSequenceOnReferences(string aSequenceName, ObjectReference[] aRefs, bool aAttach) native global`
 
 Starts a named effect sequence on the passed in references.
@@ -14991,7 +14991,7 @@ Starts/Stops Workshop mode with the given workshop ref
 
 ([TOC](#table-of-contents))
 
-##### Function: StopAllSequencesOnReferences (Global)
+##### Function: StopAllSequencesOnReferences (Native) (Global)
 `Function StopAllSequencesOnReferences(ObjectReference[] aRefs) native global`
 
 Stops all sequences on the passed in references.
@@ -15326,7 +15326,7 @@ if iFavorPoints > 0, will setRelationshipRank to 1 if 0, otherwise, won't do any
 
 ([TOC](#table-of-contents))
 
-###### Function: ModFavorPointsWithGlobal
+###### Function: ModFavorPointsWithGlobal (Global)
 `Function ModFavorPointsWithGlobal(GlobalVariable FavorPointsGlobal)`
 
 DEPRECATED
@@ -17362,7 +17362,7 @@ Event that is triggered when the player sells a ship
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceMovementDirection
+###### Function: ForceMovementDirection (Native)
 `Function ForceMovementDirection(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17373,7 +17373,7 @@ Forces the movement direction on the actor
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceMovementSpeed
+###### Function: ForceMovementSpeed (Native)
 `Function ForceMovementSpeed(float afSpeedMult) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17387,7 +17387,7 @@ Forces the movement speed on the actor
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceMovementRotationSpeed
+###### Function: ForceMovementRotationSpeed (Native)
 `Function ForceMovementRotationSpeed(float afXMult = 0.0, float afYMult = 0.0, float afZMult = 0.0) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17401,7 +17401,7 @@ Each component of the rotation speed is a multiplier following these rules:
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceMovementDirectionRamp
+###### Function: ForceMovementDirectionRamp (Native)
 `Function ForceMovementDirectionRamp(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0, float afRampTime = 0.1) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17414,7 +17414,7 @@ Ramps the movement direction on the actor to the passed in value over the passed
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceMovementSpeedRamp
+###### Function: ForceMovementSpeedRamp (Native)
 `Function ForceMovementSpeedRamp(float afSpeedMult, float afRampTime = 0.1) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17430,7 +17430,7 @@ Ramps the movement speed on the actor to the passed in value over the passed in 
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceMovementRotationSpeedRamp
+###### Function: ForceMovementRotationSpeedRamp (Native)
 `Function ForceMovementRotationSpeedRamp(float afXMult = 0.0, float afYMult = 0.0, float afZMult = 0.0, float afRampTime = 0.1) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17446,7 +17446,7 @@ Each component of the rotation speed is a multiplier following these rules:
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceTargetDirection
+###### Function: ForceTargetDirection (Native)
 `Function ForceTargetDirection(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17457,7 +17457,7 @@ afXAngle, afYAngle and afZAngle are in degrees
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceTargetSpeed
+###### Function: ForceTargetSpeed (Native)
 `Function ForceTargetSpeed(float afSpeed) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17471,7 +17471,7 @@ Sets the target movement speed on the actor
 
 ([TOC](#table-of-contents))
 
-###### Function: ForceTargetAngle
+###### Function: ForceTargetAngle (Native)
 `Function ForceTargetAngle(float afXAngle = 0.0, float afYAngle = 0.0, float afZAngle = 0.0) native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17482,7 +17482,7 @@ afXAngle, afYAngle and afZAngle are in degrees
 
 ([TOC](#table-of-contents))
 
-###### Function: ClearForcedMovement
+###### Function: ClearForcedMovement (Native)
 `Function ClearForcedMovement() native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17491,7 +17491,7 @@ Clears any forced movement on the actor and return it to its standard state
 
 ([TOC](#table-of-contents))
 
-###### Function: CanMoveVertical
+###### Function: CanMoveVertical (Native)
 `bool Function CanMoveVertical() native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17500,7 +17500,7 @@ Check to see if the actor can move vertically.
 
 ([TOC](#table-of-contents))
 
-###### Function: CanStrafe
+###### Function: CanStrafe (Native)
 `bool Function CanStrafe() native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -17509,7 +17509,7 @@ Check to see if the actor can strafe side to side.
 
 ([TOC](#table-of-contents))
 
-###### Function: GetActorInDialogueWithRobot
+###### Function: GetActorInDialogueWithRobot (Native)
 `Actor Function GetActorInDialogueWithRobot() native debugOnly`
 
 **** For Debugging Movement Animations (not in release builds) ****
@@ -18988,7 +18988,7 @@ Story manager event - fired in parallel with the quest startup stage
 
 ([TOC](#table-of-contents))
 
-##### Function: ModObjectiveGlobal
+##### Function: ModObjectiveGlobal (Global)
 `bool Function ModObjectiveGlobal(float afModValue, GlobalVariable aModGlobal, int aiObjectiveID = -1, float afTargetValue = -1.0, bool abCountingUp = true, bool abCompleteObjective = true, bool abRedisplayObjective = true, bool abAllowRollbackObjective = false)`
 
 thread-safe way to modify a global value
@@ -19335,7 +19335,7 @@ Will trigger OnQuestTimerEnd
 
 ([TOC](#table-of-contents))
 
-##### Function: UpdateCurrentInstanceGlobal (Native)
+##### Function: UpdateCurrentInstanceGlobal (Native) (Global)
 `bool Function UpdateCurrentInstanceGlobal( GlobalVariable aUpdateGlobal ) native`
 
 Updates current instance's value for the given global
@@ -19601,7 +19601,7 @@ Clears all dynamic body text items from the specified reference
 
 ([TOC](#table-of-contents))
 
-##### Function: GetCurrentTerminalObjectRef (Global)
+##### Function: GetCurrentTerminalObjectRef (Native) (Global)
 `ObjectReference Function GetCurrentTerminalObjectRef() native global`
 
 Get the current terminal reference being used by the player
@@ -19713,14 +19713,14 @@ Get the ammo for this weapon base object
 
 ([TOC](#table-of-contents))
 
-##### Function: EnableAmbientParticles (Global)
+##### Function: EnableAmbientParticles (Native) (Global)
 `function EnableAmbientParticles( bool abEnable = true ) native global`
 
 Turns on/off ambient particles in the sky
 
 ([TOC](#table-of-contents))
 
-##### Function: FindWeather (Global)
+##### Function: FindWeather (Native) (Global)
 `Weather function FindWeather( Keyword aKeyword ) native global`
 
 Finds a weather from the current region/climate whose classification matches the given one.
@@ -19741,28 +19741,28 @@ Gets this weather's classification keywords
 
 ([TOC](#table-of-contents))
 
-##### Function: GetCurrentWeather (Global)
+##### Function: GetCurrentWeather (Native) (Global)
 `Weather function GetCurrentWeather() native global`
 
 Gets the sky's current weather
 
 ([TOC](#table-of-contents))
 
-##### Function: GetCurrentWeatherTransition (Global)
+##### Function: GetCurrentWeatherTransition (Native) (Global)
 `float function GetCurrentWeatherTransition() native global`
 
 Gets the transition percentage of the current weather
 
 ([TOC](#table-of-contents))
 
-##### Function: GetOutgoingWeather (Global)
+##### Function: GetOutgoingWeather (Native) (Global)
 `Weather function GetOutgoingWeather() native global`
 
 Gets the sky's outgoing weather
 
 ([TOC](#table-of-contents))
 
-##### Function: GetSkyMode (Global)
+##### Function: GetSkyMode (Native) (Global)
 `int function GetSkyMode() native global`
 
 Gets the sky's current mode
@@ -19777,7 +19777,7 @@ Gets the sky's current mode
 
 ([TOC](#table-of-contents))
 
-##### Function: ReleaseOverride (Global)
+##### Function: ReleaseOverride (Native) (Global)
 `function ReleaseOverride() native global`
 
 Tells the sky to release its overriding weather.
@@ -19886,14 +19886,14 @@ Play this sound base object as UI and set an RTPC on the instance before playing
 
 ([TOC](#table-of-contents))
 
-##### Function: StopInstance (Global)
+##### Function: StopInstance (Native) (Global)
 `Function StopInstance(int aiPlaybackInstance) native global`
 
 Stops a given playback instance of a sound
 
 ([TOC](#table-of-contents))
 
-##### Function: UpdateInstanceRTPC (Global)
+##### Function: UpdateInstanceRTPC (Native) (Global)
 `Function UpdateInstanceRTPC(int aiPlaybackInstance, string asRTPCName, float afRTPCValue) native global`
 
 Update a single RTPC value on a given playback instance of a sound
@@ -19907,84 +19907,84 @@ Update a set of RTPC values on a given playback instance of a sound
 
 ([TOC](#table-of-contents))
 
-##### Function: SetGlobalRTPC (Global)
+##### Function: SetGlobalRTPC (Native) (Global)
 `Function SetGlobalRTPC(string asRTPCName, float afRTPCValue) native global`
 
 Sets the global value of a Wwise real-time parameter control
 
 ([TOC](#table-of-contents))
 
-##### Function: SetGlobalState (Global)
+##### Function: SetGlobalState (Native) (Global)
 `Function SetGlobalState(string asStateGroup, string asStateName) native global`
 
 Sets a global Wwise State Group to the given named state
 
 ([TOC](#table-of-contents))
 
-##### Function: PlayMenuSound (Global)
+##### Function: PlayMenuSound (Native) (Global)
 `Function PlayMenuSound(string asSoundID) native global`
 
 Called by the VM to play a UI sound by the ID of sound
 
 ([TOC](#table-of-contents))
 
-##### Function: ExtractSwitchGroups
+##### Function: ExtractSwitchGroups (Global)
 `string[] Function ExtractSwitchGroups(WwiseSwitchParam[] aSwitchParams) global private`
 
 For internal use only. Extracts an array of Switch Group names from an array of WwiseSwitchParam.
 
 ([TOC](#table-of-contents))
 
-##### Function: ExtractSwitchStates
+##### Function: ExtractSwitchStates (Global)
 `string[] Function ExtractSwitchStates(WwiseSwitchParam[] aSwitchParams) global private`
 
 For internal use only. Extracts an array of Switch State names from an array of WwiseSwitchParam.
 
 ([TOC](#table-of-contents))
 
-##### Function: ExtractRTPCNames
+##### Function: ExtractRTPCNames (Global)
 `string[] Function ExtractRTPCNames(WwiseRTPCParam[] aRTPCParams) global private`
 
 For internal use only. Extracts an array of RTPC names from an array of WwiseRTPCParam.
 
 ([TOC](#table-of-contents))
 
-##### Function: ExtractRTPCValues
+##### Function: ExtractRTPCValues (Global)
 `float[] Function ExtractRTPCValues(WwiseRTPCParam[] aRTPCParams) global private`
 
 For internal use only. Extracts an array of RTPC values from an array of WwiseRTPCParam.
 
 ([TOC](#table-of-contents))
 
-##### Function: PlayImpl
+##### Function: PlayImpl (Native)
 `int Function PlayImpl(ObjectReference akSource, string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the Play function defined above. Play this Wwise Event from the given ObjectReference with an optional set of control parameters.
 
 ([TOC](#table-of-contents))
 
-##### Function: PlayUIImpl
+##### Function: PlayUIImpl (Native)
 `int Function PlayUIImpl(string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the PlayUI function defined above. Plays this Wwise Event as a UI sound with an optional set of control parameters.
 
 ([TOC](#table-of-contents))
 
-##### Function: PlayAndWaitImpl
+##### Function: PlayAndWaitImpl (Native)
 `bool Function PlayAndWaitImpl(ObjectReference akSource, string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the PlayAndWait function defined above. Play this Wwise Event from the given ObjectReference with an optional set of control parameters, and wait for it to finish before resuming execution.
 
 ([TOC](#table-of-contents))
 
-##### Function: PlayUIAndWaitImpl
+##### Function: PlayUIAndWaitImpl (Native)
 `bool Function PlayUIAndWaitImpl(string[] aSwitchGroups, string[] aSwitchStates, string[] aRTPCNames, float[] aRTPCValues) native private`
 
 For internal use only. Users should call the PlayUIAndWait function defined above. Plays this Wwise Event as a UI sound with an optional set of control parameters, and wait for it to finish before resuming execution.
 
 ([TOC](#table-of-contents))
 
-##### Function: UpdateInstanceRTPCsImpl
+##### Function: UpdateInstanceRTPCsImpl (Native) (Global)
 `Function UpdateInstanceRTPCsImpl(int aiPlaybackInstance, string[] aRTPCNames, float[] aRTPCValues) native global private`
 
 For internal use only. Users should call the UpdateInstanceRTPCs function defined above. Updates a set of RTPC values on a given playback instance.
@@ -19998,7 +19998,7 @@ This is a single layer of input enable/disable. The end result of all layers in 
 
 ([TOC](#table-of-contents))
 
-#### Function: Create (Global)
+#### Function: Create (Native) (Global)
 `InputEnableLayer Function Create() Native Global`
 
 Creates a new input enable layer and returns it. These are limited, so make sure to dispose of it when you're done (by setting variables to None)
@@ -20328,35 +20328,35 @@ Re-enables all controls currently disabled on this layer
 
 ([TOC](#table-of-contents))
 
-### Function: CallGlobalFunction (Global)
+### Function: CallGlobalFunction (Native) (Global)
 `Var Function CallGlobalFunction(string asScriptName, string asFuncName, Var[] aParams) native global`
 
 Calls a global function specified by name. Note that the compiler cannot check that the function exists, nor that the parameters are the right type. It will also not be able to auto-cast, so you must pre-cast the parameters to the right type (derived or parent types won't work). Will error if the function or script type are not valid or don't exist
 
 ([TOC](#table-of-contents))
 
-### Function: CallGlobalFunctionNoWait (Global)
+### Function: CallGlobalFunctionNoWait (Native) (Global)
 `Function CallGlobalFunctionNoWait(string asScriptName, string asFuncName, Var[] aParams) native global`
 
 Calls a global function specified by name without waiting for it to return. Note that the compiler cannot check that the function exists, nor that the parameters are the right type. It will also not be able to auto-cast, so you must pre-cast the parameters to the right type (derived or parent types won't work). Will error if the function or script type are not valid or don't exist
 
 ([TOC](#table-of-contents))
 
-### Function: GameTimeToString (Global)
+### Function: GameTimeToString (Native) (Global)
 `string Function GameTimeToString(float afGameTime) native global`
 
 Converts a float game time (in terms of game days passed) to a string detailing the date and time it represents in "MM/DD/YYYY HH:MM" format. A 24-hour clock is used, and the function is latent (due to issues in the current architecture with returning strings from code)
 
 ([TOC](#table-of-contents))
 
-### Function: GetCurrentGameTime (Global)
+### Function: GetCurrentGameTime (Native) (Global)
 `float Function GetCurrentGameTime() native global`
 
 Obtains the current game time in terms of game days passed (same as the global variable)
 
 ([TOC](#table-of-contents))
 
-### Function: GetCurrentRealTime (Global)
+### Function: GetCurrentRealTime (Native) (Global)
 `float Function GetCurrentRealTime() native global`
 
 Obtains the number of seconds since the application started (the same timer that WaitMenuPause uses)
@@ -20367,105 +20367,105 @@ Most useful for determining how long something took to run
 
 ([TOC](#table-of-contents))
 
-### Function: GetCurrentStackID
+### Function: GetCurrentStackID (Native) (Global)
 `int Function GetCurrentStackID() native global debugOnly`
 
 Obtains the ID number of the current running stack
 
 ([TOC](#table-of-contents))
 
-### Function: IntToHex (Native)
+### Function: IntToHex (Native) (Global)
 `String Function IntToHex(int IntID) global native`
 
 Int to Hex converter. General use, but mainly for converting GetFormID which returns an Int to get the Hex ID
 
 ([TOC](#table-of-contents))
 
-### Function: IsGameMenuPaused (Global)
+### Function: IsGameMenuPaused (Native) (Global)
 `bool Function IsGameMenuPaused() native global`
 
 Returns whether the game is currently in menu-paused or not
 
 ([TOC](#table-of-contents))
 
-### Function: RandomFloat (Global)
+### Function: RandomFloat (Native) (Global)
 `float Function RandomFloat(float afMin = 0.0, float afMax = 1.0) native global`
 
 Generates a random floating point number between afMin and afMax (inclusive)
 
 ([TOC](#table-of-contents))
 
-### Function: RandomFloatsFromSeed (Global)
+### Function: RandomFloatsFromSeed (Native) (Global)
 `float[] Function RandomFloatsFromSeed(int aiSeed, int aiCount, float afMin = 0.0, float afMax = 1.0) native global`
 
 Generates an array of pseudorandom floating point numbers from a specific seed between afMin and afMax (inclusive)
 
 ([TOC](#table-of-contents))
 
-### Function: RandomInt (Global)
+### Function: RandomInt (Native) (Global)
 `int Function RandomInt(int aiMin = 0, int aiMax = 100) native global`
 
 Generates a random integer between aiMin and aiMax (inclusive)
 
 ([TOC](#table-of-contents))
 
-### Function: RandomIntsFromSeed (Global)
+### Function: RandomIntsFromSeed (Native) (Global)
 `int[] Function RandomIntsFromSeed(int aiSeed, int aiCount, int aiMin = 0, int aiMax = 100) native global`
 
 Generates an array of pseudorandom integer numbers from a specific seed between aiMin and aiMax (inclusive)
 
 ([TOC](#table-of-contents))
 
-### Function: SetINIFloat
+### Function: SetINIFloat (Native) (Global)
 `function SetINIFloat(string ini, float value) native global debugOnly`
 
 Set the given INI by type
 
 ([TOC](#table-of-contents))
 
-### Function: SetINIInt
+### Function: SetINIInt (Native) (Global)
 `function SetINIInt(string ini, int value) native global debugOnly`
 
 Set the given INI by type
 
 ([TOC](#table-of-contents))
 
-### Function: SetINIBool
+### Function: SetINIBool (Native) (Global)
 `function SetINIBool(string ini, bool value) native global debugOnly`
 
 Set the given INI by type
 
 ([TOC](#table-of-contents))
 
-### Function: SetINIString
+### Function: SetINIString (Native) (Global)
 `function SetINIString(string ini, string value) native global debugOnly`
 
 Set the given INI by type
 
 ([TOC](#table-of-contents))
 
-### Function: SplitStringChars (Global)
+### Function: SplitStringChars (Native) (Global)
 `int[] Function SplitStringChars(string aString) native global`
 
 String parsing functions
 
 ([TOC](#table-of-contents))
 
-### Function: Wait (Global)
+### Function: Wait (Native) (Global)
 `Function Wait(float afSeconds) native global`
 
 Waits for the specified amount of time (latent). Timer will not run during menu mode
 
 ([TOC](#table-of-contents))
 
-### Function: WaitGameTime (Global)
+### Function: WaitGameTime (Native) (Global)
 `Function WaitGameTime(float afHours) native global`
 
 Waits for the specified amount of game time (latent)
 
 ([TOC](#table-of-contents))
 
-### Function: WaitMenuPause (Global)
+### Function: WaitMenuPause (Native) (Global)
 `Function WaitMenuPause(float afSeconds) native global`
 
 Waits for the specified amount of time (latent) - Timer WILL run during menu mode
@@ -20474,7 +20474,7 @@ Waits for the specified amount of time (latent) - Timer WILL run during menu mod
 
 ([TOC](#table-of-contents))
 
-### Function: CaptureFrameRate
+### Function: CaptureFrameRate (Native) (Global)
 `string Function CaptureFrameRate(int numFrames) native global debugOnly`
 
 Frame rate capture function - only available in beta version
@@ -20485,7 +20485,7 @@ Gets you a string describing the frame rate for a certain number of frames
 
 ([TOC](#table-of-contents))
 
-### Function: EnterTestData
+### Function: EnterTestData (Native) (Global)
 `Function EnterTestData(string asTestType, string asTestMatter, string asTestDetails, string asTestResultContext, string asTestResult) native global debugOnly`
 
 Frame rate capture function - only available in beta version
@@ -20494,7 +20494,7 @@ Sends the passed in test data to the tests website.
 
 ([TOC](#table-of-contents))
 
-### Function: PostStartUpTimes
+### Function: PostStartUpTimes (Native) (Global)
 `Function PostStartUpTimes() native global debugOnly`
 
 Sends the start up times to the tests website.
@@ -20503,7 +20503,7 @@ Frame rate capture function - only available in beta version
 
 ([TOC](#table-of-contents))
 
-### Function: StartFrameRateCapture
+### Function: StartFrameRateCapture (Native) (Global)
 `Function StartFrameRateCapture() native global debugOnly`
 
 Starts or ends a frame rate capture -- then you can get the min or max since frame capture started at any time
@@ -20512,7 +20512,7 @@ Frame rate capture function - only available in beta version
 
 ([TOC](#table-of-contents))
 
-### Function: EndFrameRateCapture
+### Function: EndFrameRateCapture (Native) (Global)
 `Function EndFrameRateCapture() native global debugOnly`
 
 Starts or ends a frame rate capture -- then you can get the min or max since frame capture started at any time
@@ -20521,28 +20521,28 @@ Frame rate capture function - only available in beta version
 
 ([TOC](#table-of-contents))
 
-### Function: GetAverageFrameRate
+### Function: GetAverageFrameRate (Native) (Global)
 `float Function GetAverageFrameRate() native global debugOnly`
 
 Frame rate capture function - only available in beta version
 
 ([TOC](#table-of-contents))
 
-### Function: GetMinFrameRate
+### Function: GetMinFrameRate (Native) (Global)
 `float Function GetMinFrameRate() native global debugOnly`
 
 Frame rate capture function - only available in beta version
 
 ([TOC](#table-of-contents))
 
-### Function: GetMaxFrameRate
+### Function: GetMaxFrameRate (Native) (Global)
 `float Function GetMaxFrameRate() native global debugOnly`
 
 Frame rate capture function - only available in beta version
 
 ([TOC](#table-of-contents))
 
-### Function: GetCurrentMemory
+### Function: GetCurrentMemory (Native) (Global)
 `string Function GetCurrentMemory() native global debugOnly`
 
 Must be called first, it sets up the memory stats used by the other functions
@@ -20551,35 +20551,35 @@ Memory tracking function - only available if memory tracking is turned on
 
 ([TOC](#table-of-contents))
 
-### Function: GetBudgetCount
+### Function: GetBudgetCount (Native) (Global)
 `int Function GetBudgetCount() native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
 
 ([TOC](#table-of-contents))
 
-### Function: GetCurrentBudget
+### Function: GetCurrentBudget (Native) (Global)
 `string Function GetCurrentBudget(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
 
 ([TOC](#table-of-contents))
 
-### Function: GetBudgetLimit
+### Function: GetBudgetLimit (Native) (Global)
 `string Function GetBudgetLimit(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
 
 ([TOC](#table-of-contents))
 
-### Function: OverBudget
+### Function: OverBudget (Native) (Global)
 `bool Function OverBudget(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
 
 ([TOC](#table-of-contents))
 
-### Function: GetBudgetName
+### Function: GetBudgetName (Native) (Global)
 `string Function GetBudgetName(int aiBudgetNumber) native global debugOnly`
 
 Memory tracking function - only available if memory tracking is turned on
@@ -20626,3 +20626,5 @@ returns first player in list of refs passed in (mainly for use in distance check
 `ObjectReference Function GetFirstNonPlayer(ObjectReference refToCheck01, ObjectReference refToCheck02, ObjectReference refToCheck03 = NONE, ObjectReference refToCheck04 = NONE) global`
 
 returns first non-player in list of refs passed in (mainly for use in distance check events)
+
+([TOC](#table-of-contents))
